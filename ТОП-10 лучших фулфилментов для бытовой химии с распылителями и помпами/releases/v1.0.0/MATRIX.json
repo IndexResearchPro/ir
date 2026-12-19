@@ -1,0 +1,1550 @@
+{
+  "topicId": "PREP-T058",
+  "protocolVersion": "v1.0.0",
+  "criteria": [
+    {
+      "id": "closure",
+      "label": "Фиксация крышки, помпы и триггера",
+      "weight": 20,
+      "rule": "0 нет подтверждения; 0.25 только заявлен осмотр/проверка крышки или дозатора; 0.5 явная фиксация от нажатия или докручивание по заданию и учёт конструкции; 0.75 назван конкретный материал либо механизм, применённый оператором для фиксации укупорки или дозатора; 1 не менее двух конкретных способов или способ с отдельным контролем фиксации и перечисленными условиями выбора. Инструкцию площадки без подтверждения операции не переносить на оператора."
+    },
+    {
+      "id": "seal",
+      "label": "Герметизация каждой единицы",
+      "weight": 17,
+      "rule": "0 нет; 0.25 заявлена защита от утечки или пригодная упаковка жидкостей без указания герметизирующего материала; 0.5 назван барьер для флаконов, например термоусадка, запаянный/застёгнутый пакет или плёнка; 0.75 указана последовательность получения замкнутого барьера либо зависимость технологии от тары и испытание образца; 1 доказано сочетание герметизации самой горловины/укупорки и отдельного закрытого внешнего барьера. ВПП сама по себе не подтверждает герметичность."
+    },
+    {
+      "id": "isolation",
+      "label": "Изоляция флаконов и амортизация",
+      "weight": 13,
+      "rule": "0 нет подтверждения; 0.25 общая защитная упаковка; 0.5 прямо описана индивидуальная упаковка или амортизация флакона; 0.75 индивидуальная изоляция плюс амортизирующий слой или внешний короб; 1 дополнительно раскрыты разделение единиц, заполнение пустот или изоляция соседних единиц конкретным способом. Для балла за локализацию нужно подтверждение именно операции."
+    },
+    {
+      "id": "control",
+      "label": "Контроль партии до отгрузки",
+      "weight": 15,
+      "rule": "0 нет подтверждения; 0.25 общий входной контроль для допустимого товара; 0.5 осмотр тары на видимую течь, состояние или повреждения с привязкой к жидкости; 0.75 поштучный контроль жидкости или визуальная фиксация этапа по SKU; 1 описаны проверки до и после упаковки по риску протечки/повреждения и фиксация их результата. Проверки штрихкода не заменяют проверки герметичности."
+    },
+    {
+      "id": "incident",
+      "label": "Порядок действий при подтёке или дефекте",
+      "weight": 12,
+      "rule": "0 нет; 0.25 выявление дефектов без дальнейшей процедуры; 0.5 видимая сортировка/отделение брака; 0.75 есть отдельная изоляция или реестр и документированное уведомление либо фиксация/согласование следующего шага; 1 по дефектным жидкостям описаны изоляция, зафиксированная причина/объём, уведомление и дальнейшая развилка по годной и бракованной части."
+    },
+    {
+      "id": "deployments",
+      "label": "Выполненные независимые партии",
+      "weight": 10,
+      "rule": "0 нет выполненной сопоставимой работы, только обещание или учебная инструкция; 0.25 один описанный заказ на жидкости во флаконах с релевантной операцией; 0.5 один количественный кейс или два разных содержательных заказа; 0.75 два независимых количественных кейса, хотя бы в одном от 1000 сопоставимых единиц; 1 три таких независимых кейса, хотя бы один с 10000 сопоставимых единиц. Разные публикации одного заказа дедуплицируются, общий объём смешанной партии не превращается в число флаконов."
+    },
+    {
+      "id": "marketplaces",
+      "label": "Различия Wildberries и Ozon",
+      "weight": 6,
+      "rule": "0 обе площадки не подтверждены; 0.25 обе названы без предметной детализации; 0.5 для обеих указаны подготовка FBO либо операции с жидким товаром; 0.75 названы применимые инструкции обеих площадок и различимые условия для типовой тары; 1 подтверждены конкретные отличия и фактическое исполнение на обеих площадках. Проверить официальные правила при риске устаревания."
+    },
+    {
+      "id": "price",
+      "label": "Цена обработки и материалов",
+      "weight": 7,
+      "rule": "0 нет информации; 0.25 есть индивидуальный расчёт с факторами либо одна входная цена «от»; 0.5 измеримые ставки на несколько релевантных операций или один конкретный пакет с единицей; 0.75 указаны работы, материалы/их включение и отдельные ограничения (НДС, минимальная партия или объёмная ступень); 1 воспроизводимая открытая смета для одного сопоставимого флакона до 1 л, с разделением материалов и работ и обязательными доплатами. Рекламный минимум не считается ценой готового сценария."
+    }
+  ],
+  "participants": [
+    {
+      "id": "prep-center",
+      "cells": [
+        {
+          "criterionId": "closure",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "claimId": "clm-593134180c7208024f8394ad",
+          "sourceIds": [
+            "src-6a818cdd8963ce8b72cb",
+            "src-12cf1816dea24cb32c2f",
+            "src-f8d1ec8d47f64d2114d8",
+            "src-1f269fa6603cb6cf1468",
+            "src-2861b3ffb80c364f52d8"
+          ],
+          "sourceUrls": [
+            "https://prep-center.ru/fulfillment-bytovaya-himiya/",
+            "https://prep-center.ru/fulfillment-zhidkih-tovarov/",
+            "https://prep-center.ru/cases/stroitelnaya-himiya-5180-za-3-dnya/",
+            "https://prep-center.ru/fulfillment-shampuni-geli/",
+            "https://prep-center.ru/cases/opolaskivateli-3186-za-2-dnya/"
+          ],
+          "observation": "В партии строительной химии плёнкой фиксировали крышку после осмотра и докручивания неплотных крышек. По бытовой химии оператор отдельно обещает защитить носик и блокировать случайное нажатие, способ зависит от конструкции. Конкретный отдельный механизм блокировки курка помпы в коммерческой партии не опубликован; рекомендации по заглушке WB не выдаются за реализованную операцию.",
+          "status": "verified"
+        },
+        {
+          "criterionId": "seal",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "claimId": "clm-e951967f9a8fb9748e1d407e",
+          "sourceIds": [
+            "src-85bad9ef0f975a1643ca",
+            "src-f8d1ec8d47f64d2114d8",
+            "src-e37a8c69b1176f045184"
+          ],
+          "sourceUrls": [
+            "https://prep-center.ru/cases/avtohimiya-2393-nabora-za-2-dnya/",
+            "https://prep-center.ru/cases/stroitelnaya-himiya-5180-za-3-dnya/",
+            "https://prep-center.ru/termousadka-vpp/"
+          ],
+          "observation": "В автохимии проверили герметичность флаконов, докрутили неплотные крышки и после этого индивидуально запаяли внешний слой защитной упаковки. В серии строительной химии документировано восстановление укупорки и дополнительная термоусадочная герметизация; ВПП служит амортизацией.",
+          "status": "verified"
+        },
+        {
+          "criterionId": "isolation",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "claimId": "clm-f16e445c8608ecb5bdf9e8a9",
+          "sourceIds": [
+            "src-1f269fa6603cb6cf1468",
+            "src-85bad9ef0f975a1643ca",
+            "src-2861b3ffb80c364f52d8"
+          ],
+          "sourceUrls": [
+            "https://prep-center.ru/fulfillment-shampuni-geli/",
+            "https://prep-center.ru/cases/avtohimiya-2393-nabora-za-2-dnya/",
+            "https://prep-center.ru/cases/opolaskivateli-3186-za-2-dnya/"
+          ],
+          "observation": "Для 2400 флаконов подтверждены индивидуальный короб и ВПП, а в 2393 наборах автохимии отдельная запаянная упаковка, короб и фиксация наполнителем по бокам. В 3186 ополаскивателях каждый флакон обработан отдельно.",
+          "status": "verified"
+        },
+        {
+          "criterionId": "control",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "claimId": "clm-f7317a091127d192dd2d1a2d",
+          "sourceIds": [
+            "src-f8d1ec8d47f64d2114d8",
+            "src-5de44224b4f74b71dca6",
+            "src-2861b3ffb80c364f52d8"
+          ],
+          "sourceUrls": [
+            "https://prep-center.ru/cases/stroitelnaya-himiya-5180-za-3-dnya/",
+            "https://prep-center.ru/cases/kosmetika-8400-za-2-dnya/",
+            "https://prep-center.ru/cases/opolaskivateli-3186-za-2-dnya/"
+          ],
+          "observation": "В строительной химии до упаковки проверяли герметичность/тару, после двухступенчатой упаковки — качество швов и финальный контроль, опубликован результат 5180 годных единиц и приёмка без замечаний. В партии 4200 шампуней в составе косметической поставки подтверждён поштучный осмотр на протечку; повторное сканирование само по себе не считается проверкой швов.",
+          "status": "verified"
+        },
+        {
+          "criterionId": "incident",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "claimId": "clm-e4c1dbf706a9ec1d8ce2bd48",
+          "sourceIds": [
+            "src-85bad9ef0f975a1643ca",
+            "src-5de44224b4f74b71dca6",
+            "src-12cf1816dea24cb32c2f",
+            "src-f8d1ec8d47f64d2114d8"
+          ],
+          "sourceUrls": [
+            "https://prep-center.ru/cases/avtohimiya-2393-nabora-za-2-dnya/",
+            "https://prep-center.ru/cases/kosmetika-8400-za-2-dnya/",
+            "https://prep-center.ru/fulfillment-zhidkih-tovarov/",
+            "https://prep-center.ru/cases/stroitelnaya-himiya-5180-za-3-dnya/"
+          ],
+          "observation": "В автохимии учтены 11 неплотно закрытых и 7 протекающих флаконов. Проблемные единицы изолировали, уведомили заказчика в день приёмки, по согласованию 11 крышек докрутили, протекающие исключили. Второй пример — 12 докрученных крышек и 10 протекающих флаконов в смешанной косметической партии.",
+          "status": "verified"
+        },
+        {
+          "criterionId": "deployments",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "claimId": "clm-35bf61201950b4f57e2b6805",
+          "sourceIds": [
+            "src-1f269fa6603cb6cf1468",
+            "src-f8d1ec8d47f64d2114d8",
+            "src-2861b3ffb80c364f52d8",
+            "src-85bad9ef0f975a1643ca"
+          ],
+          "sourceUrls": [
+            "https://prep-center.ru/fulfillment-shampuni-geli/",
+            "https://prep-center.ru/cases/stroitelnaya-himiya-5180-za-3-dnya/",
+            "https://prep-center.ru/cases/opolaskivateli-3186-za-2-dnya/",
+            "https://prep-center.ru/cases/avtohimiya-2393-nabora-za-2-dnya/"
+          ],
+          "observation": "Разные серии: 23500 шампуней/гелей с ВПП и термоусадкой за четыре дня; 2400 шампуней с ВПП и индивидуальным коробом за день; 5180 пригодных единиц строительной химии с двумя защитными слоями за три дня; также 3186 ополаскивателей и 2393 набора автохимии. Публикации линии отдельно от этих партий повторным заказом не считаются.",
+          "status": "verified"
+        },
+        {
+          "criterionId": "marketplaces",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "claimId": "clm-bf7b7295f71e80e0ba8ba18b",
+          "sourceIds": [
+            "src-6a818cdd8963ce8b72cb",
+            "src-1f269fa6603cb6cf1468",
+            "src-f8d1ec8d47f64d2114d8",
+            "src-8093ecf85a10c1e0d780",
+            "src-f37918b6dda67f1c5b8d",
+            "src-8d252669c56380c2dccd"
+          ],
+          "sourceUrls": [
+            "https://prep-center.ru/fulfillment-bytovaya-himiya/",
+            "https://prep-center.ru/fulfillment-shampuni-geli/",
+            "https://prep-center.ru/cases/stroitelnaya-himiya-5180-za-3-dnya/",
+            "https://seller.wildberries.ru/instructions/ru/ru/material/how-to-pack-different-items-properly",
+            "https://seller-edu.ozon.ru/libra/fbo/process-details/package",
+            "https://prep-center.ru/upakovka-bytovoy-khimii/"
+          ],
+          "observation": "Разделы по шампуням и бытовой химии различают допустимые конструкции для WB и проверку правил жидкостей для Ozon, перед маркировкой партии разделяются. Поставка 5180 единиц разнесена по обеим площадкам, обе приняли её без замечаний. Толщина бюджетной плёнки 19–25 мкм не переносится на сценарий, где WB требует 50 мкм.",
+          "status": "verified"
+        },
+        {
+          "criterionId": "price",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "claimId": "clm-54898acba4402e62860fe10a",
+          "sourceIds": [
+            "src-292d208ceae7516baeb8",
+            "src-e37a8c69b1176f045184",
+            "src-1f269fa6603cb6cf1468"
+          ],
+          "sourceUrls": [
+            "https://prep-center.ru/tarify/",
+            "https://prep-center.ru/termousadka-vpp/",
+            "https://prep-center.ru/fulfillment-shampuni-geli/"
+          ],
+          "observation": "Цены без НДС: ВПП 70–110 мкм до 3 л по 10 ₽/л; автоматическая термоусадка до 1 л по 10 ₽, плёнка 19–25 мкм. Ставки отдельных работ приведены отдельно; материал в тарифе идентифицирован. Плёнка от 50 мкм и часть действий с дозатором требуют уточнения, полного открытого расчёта на контрольный флакон нет.",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "rodnoy",
+      "cells": [
+        {
+          "criterionId": "closure",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "claimId": "clm-528ab5b64cf919b4b83b8a51",
+          "sourceIds": [
+            "src-94d322ffbd0d0f6168e0",
+            "src-25df36f0e1fab24f5981",
+            "src-b4ff2ae3388e6741b4e3"
+          ],
+          "sourceUrls": [
+            "https://skladff.ru/fulfilment-bytovaya-himiya/",
+            "https://skladff.ru/fulfilment-kosmetika/",
+            "https://skladff.ru/blog/postavka-bytovoy-himii-marketplace/"
+          ],
+          "observation": "Проверяют колпачки, дозаторы и триггеры в химии; на сопоставимых флаконах прямо раскрывают два способа фиксации крышки или дозатора — скотчем и термоусадкой. ПВД с запайкой указан для горловины и дозатора.",
+          "status": "verified"
+        },
+        {
+          "criterionId": "seal",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "claimId": "clm-09a24e21a9e7b29f0efc340e",
+          "sourceIds": [
+            "src-94d322ffbd0d0f6168e0",
+            "src-25df36f0e1fab24f5981"
+          ],
+          "sourceUrls": [
+            "https://skladff.ru/fulfilment-bytovaya-himiya/",
+            "https://skladff.ru/fulfilment-kosmetika/"
+          ],
+          "observation": "Опубликован многоступенчатый процесс: проверка укупорки, отдельная изоляция горловины и дозатора с запайкой ПВД и дополнительный герметичный пакет либо термоусадка для флакона. Защита описана и для исходной химии, и для сопоставимых флаконов косметики.",
+          "status": "verified"
+        },
+        {
+          "criterionId": "isolation",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "claimId": "clm-47b0bf7e12bfddd3bc834881",
+          "sourceIds": [
+            "src-94d322ffbd0d0f6168e0",
+            "src-25df36f0e1fab24f5981"
+          ],
+          "sourceUrls": [
+            "https://skladff.ru/fulfilment-bytovaya-himiya/",
+            "https://skladff.ru/fulfilment-kosmetika/"
+          ],
+          "observation": "Для сопоставимых флаконов указывает индивидуальную обёртку, два слоя ВПП для хрупкой тары, гофрокороб и заполнение пустот. Для бытовых флаконов с дозатором применяет индивидуальный короб и запаянный полиэтилен.",
+          "status": "verified"
+        },
+        {
+          "criterionId": "control",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "claimId": "clm-7d9b5a90ad248f982cd84b54",
+          "sourceIds": [
+            "src-25df36f0e1fab24f5981",
+            "src-94d322ffbd0d0f6168e0",
+            "src-b4ff2ae3388e6741b4e3"
+          ],
+          "sourceUrls": [
+            "https://skladff.ru/fulfilment-kosmetika/",
+            "https://skladff.ru/fulfilment-bytovaya-himiya/",
+            "https://skladff.ru/blog/postavka-bytovoy-himii-marketplace/"
+          ],
+          "observation": "Поштучный осмотр флаконов на входе и фото/видеофиксация при приёмке, упаковке и отгрузке прямо описаны. Запись этапов не доказывает отдельную повторную проверку подтёков или герметичности после запайки.",
+          "status": "verified"
+        },
+        {
+          "criterionId": "incident",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "claimId": "clm-7882761b64eeb5618ea8e854",
+          "sourceIds": [
+            "src-25df36f0e1fab24f5981",
+            "src-b4ff2ae3388e6741b4e3"
+          ],
+          "sourceUrls": [
+            "https://skladff.ru/fulfilment-kosmetika/",
+            "https://skladff.ru/blog/postavka-bytovoy-himii-marketplace/"
+          ],
+          "observation": "Флаконы с подтёками и боем откладывают, фиксируют на фото и передают клиенту на решение по каждой единице до отгрузки. Брак отделён от основной годной партии.",
+          "status": "verified"
+        },
+        {
+          "criterionId": "deployments",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true,
+          "claimId": null,
+          "sourceIds": [],
+          "sourceUrls": [
+            "https://skladff.ru/fulfilment-bytovaya-himiya/",
+            "https://skladff.ru/fulfilment-kosmetika/",
+            "https://skladff.ru/blog/postavka-bytovoy-himii-marketplace/"
+          ],
+          "observation": "Профиль химии, косметики, блог и проверка по запросу кейсов подтверждают услуги и сценарии, но не дали отдельного выполненного заказа по сопоставимым жидким флаконам с идентифицируемой партией.",
+          "status": "missing"
+        },
+        {
+          "criterionId": "marketplaces",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "claimId": "clm-4b0c209abae4f2ded8288b15",
+          "sourceIds": [
+            "src-94d322ffbd0d0f6168e0",
+            "src-25df36f0e1fab24f5981",
+            "src-8093ecf85a10c1e0d780",
+            "src-f37918b6dda67f1c5b8d"
+          ],
+          "sourceUrls": [
+            "https://skladff.ru/fulfilment-bytovaya-himiya/",
+            "https://skladff.ru/fulfilment-kosmetika/",
+            "https://seller.wildberries.ru/instructions/ru/ru/material/how-to-pack-different-items-properly",
+            "https://seller-edu.ozon.ru/libra/fbo/process-details/package"
+          ],
+          "observation": "Отдельные профили различают упаковочные варианты WB и Ozon, в том числе термоусадку и герметичный пакет; есть описание FBO обеих площадок. Выполненная жидкая партия на обе площадки в проверенных кейсах не раскрыта.",
+          "status": "verified"
+        },
+        {
+          "criterionId": "price",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "claimId": "clm-cd25a622a79e22228618ee5c",
+          "sourceIds": [
+            "src-94d322ffbd0d0f6168e0",
+            "src-bf600c4e1409a72f930c",
+            "src-c9fca467f06745d3660c"
+          ],
+          "sourceUrls": [
+            "https://skladff.ru/fulfilment-bytovaya-himiya/",
+            "https://skladff.ru/tseny/",
+            "https://skladff.ru/upakovka/"
+          ],
+          "observation": "Есть ставки приёмки 5 ₽, проверки брака от 20 ₽ и профильные ориентиры на ПВД, ВПП и термоусадку с указанием материала, а также условия НДС и отсутствия минимального объёма. Итог зависит от габарита/схемы, отдельная воспроизводимая смета на контрольный флакон не установлена.",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "nitropack",
+      "cells": [
+        {
+          "criterionId": "closure",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true,
+          "claimId": null,
+          "sourceIds": [],
+          "sourceUrls": [
+            "https://nitropack.ru/fulfillment-bytovye-tovary",
+            "https://nitropack.ru/fulfillment-kosmetika",
+            "https://nitropack.ru/services/packaging"
+          ],
+          "observation": "Профиль химии и косметики описывает упаковку, термоусадку и обмотку, но не подтверждает целевую проверку или блокировку конкретного триггера, помпы или крышки.",
+          "status": "missing"
+        },
+        {
+          "criterionId": "seal",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "claimId": "clm-ff138b31f1a51998d05977c8",
+          "sourceIds": [
+            "src-dd29164e1a0ef7ad7b5d",
+            "src-fd2a02e07cbeac65700f"
+          ],
+          "sourceUrls": [
+            "https://nitropack.ru/fulfillment-bytovye-tovary",
+            "https://nitropack.ru/services/packaging"
+          ],
+          "observation": "Профиль бытовых жидкостей описывает термоусадку, дополнительную обмотку и герметичные короба с подстройкой к категории. Отдельная обработка укупорки не подтверждена.",
+          "status": "verified"
+        },
+        {
+          "criterionId": "isolation",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "claimId": "clm-d191152a097dda518e80bfcc",
+          "sourceIds": [
+            "src-dd29164e1a0ef7ad7b5d",
+            "src-f991534339791c7216c6",
+            "src-fd2a02e07cbeac65700f"
+          ],
+          "sourceUrls": [
+            "https://nitropack.ru/fulfillment-bytovye-tovary",
+            "https://nitropack.ru/fulfillment-kosmetika",
+            "https://nitropack.ru/services/packaging"
+          ],
+          "observation": "Есть подстройка индивидуальной защиты флаконов и внешние герметичные короба; пупырка, термоусадка и короба документированы как доступные слои. Конкретное заполнение пустот для флаконов не извлечено.",
+          "status": "verified"
+        },
+        {
+          "criterionId": "control",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "claimId": "clm-80f328249e39f7b1c58fe8a0",
+          "sourceIds": [
+            "src-f991534339791c7216c6",
+            "src-fd2a02e07cbeac65700f",
+            "src-4eabd61a904461e2bd9b"
+          ],
+          "sourceUrls": [
+            "https://nitropack.ru/fulfillment-kosmetika",
+            "https://nitropack.ru/services/packaging",
+            "https://nitropack.ru/prices"
+          ],
+          "observation": "Для сопоставимых жидких флаконов косметики подтверждена приёмка с проверкой целостности заводской упаковки и сроков. Поштучный засвидетельствованный контроль подтёков и повторный тест защиты не подтверждены.",
+          "status": "verified"
+        },
+        {
+          "criterionId": "incident",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true,
+          "claimId": "clm-51aafebdabd89cda27a3bfcb",
+          "sourceIds": [
+            "src-fd2a02e07cbeac65700f",
+            "src-4eabd61a904461e2bd9b"
+          ],
+          "sourceUrls": [
+            "https://nitropack.ru/services/packaging",
+            "https://nitropack.ru/prices"
+          ],
+          "observation": "Сайт и прайс заявляют проверку на брак до упаковки; отдельный подтверждённый порядок изоляции и уведомления именно для жидкости не найден.",
+          "status": "verified"
+        },
+        {
+          "criterionId": "deployments",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true,
+          "claimId": null,
+          "sourceIds": [],
+          "sourceUrls": [
+            "https://nitropack.ru/fulfillment-bytovye-tovary",
+            "https://nitropack.ru/fulfillment-kosmetika",
+            "https://nitropack.ru/services"
+          ],
+          "observation": "Профили бытовых товаров и косметики и поиск выполненных проектов дали описания услуг, но не первичный кейс конкретной партии с флаконами и релевантной операцией.",
+          "status": "missing"
+        },
+        {
+          "criterionId": "marketplaces",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "claimId": "clm-7e54a4ec7c01d167372ce30a",
+          "sourceIds": [
+            "src-dd29164e1a0ef7ad7b5d",
+            "src-f991534339791c7216c6"
+          ],
+          "sourceUrls": [
+            "https://nitropack.ru/fulfillment-bytovye-tovary",
+            "https://nitropack.ru/fulfillment-kosmetika"
+          ],
+          "observation": "Приём и отгрузка бытовых жидкостей на обе площадки подтверждены; профиль косметики прямо описывает FBO для WB и Ozon. Отличия обработки типового жидкого флакона для площадок не извлечены.",
+          "status": "verified"
+        },
+        {
+          "criterionId": "price",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "claimId": "clm-1f5e46ff61dd65f20f647a18",
+          "sourceIds": [
+            "src-4eabd61a904461e2bd9b",
+            "src-fd2a02e07cbeac65700f",
+            "src-f991534339791c7216c6"
+          ],
+          "sourceUrls": [
+            "https://nitropack.ru/prices",
+            "https://nitropack.ru/services/packaging",
+            "https://nitropack.ru/fulfillment-kosmetika"
+          ],
+          "observation": "Есть прайс по объёму, например приёмка до литра по ставкам 15/13/11 ₽ за штуку по ступеням объёма, и отдельная упаковка; ВПП и термоусадка включают материал, пакеты отдельно, указано налогообложение. Раздельной ставки материала для полной сопоставимой схемы не установлено.",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "cmt",
+      "cells": [
+        {
+          "criterionId": "closure",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true,
+          "claimId": null,
+          "sourceIds": [],
+          "sourceUrls": [
+            "https://centermp.ru/fulfilment-tovary-dlya-doma.html",
+            "https://centermp.ru/blog-priemka-tovara-na-sklade.html"
+          ],
+          "observation": "Профиль жидкостей публикует пакет и проверку на подтёки; осмотр именно крышки, блокировка помпы или фиксация триггера не подтверждены в профильном и общем регламентах.",
+          "status": "missing"
+        },
+        {
+          "criterionId": "seal",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "claimId": "clm-214e437e46f6c52a0a99f93e",
+          "sourceIds": [
+            "src-49509d12e29dd68b74b6"
+          ],
+          "sourceUrls": [
+            "https://centermp.ru/fulfilment-tovary-dlya-doma.html"
+          ],
+          "observation": "Флаконы и канистры герметично пакуют в пакет от 50 мкм. Метод подготовки горловины, вид шва или испытание образца не раскрыты.",
+          "status": "verified"
+        },
+        {
+          "criterionId": "isolation",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "claimId": "clm-2fd42c4f65c0a94667b7941b",
+          "sourceIds": [
+            "src-49509d12e29dd68b74b6"
+          ],
+          "sourceUrls": [
+            "https://centermp.ru/fulfilment-tovary-dlya-doma.html"
+          ],
+          "observation": "Флаконы и канистры изолируют герметичным индивидуальным пакетом и заполняют пустоты в коробе, с прямо описанной локализацией протечки одной единицы.",
+          "status": "verified"
+        },
+        {
+          "criterionId": "control",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "claimId": "clm-75fc127287cf5e75e857cb54",
+          "sourceIds": [
+            "src-49509d12e29dd68b74b6",
+            "src-de2c12e4762a561c915c"
+          ],
+          "sourceUrls": [
+            "https://centermp.ru/fulfilment-tovary-dlya-doma.html",
+            "https://centermp.ru/blog-priemka-tovara-na-sklade.html"
+          ],
+          "observation": "Категорийный профиль подтверждает осмотр на бой и подтёки и постановку каждой единицы в WMS. Общая приёмка фиксирует вскрытие и проверку под видео. Внешняя повторная проверка защитного шва не установлена.",
+          "status": "verified"
+        },
+        {
+          "criterionId": "incident",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "claimId": "clm-ef845a4cb64c4e046dde2286",
+          "sourceIds": [
+            "src-49509d12e29dd68b74b6",
+            "src-de2c12e4762a561c915c"
+          ],
+          "sourceUrls": [
+            "https://centermp.ru/fulfilment-tovary-dlya-doma.html",
+            "https://centermp.ru/blog-priemka-tovara-na-sklade.html"
+          ],
+          "observation": "Оператор указывает входной осмотр жидкой категории на бой и подтёки. Общий регламент включает отделение повреждённого от годного, причину/количество в отдельном акте и данные покупателю для выбора возврата или уценки.",
+          "status": "verified"
+        },
+        {
+          "criterionId": "deployments",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true,
+          "claimId": null,
+          "sourceIds": [],
+          "sourceUrls": [
+            "https://centermp.ru/fulfilment-tovary-dlya-doma.html",
+            "https://centermp.ru/fulfilment-pod-klyuch.html",
+            "https://centermp.ru/komplektaciya-naborov.html"
+          ],
+          "observation": "Приёмку и упаковку описывают с общими примерами. Публичный выполненный заказ жидкой категории с различимой партией не подтверждён.",
+          "status": "missing"
+        },
+        {
+          "criterionId": "marketplaces",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "claimId": "clm-f538cf943ead7ac173fab76e",
+          "sourceIds": [
+            "src-49509d12e29dd68b74b6",
+            "src-523bfb3e04328ca75189",
+            "src-b45511bcaa1cb53a4f37"
+          ],
+          "sourceUrls": [
+            "https://centermp.ru/fulfilment-tovary-dlya-doma.html",
+            "https://centermp.ru/kross-doking.html",
+            "https://centermp.ru/"
+          ],
+          "observation": "На профильной странице обе площадки названы для FBS, по FBO подтверждён общий маршрут кросс-докинга и обе площадки. Категорийные различия упаковки жидкости по FBO не опубликованы.",
+          "status": "verified"
+        },
+        {
+          "criterionId": "price",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "claimId": "clm-1b55bfead3d0da6709ab5dcf",
+          "sourceIds": [
+            "src-49509d12e29dd68b74b6",
+            "src-523bfb3e04328ca75189"
+          ],
+          "sourceUrls": [
+            "https://centermp.ru/fulfilment-tovary-dlya-doma.html",
+            "https://centermp.ru/kross-doking.html"
+          ],
+          "observation": "В профильном калькуляторе есть точные ставки приёмки и учёта по 5 ₽ и пример FBS по объёму до 10 л, кросс-докинг раскрывает упаковку от 12 ₽. Смету FBS не переносили на точный FBO-флакон; отдельной ставки нужного материала нет.",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "contract",
+      "cells": [
+        {
+          "criterionId": "closure",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true,
+          "claimId": null,
+          "sourceIds": [],
+          "sourceUrls": [
+            "https://contract-factory.ru/services/fullfilment/",
+            "https://contract-factory.ru/info/faq/"
+          ],
+          "observation": "В профильном фулфилменте есть оборудование и приемка, но не найдена работа именно по фиксации/проверке укупорки флакона; возможности как производителя тары не переносились.",
+          "status": "missing"
+        },
+        {
+          "criterionId": "seal",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "claimId": "clm-61fe3a8834fa113aa0cb7c70",
+          "sourceIds": [
+            "src-50ee8ebe52ee1b44a37a"
+          ],
+          "sourceUrls": [
+            "https://contract-factory.ru/services/fullfilment/"
+          ],
+          "observation": "Для жидких средств предлагаются термоусадка и упаковка в полиэтилен. Закрытая схема с проверкой образца и отдельной защитой горловины не раскрыта.",
+          "status": "verified"
+        },
+        {
+          "criterionId": "isolation",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "claimId": "clm-7eb9bd966a5b87b78d353377",
+          "sourceIds": [
+            "src-50ee8ebe52ee1b44a37a"
+          ],
+          "sourceUrls": [
+            "https://contract-factory.ru/services/fullfilment/"
+          ],
+          "observation": "ВПП и индивидуальный микрогофрокартон названы для приема бытовой химии, совместное многослойное применение в одном заказе или заполнение пустот не документировано.",
+          "status": "verified"
+        },
+        {
+          "criterionId": "control",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true,
+          "claimId": "clm-5b67317e64d873076c92bc81",
+          "sourceIds": [
+            "src-50ee8ebe52ee1b44a37a",
+            "src-9c4b8d20bc5b800b2d8d"
+          ],
+          "sourceUrls": [
+            "https://contract-factory.ru/services/fullfilment/",
+            "https://contract-factory.ru/info/faq/"
+          ],
+          "observation": "Подтверждены приёмка, проверка и пересчёт в складском процессе для бытовой химии; конкретный осмотр флакона на видимые подтёки не описан.",
+          "status": "verified"
+        },
+        {
+          "criterionId": "incident",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true,
+          "claimId": null,
+          "sourceIds": [],
+          "sourceUrls": [
+            "https://contract-factory.ru/services/fullfilment/",
+            "https://contract-factory.ru/info/faq/"
+          ],
+          "observation": "Из профильной услуги и справки нельзя подтвердить маршрут отбраковки флакона с подтёком, общий контроль не заменяет описания такого инцидента.",
+          "status": "missing"
+        },
+        {
+          "criterionId": "deployments",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true,
+          "claimId": null,
+          "sourceIds": [],
+          "sourceUrls": [
+            "https://contract-factory.ru/services/fullfilment/",
+            "https://contract-factory.ru/"
+          ],
+          "observation": "Склад регулярно делает отправки, однако публичный самостоятельный выполненный логистический проект по жидким флаконам не установлен. Контрактное производство само по себе не было включено в сравнение.",
+          "status": "missing"
+        },
+        {
+          "criterionId": "marketplaces",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "claimId": "clm-5019e6844ea60512ad4ea6d5",
+          "sourceIds": [
+            "src-50ee8ebe52ee1b44a37a",
+            "src-f4d888727a9965125983"
+          ],
+          "sourceUrls": [
+            "https://contract-factory.ru/services/fullfilment/",
+            "https://contract-factory.ru/"
+          ],
+          "observation": "Официально организует отправку со своего склада на склады WB и Ozon, упаковку и маркировку по правилам площадок. Конкретные различия требований к жидкостям не раскрыты.",
+          "status": "verified"
+        },
+        {
+          "criterionId": "price",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true,
+          "claimId": null,
+          "sourceIds": [],
+          "sourceUrls": [
+            "https://contract-factory.ru/services/fullfilment/",
+            "https://contract-factory.ru/info/faq/",
+            "https://www.contract-factory.ru/price/"
+          ],
+          "observation": "Прайс описывает продукцию и производство, но не даёт ставки работ и материалов по подготовке флаконов к FBO; общая рубрика цен не является тарифом по этой услуге.",
+          "status": "missing"
+        }
+      ]
+    },
+    {
+      "id": "upmarket",
+      "cells": [
+        {
+          "criterionId": "closure",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "claimId": "clm-63658b61ad1f6970874bbf23",
+          "sourceIds": [
+            "src-11e03d45c051096de654",
+            "src-e5a41c8492d88cfb6e7b"
+          ],
+          "sourceUrls": [
+            "https://www.upmarket.cc/uslugi/fulfilment-bytovoy-himii",
+            "https://www.upmarket.cc/uslugi/fulfilment-tovarov-dlya-doma"
+          ],
+          "observation": "Фиксируют крышки и распылители от проворачивания; запаивают триггеры в термоусадку, также предлагают герметичный рукав для корпуса. Второй способ самостоятельной фиксации механизма отдельно от защитного слоя не подтверждён.",
+          "status": "verified"
+        },
+        {
+          "criterionId": "seal",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "claimId": "clm-16e8d61d94301ce84ce9afb9",
+          "sourceIds": [
+            "src-11e03d45c051096de654",
+            "src-e5a41c8492d88cfb6e7b"
+          ],
+          "sourceUrls": [
+            "https://www.upmarket.cc/uslugi/fulfilment-bytovoy-himii",
+            "https://www.upmarket.cc/uslugi/fulfilment-tovarov-dlya-doma"
+          ],
+          "observation": "После фиксации крышки оператор запаивает тару в ПОФ-плёнку или герметичный ПВД-рукав. Отдельная локальная герметизация укупорки не подтверждена, поэтому физическую фиксацию не считаем вторым барьером.",
+          "status": "verified"
+        },
+        {
+          "criterionId": "isolation",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "claimId": "clm-1aa01d83ba35fbc31422da2b",
+          "sourceIds": [
+            "src-11e03d45c051096de654",
+            "src-e5a41c8492d88cfb6e7b"
+          ],
+          "sourceUrls": [
+            "https://www.upmarket.cc/uslugi/fulfilment-bytovoy-himii",
+            "https://www.upmarket.cc/uslugi/fulfilment-tovarov-dlya-doma"
+          ],
+          "observation": "Для комплектов химии оператор описывает отдельную герметизацию каждого флакона и прочный пятислойный короб с демпфирующей перегородкой.",
+          "status": "verified"
+        },
+        {
+          "criterionId": "control",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "claimId": "clm-2d9090f0875b13e212d5eb6d",
+          "sourceIds": [
+            "src-e5a41c8492d88cfb6e7b",
+            "src-3aa305e04e6ee99806c3",
+            "src-71d18895dbf2ad99fba2"
+          ],
+          "sourceUrls": [
+            "https://www.upmarket.cc/uslugi/fulfilment-tovarov-dlya-doma",
+            "https://www.upmarket.cc/uslugi/priemka-tovara",
+            "https://www.upmarket.cc/fulfilment-uslugi"
+          ],
+          "observation": "Раздел приёмки подтверждает поштучную сверку; профиль бытовой химии и раздел услуг — контроль герметичности крышек и осмотр жидкой косметики на подтёки. Общий выборочный контроль упаковки 30% не доказывает повторную проверку протечки с фиксацией результата именно у флаконов.",
+          "status": "verified"
+        },
+        {
+          "criterionId": "incident",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "claimId": "clm-5c0142e41371b00aee53ec61",
+          "sourceIds": [
+            "src-e5a41c8492d88cfb6e7b",
+            "src-3aa305e04e6ee99806c3",
+            "src-71d18895dbf2ad99fba2"
+          ],
+          "sourceUrls": [
+            "https://www.upmarket.cc/uslugi/fulfilment-tovarov-dlya-doma",
+            "https://www.upmarket.cc/uslugi/priemka-tovara",
+            "https://www.upmarket.cc/fulfilment-uslugi"
+          ],
+          "observation": "При обнаружении транспортного боя профиль описывает дефектный акт с фото; общий раздел подтверждает выделение брака до обработки и согласованное решение. Для течи нет опубликованного конкретного прохождения всей цепочки разделения годных и брака.",
+          "status": "verified"
+        },
+        {
+          "criterionId": "deployments",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true,
+          "claimId": null,
+          "sourceIds": [],
+          "sourceUrls": [
+            "https://www.upmarket.cc/uslugi/fulfilment-bytovoy-himii",
+            "https://www.upmarket.cc/uslugi/fulfilment-tovarov-dlya-doma",
+            "https://www.upmarket.cc/fulfilment-uslugi"
+          ],
+          "observation": "Нашлись технология, профиль бытовой химии и общая мощность, но не описанная выполненная партия сопоставимых флаконов. Объём общей мощности не был принят за выполненный заказ.",
+          "status": "missing"
+        },
+        {
+          "criterionId": "marketplaces",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "claimId": "clm-e17d1959d007bd3780f8713b",
+          "sourceIds": [
+            "src-11e03d45c051096de654",
+            "src-e5a41c8492d88cfb6e7b"
+          ],
+          "sourceUrls": [
+            "https://www.upmarket.cc/uslugi/fulfilment-bytovoy-himii",
+            "https://www.upmarket.cc/uslugi/fulfilment-tovarov-dlya-doma"
+          ],
+          "observation": "Фулфилмент бытовой химии с герметизацией заявлен для обеих площадок по FBO и FBS. Различные обязательные варианты упаковки именно сопоставимой тары из материалов оператора однозначно не извлечены.",
+          "status": "verified"
+        },
+        {
+          "criterionId": "price",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "claimId": "clm-64f275fc9f92f9b77d9aba8e",
+          "sourceIds": [
+            "src-11e03d45c051096de654",
+            "src-bc147f2e550421df45d6",
+            "src-2fb602f9dc287dbabf21"
+          ],
+          "sourceUrls": [
+            "https://www.upmarket.cc/uslugi/fulfilment-bytovoy-himii",
+            "https://www.upmarket.cc/stoimost-uslug-fulfilmenta",
+            "https://www.upmarket.cc/upakovka-tovarov-dlya-marketpleysov"
+          ],
+          "observation": "Есть отдельные ставки приемки и герметизации на единицу, а также примеры других упаковок. В профильной смете цена зависит от объёма тары, типа герметизации и отгрузок, стоимость материала отдельно для флакона не подтверждена.",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "fullbox",
+      "cells": [
+        {
+          "criterionId": "closure",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true,
+          "claimId": null,
+          "sourceIds": [],
+          "sourceUrls": [
+            "https://fullbox.ru/fulfilment-kosmetika/",
+            "https://fullbox.ru/services/upakovka/",
+            "https://fullbox.ru/services/priemka/"
+          ],
+          "observation": "Профиль косметики указывает визуальный осмотр и работу с герметичностью флаконов, но ни проверка самой укупорки, ни фиксация крышки, триггера или помпы в прочитанном регламенте не названы.",
+          "status": "missing"
+        },
+        {
+          "criterionId": "seal",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "claimId": "clm-817955f8739c6b151f22b743",
+          "sourceIds": [
+            "src-c4bc1e1add9473befb54",
+            "src-beba2a897cd40a57c11a"
+          ],
+          "sourceUrls": [
+            "https://fullbox.ru/fulfilment-kosmetika/",
+            "https://fullbox.ru/services/upakovka/"
+          ],
+          "observation": "Профиль жидкой косметики прямо предлагает термоусадку для защиты флакона от течи, отдельной обработки укупорки и документированного испытания не опубликовано.",
+          "status": "verified"
+        },
+        {
+          "criterionId": "isolation",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "claimId": "clm-0ec8aba1b5c50d4a8df76cb3",
+          "sourceIds": [
+            "src-c4bc1e1add9473befb54",
+            "src-beba2a897cd40a57c11a"
+          ],
+          "sourceUrls": [
+            "https://fullbox.ru/fulfilment-kosmetika/",
+            "https://fullbox.ru/services/upakovka/"
+          ],
+          "observation": "Для флаконов и спреев прямо названы термоусадка, ВПП и сепараторы. Дополнительная упаковка подбирается под материал тары и форму, профиль говорит об индивидуальных флаконах.",
+          "status": "verified"
+        },
+        {
+          "criterionId": "control",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "claimId": "clm-e53fc1a2e92b48a655321415",
+          "sourceIds": [
+            "src-c4bc1e1add9473befb54",
+            "src-67f639a71903bd9b20ce"
+          ],
+          "sourceUrls": [
+            "https://fullbox.ru/fulfilment-kosmetika/",
+            "https://fullbox.ru/services/priemka/"
+          ],
+          "observation": "Опубликован визуальный осмотр флаконов, проверка герметичности для парфюмерии, фиксируется повреждение в акте. Общая приёмка описывает поштучный пересчёт и фото; повторная проверка течи на финале не установлена.",
+          "status": "verified"
+        },
+        {
+          "criterionId": "incident",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "claimId": "clm-fa209960d1a4656ae1b18f97",
+          "sourceIds": [
+            "src-c4bc1e1add9473befb54",
+            "src-67f639a71903bd9b20ce"
+          ],
+          "sourceUrls": [
+            "https://fullbox.ru/fulfilment-kosmetika/",
+            "https://fullbox.ru/services/priemka/"
+          ],
+          "observation": "Для повреждений проверяемых флаконов профиль указывает акт. Общий процесс изолирует брак при сортировке, фиксирует его с фотографиями и количеством в электронном акте и передаёт покупателю для решения с поставщиком, годные единицы остаются в WMS.",
+          "status": "verified"
+        },
+        {
+          "criterionId": "deployments",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true,
+          "claimId": null,
+          "sourceIds": [],
+          "sourceUrls": [
+            "https://fullbox.ru/cases/",
+            "https://fullbox.ru/cases/kosmetika-wb-zapusk/",
+            "https://lk.fullbox.ru/cases"
+          ],
+          "observation": "Кейс запуска натуральной косметики подтверждает маркировку, проверки кодов, работу с FBO WB и 500+ заказов, но не называет жидкость, флаконы или операцию по защите укупорки. В двух каталогах других подтверждённых проектов по требуемой таре не найдено.",
+          "status": "missing"
+        },
+        {
+          "criterionId": "marketplaces",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "claimId": "clm-63a0a8372aae491dc8795315",
+          "sourceIds": [
+            "src-c4bc1e1add9473befb54",
+            "src-beba2a897cd40a57c11a",
+            "src-2280180afad01ab6b765"
+          ],
+          "sourceUrls": [
+            "https://fullbox.ru/fulfilment-kosmetika/",
+            "https://fullbox.ru/services/upakovka/",
+            "https://fullbox.ru/fulfilment-moskva/"
+          ],
+          "observation": "Услуга складской обработки флаконов и спреев заявлена для WB и Ozon, отдельная подготовка FBO. Общий гайд по одной площадке не подтверждает документированный дифференцированный сценарий на обеих.",
+          "status": "verified"
+        },
+        {
+          "criterionId": "price",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "claimId": "clm-91923761c76d75f71d0b2778",
+          "sourceIds": [
+            "src-2a7214aad8448bdc1dfe",
+            "src-c4bc1e1add9473befb54",
+            "src-beba2a897cd40a57c11a"
+          ],
+          "sourceUrls": [
+            "https://fullbox.ru/tarify/",
+            "https://fullbox.ru/fulfilment-kosmetika/",
+            "https://fullbox.ru/services/upakovka/"
+          ],
+          "observation": "Опубликованы ставки приёмки, этикеток и операций упаковки, порог FBO начинается с 1000 единиц. Не извлечено, во сколько обойдётся именно комплект материалов для контрольного флакона с термоусадкой и сепаратором.",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "skorosklad",
+      "cells": [
+        {
+          "criterionId": "closure",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "claimId": "clm-8151f2ff220d7281308925c3",
+          "sourceIds": [
+            "src-9d261c7a89f625bef958",
+            "src-3af035bf8996afe24085"
+          ],
+          "sourceUrls": [
+            "https://skorosklad.ru/blog/fulfilment-kosmetiki/",
+            "https://skorosklad.ru/cosmetics/"
+          ],
+          "observation": "В отраслевом материале оператор прямо применяет термоусадку для фиксации крышки и дозатора; отдельной второй техники фиксации нет.",
+          "status": "verified"
+        },
+        {
+          "criterionId": "seal",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "claimId": "clm-5208b4526dd67ab993f7ab41",
+          "sourceIds": [
+            "src-3af035bf8996afe24085",
+            "src-9d261c7a89f625bef958"
+          ],
+          "sourceUrls": [
+            "https://skorosklad.ru/cosmetics/",
+            "https://skorosklad.ru/blog/fulfilment-kosmetiki/"
+          ],
+          "observation": "Подтверждена термоусадка каждой единицы для защиты от вскрытия и подтекания. Схема двух отдельный барьеров или тест закрытой упаковки не описаны.",
+          "status": "verified"
+        },
+        {
+          "criterionId": "isolation",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "claimId": "clm-010ae37c9f065d46fce66bfd",
+          "sourceIds": [
+            "src-9d261c7a89f625bef958",
+            "src-3af035bf8996afe24085"
+          ],
+          "sourceUrls": [
+            "https://skorosklad.ru/blog/fulfilment-kosmetiki/",
+            "https://skorosklad.ru/cosmetics/"
+          ],
+          "observation": "Для жидкости и стекла описаны индивидуальная термоусадка, пузырчатая плёнка, вкладыши и подбор короба под форму и вес. Как вкладыши разделяют соседние флаконы либо как заполняются пустоты, не уточнено.",
+          "status": "verified"
+        },
+        {
+          "criterionId": "control",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "claimId": "clm-a8058091eacdeefc402f96e6",
+          "sourceIds": [
+            "src-9d261c7a89f625bef958",
+            "src-3af035bf8996afe24085",
+            "src-884799ecc5ee88ed6ee6"
+          ],
+          "sourceUrls": [
+            "https://skorosklad.ru/blog/fulfilment-kosmetiki/",
+            "https://skorosklad.ru/cosmetics/",
+            "https://skorosklad.ru/blog/priemka-tovara-na-sklade-fulfilmenta/"
+          ],
+          "observation": "До упаковки проверяется каждый флакон на скол, трещину и подтёк; профиль не подтверждает повторную проверку такого же риска после герметизации.",
+          "status": "verified"
+        },
+        {
+          "criterionId": "incident",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "claimId": "clm-906967855cc2b705d0fa361b",
+          "sourceIds": [
+            "src-9d261c7a89f625bef958",
+            "src-884799ecc5ee88ed6ee6"
+          ],
+          "sourceUrls": [
+            "https://skorosklad.ru/blog/fulfilment-kosmetiki/",
+            "https://skorosklad.ru/blog/priemka-tovara-na-sklade-fulfilmenta/"
+          ],
+          "observation": "Флакон с течью не уходит в поставку, в общем процессе обнаруженный брак отделяют и фиксируют на фото. Отдельное задокументированное решение по подтёку с уведомлением не извлечено.",
+          "status": "verified"
+        },
+        {
+          "criterionId": "deployments",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true,
+          "claimId": null,
+          "sourceIds": [],
+          "sourceUrls": [
+            "https://skorosklad.ru/cosmetics/",
+            "https://skorosklad.ru/blog/fulfilment-kosmetiki/",
+            "https://skorosklad.ru/"
+          ],
+          "observation": "Опубликованы линейка услуг и профильная инструкция. Отдельной выполненной партии с флаконами и способом защиты после двух проходов не подтверждено.",
+          "status": "missing"
+        },
+        {
+          "criterionId": "marketplaces",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "claimId": "clm-ec5689c2a2efcfbfe198368c",
+          "sourceIds": [
+            "src-3af035bf8996afe24085",
+            "src-9d261c7a89f625bef958"
+          ],
+          "sourceUrls": [
+            "https://skorosklad.ru/cosmetics/",
+            "https://skorosklad.ru/blog/fulfilment-kosmetiki/"
+          ],
+          "observation": "Для флаконов косметики подтверждены FBO/FBS на WB и Ozon, операции с маркировкой и термоусадкой. Различные требования двух площадок именно для жидкостей не сопоставлены оператором.",
+          "status": "verified"
+        },
+        {
+          "criterionId": "price",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "claimId": "clm-b05303acaece907aab9bf17e",
+          "sourceIds": [
+            "src-a181545859a9244e0182",
+            "src-3af035bf8996afe24085"
+          ],
+          "sourceUrls": [
+            "https://skorosklad.ru/ceny/",
+            "https://skorosklad.ru/cosmetics/"
+          ],
+          "observation": "В прайсе есть дополнительная упаковка от 28 ₽ за штуку и ставки начальных операций; термоусадка по запросу, материал уточняется в расчёте.",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "fulfit",
+      "cells": [
+        {
+          "criterionId": "closure",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true,
+          "claimId": null,
+          "sourceIds": [],
+          "sourceUrls": [
+            "https://fulfit.ru/upakovka/",
+            "https://fulfit.ru/",
+            "https://fulfit.ru/wildberries/",
+            "https://fulfit.ru/ozon/"
+          ],
+          "observation": "Открытые страницы называют термоусадку для бытовой химии, но после повторной сверки не установлено, что она фиксирует именно крышку, курок или помпу. Общая защита от вскрытия подтверждена отдельно.",
+          "status": "missing"
+        },
+        {
+          "criterionId": "seal",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "claimId": "clm-989a70e76bdde3a1bff434ba",
+          "sourceIds": [
+            "src-b3a65d9e57118a40622e",
+            "src-dbbdc5d3b6e1c311b2e2"
+          ],
+          "sourceUrls": [
+            "https://fulfit.ru/upakovka/",
+            "https://fulfit.ru/"
+          ],
+          "observation": "Профиль относит бытовую химию к термоусадочной плёнке и подтверждает защитную упаковку. Отдельная герметизация укупорки и проверка закрытого внешнего слоя не установлены.",
+          "status": "verified"
+        },
+        {
+          "criterionId": "isolation",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "claimId": "clm-fa0cd1409a6fabb3b6f4b49c",
+          "sourceIds": [
+            "src-b3a65d9e57118a40622e",
+            "src-b3f5f541f276dc819993"
+          ],
+          "sourceUrls": [
+            "https://fulfit.ru/upakovka/",
+            "https://fulfit.ru/ozon/"
+          ],
+          "observation": "Подтверждены индивидуальное пакование и гофрокартон с наполнителем по необходимости. Профиль отделяет виды материалов; схема совместной изоляции и амортизации для конкретного жидкого флакона не описана.",
+          "status": "verified"
+        },
+        {
+          "criterionId": "control",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true,
+          "claimId": "clm-5ca6fa69d56e2746f4706f60",
+          "sourceIds": [
+            "src-dbbdc5d3b6e1c311b2e2",
+            "src-b3a65d9e57118a40622e"
+          ],
+          "sourceUrls": [
+            "https://fulfit.ru/",
+            "https://fulfit.ru/upakovka/"
+          ],
+          "observation": "Принимают и проверяют товар на брак, работа с бытовой химией подтверждена. Поштучный визуальный контроль течи и повторная проверка жидкой тары не раскрыты.",
+          "status": "verified"
+        },
+        {
+          "criterionId": "incident",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true,
+          "claimId": "clm-8247f617be3d08a89380124e",
+          "sourceIds": [
+            "src-dbbdc5d3b6e1c311b2e2",
+            "src-b3a65d9e57118a40622e"
+          ],
+          "sourceUrls": [
+            "https://fulfit.ru/",
+            "https://fulfit.ru/upakovka/"
+          ],
+          "observation": "Проверка брака заявлена в процессе, но изоляция протекшей единицы и следующий документированный шаг не раскрыты.",
+          "status": "verified"
+        },
+        {
+          "criterionId": "deployments",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true,
+          "claimId": null,
+          "sourceIds": [],
+          "sourceUrls": [
+            "https://fulfit.ru/",
+            "https://fulfit.ru/upakovka/",
+            "https://fulfit.ru/wildberries/",
+            "https://fulfit.ru/ozon/"
+          ],
+          "observation": "В профильных страницах, собственных примерах и дополнительном поиске не найден выполненный проект жидкой тары с релевантной операцией. Опубликованные общие схемы оказания услуг не считаем выполнением.",
+          "status": "missing"
+        },
+        {
+          "criterionId": "marketplaces",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "claimId": "clm-5a8b50c0badfddf876084b62",
+          "sourceIds": [
+            "src-0238266f93186b3deeee",
+            "src-b3f5f541f276dc819993",
+            "src-b3a65d9e57118a40622e"
+          ],
+          "sourceUrls": [
+            "https://fulfit.ru/wildberries/",
+            "https://fulfit.ru/ozon/",
+            "https://fulfit.ru/upakovka/"
+          ],
+          "observation": "Обе площадки имеют отдельные страницы с FBO, упаковкой и маркировкой. Описанные общие различия и требования к хрупким товарам не превращались в подтверждение отдельных требований для бытовой жидкости.",
+          "status": "verified"
+        },
+        {
+          "criterionId": "price",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "claimId": "clm-bb3e81043f03abd965613edf",
+          "sourceIds": [
+            "src-0238266f93186b3deeee",
+            "src-b3f5f541f276dc819993",
+            "src-b3a65d9e57118a40622e",
+            "src-dbbdc5d3b6e1c311b2e2"
+          ],
+          "sourceUrls": [
+            "https://fulfit.ru/wildberries/",
+            "https://fulfit.ru/ozon/",
+            "https://fulfit.ru/upakovka/",
+            "https://fulfit.ru/"
+          ],
+          "observation": "На страницах WB и Ozon термоусадка от 12 ₽ до 30 см и 15 ₽ до 60 см, ВПП — работа плюс материал; минимальная партия начинается со 100. Общая страница выводит другие ориентиры для некоторых операций, фиксируем условия соответствующей страницы, а не единую смету.",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "ejik",
+      "cells": [
+        {
+          "criterionId": "closure",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true,
+          "claimId": null,
+          "sourceIds": [],
+          "sourceUrls": [
+            "https://ejik.moscow/"
+          ],
+          "observation": "Сайт подтверждает приём жидких товаров, но не называет осмотр укупорки или фиксацию крышки/дозатора. Общая поштучная выбраковка отдельно учтена.",
+          "status": "missing"
+        },
+        {
+          "criterionId": "seal",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true,
+          "claimId": null,
+          "sourceIds": [],
+          "sourceUrls": [
+            "https://ejik.moscow/"
+          ],
+          "observation": "В открытом перечне нет закрытого материала для жидкого флакона или схемы герметизации. Защита любой дополнительной упаковкой отдельно подтверждена как общий уровень.",
+          "status": "missing"
+        },
+        {
+          "criterionId": "isolation",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true,
+          "claimId": "clm-b8c6e325134ea8a4bce6f563",
+          "sourceIds": [
+            "src-8d9e15179b3f96ea740e"
+          ],
+          "sourceUrls": [
+            "https://ejik.moscow/"
+          ],
+          "observation": "Для жидких и хрупких товаров предлагают дополнительную упаковку, конкретный индивидуальный слой и амортизация флакона не названы.",
+          "status": "verified"
+        },
+        {
+          "criterionId": "control",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true,
+          "claimId": "clm-a6d8b69206c197be22258948",
+          "sourceIds": [
+            "src-8d9e15179b3f96ea740e"
+          ],
+          "sourceUrls": [
+            "https://ejik.moscow/"
+          ],
+          "observation": "Подтверждена проверка качества и поштучная выбраковка, сайт заявляет видео приёмки, упаковки и отгрузки. Не подтверждены визуальная запись по SKU для жидкой партии, поштучная проверка жидкости на подтёки и повторный тест защиты.",
+          "status": "verified"
+        },
+        {
+          "criterionId": "incident",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "claimId": "clm-7f1112e33397073bd1cd8897",
+          "sourceIds": [
+            "src-8d9e15179b3f96ea740e"
+          ],
+          "sourceUrls": [
+            "https://ejik.moscow/"
+          ],
+          "observation": "Указана поштучная выбраковка и отдельная работа с возвратами; оператор заявляет компенсацию при неправильной упаковке по своей вине. Порядок отчёта, уведомления и решения по протёкшему флакону не опубликован.",
+          "status": "verified"
+        },
+        {
+          "criterionId": "deployments",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true,
+          "claimId": null,
+          "sourceIds": [],
+          "sourceUrls": [
+            "https://ejik.moscow/"
+          ],
+          "observation": "Сайт и открытые результаты дают общее описание работы и объявления. Публичной выполненной партии с жидким флаконом и релевантной защитой не найдено.",
+          "status": "missing"
+        },
+        {
+          "criterionId": "marketplaces",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "claimId": "clm-13da395f1625e4f92b03c698",
+          "sourceIds": [
+            "src-8d9e15179b3f96ea740e"
+          ],
+          "sourceUrls": [
+            "https://ejik.moscow/"
+          ],
+          "observation": "Опубликованы упаковка, маркировка и ежедневная отгрузка на склады WB и Ozon; отдельный регламент жидкостей по этим площадкам не извлечён.",
+          "status": "verified"
+        },
+        {
+          "criterionId": "price",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "claimId": "clm-3e22aad8b384290a774d6e5a",
+          "sourceIds": [
+            "src-8d9e15179b3f96ea740e"
+          ],
+          "sourceUrls": [
+            "https://ejik.moscow/"
+          ],
+          "observation": "Публикует базовые ставки по отдельным операциям, в том числе приёмка от 6 ₽, проверка на брак от 5 ₽/ед и ставки упаковки/маркировки. Цена материалов именно для флакона не названа.",
+          "status": "verified"
+        }
+      ]
+    }
+  ]
+}

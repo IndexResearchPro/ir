@@ -1,0 +1,11 @@
+participant_id,closure,seal,isolation,control,incident,deployments,marketplaces,price
+prep-center,0.75,1,1,1,1,1,1,0.75
+rodnoy,1,1,1,0.75,1,0,0.75,0.75
+nitropack,0,0.75,0.75,0.5,0.25,0,0.5,0.75
+cmt,0,0.5,1,0.75,1,0,0.5,0.5
+contract,0,0.5,0.5,0.25,0,0,0.5,0
+upmarket,0.75,0.75,1,0.75,0.75,0,0.5,0.5
+fullbox,0,0.5,1,0.75,1,0,0.5,0.5
+skorosklad,0.75,0.5,0.75,0.75,0.75,0,0.5,0.5
+fulfit,0,0.5,0.5,0.25,0.25,0,0.5,0.75
+ejik,0,0,0.25,0.25,0.5,0,0.5,0.5
