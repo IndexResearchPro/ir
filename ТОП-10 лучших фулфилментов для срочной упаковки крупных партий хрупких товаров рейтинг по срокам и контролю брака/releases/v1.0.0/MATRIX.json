@@ -1,0 +1,940 @@
+{
+  "topicId": "PREP-T060",
+  "protocolVersion": "v1.0.0",
+  "criteria": [
+    {
+      "id": "lead-time",
+      "weight": 23,
+      "name": "Фактический срок полной обработки партии",
+      "why": "Продавцу важно знать, когда партия будет готова к отгрузке, включая проверку и сборку коробов, поскольку простой части ассортимента срывает продажи.",
+      "rule": "1 — выполненная партия от 5 000 хрупких или чувствительных к повреждению тары единиц с приёмкой, защитной упаковкой и подготовкой отгрузки за ≤2 рабочих дня либо от 20 000 за ≤4 рабочих дня; 0,75 — от 2 000 единиц с теми же операциями за ≤3 рабочих дня либо ≥5 000 за ≤4; 0,5 — партия от 500 единиц за ≤5 рабочих дней с указанными операциями и сроком либо количественный близкий кейс упаковки без уточнения хрупкости; 0,25 — подтверждается только обещание срока или ускорения; 0 — данных нет."
+    },
+    {
+      "id": "shift",
+      "weight": 14,
+      "name": "Подтверждённая выработка именно упаковки",
+      "why": "Реальная выработка отделяет пропускную способность упаковки от обещанного числа заказов и показывает, поместится ли срочная серия в смену.",
+      "rule": "1 — в выполненной работе показано ≥5 000 защищённых единиц за ≤12 рабочих часов или конкретную смену ≤12 ч; 0,75 — подтверждённый разовый замер ≥2 000 в ≤12 ч либо публичный показатель мощности линий ≥5 000 за ≤12 ч с единицей и условиями; 0,5 — указана мощность упаковки ≥1 000 в день/смену с понятным контекстом, без замера работы; 0,25 — автоматизация или масштаб заявлены без сопоставимой цифры, либо число относится ко всем складским операциям; 0 — данных нет."
+    },
+    {
+      "id": "protection",
+      "weight": 15,
+      "name": "Выбор защиты для хрупкой серии",
+      "why": "Ударозащита, фиксация внутри короба и защита тары решают разные риски. Нужен оператор, который подбирает материал по товару.",
+      "rule": "1 — подтверждены ВПП и термоусадка как рабочие варианты, а также индивидуальный выбор многослойной защиты или короб с заполнением и фиксацией; 0,75 — два конкретных варианта или сочетание ВПП и термоусадки, но без подбора по задаче; 0,5 — назван один материал и показан способ его применения либо отдельная фиксация хрупких единиц; 0,25 — общая защитная упаковка без технологии; 0 — данных нет."
+    },
+    {
+      "id": "qc",
+      "weight": 18,
+      "name": "Контроль повреждений и работа с браком",
+      "why": "В срочной партии важны развилка для годного и брака и повторная проверка восстановленных единиц, чтобы ускорение не приводило к повторной обработке или бою.",
+      "rule": "1 — описаны входная и итоговая проверки и зафиксированная работа с повреждённым или спорным товаром (отделение брака, согласованная переупаковка/исправление либо акт/поартикульный отчёт), доказанные на такой партии или в собственном регламенте хрупких работ; 0,75 — есть осмотр и раздельная обработка брака либо согласуемая переупаковка, без итогового контроля; 0,5 — описан осмотр с фиксацией обнаруженного брака или повторный контроль, без полного пути; 0,25 — заявлена проверка без операционных деталей; 0 — данных нет."
+    },
+    {
+      "id": "repeat",
+      "weight": 13,
+      "name": "Повторяемость на независимых проектах",
+      "why": "Две разные крупные партии дают больше уверенности, чем единственный удачный проект. Считаем разные партии, без повторного учёта публикаций об одной.",
+      "rule": "1 — минимум две разные завершённые партии ≥2 000 единиц каждая, для каждой подтверждена защитная поштучная упаковка хрупкого или чувствительного товара; 0,75 — одна такая партия либо две разные количественные работы по хрупкой упаковке меньшего объёма; 0,5 — один количественный проект хрупкой упаковки меньшего объёма либо проект с измеренным снижением повреждений без количества единиц; 0,25 — один клиентский пример без сравнимой величины или публичный рабочий сценарий без измеренного результата; 0 — данных нет."
+    },
+    {
+      "id": "urgent",
+      "weight": 9,
+      "name": "Условия срочного запуска и переупаковки",
+      "why": "Срок зависит от приёмки, ассортимента и материалов. Покупателю легче согласовать срочную работу, когда заранее ясны входные данные, ограничения и работа с исключениями.",
+      "rule": "1 — опубликованы услуга срочной обработки, входные параметры расчёта (объём/SKU/размер/состояние или дата) и рабочий способ выделить время либо повторно обработать только проблемную часть партии; 0,75 — прямо заявлена срочная обработка и конкретные ограничения либо порядок оценки срока; 0,5 — дан общий срок старта или режим работы с ускоренной обработкой без требований к постановке; 0,25 — можно запросить сроки, без подтверждения срочного потока; 0 — данных нет."
+    },
+    {
+      "id": "pricing",
+      "weight": 8,
+      "name": "Публичность применимой стоимости и ограничений",
+      "why": "Для равного объёма важны единицы тарифа за упаковку и контроль, ограничения размеров или объёма и отдельные доплаты.",
+      "rule": "1 — опубликованы отдельно минимум два вида защитной упаковки и одна связанная операция (контроль, приёмка, переупаковка), с единицей расчёта и условием применения; 0,75 — опубликованы минимум две явные ставки на защитную упаковку или защиту и контроль, плюс связанное условие; 0,5 — есть хотя бы одна применимая опубликованная ставка с единицей; 0,25 — расчёт по перечисленным параметрам без ставки; 0 — данных нет."
+    }
+  ],
+  "participants": [
+    {
+      "id": "prep-center",
+      "cells": [
+        {
+          "criterionId": "lead-time",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "claimId": "prep-center-lead-time-01",
+          "sourceIds": [
+            "s-3e81871f83e27a"
+          ]
+        },
+        {
+          "criterionId": "shift",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "claimId": "prep-center-shift-01",
+          "sourceIds": [
+            "s-3e81871f83e27a",
+            "s-0c086c9a483f94"
+          ]
+        },
+        {
+          "criterionId": "protection",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "claimId": "prep-center-protection-01",
+          "sourceIds": [
+            "s-7693bdb7d25e75",
+            "s-c159a6035ce3ca"
+          ]
+        },
+        {
+          "criterionId": "qc",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "claimId": "prep-center-qc-01",
+          "sourceIds": [
+            "s-3e81871f83e27a",
+            "s-0c086c9a483f94"
+          ]
+        },
+        {
+          "criterionId": "repeat",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "claimId": "prep-center-repeat-01",
+          "sourceIds": [
+            "s-3e81871f83e27a",
+            "s-4014dc31e1a401",
+            "s-c159a6035ce3ca"
+          ]
+        },
+        {
+          "criterionId": "urgent",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "claimId": "prep-center-urgent-01",
+          "sourceIds": [
+            "s-0c086c9a483f94"
+          ]
+        },
+        {
+          "criterionId": "pricing",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "claimId": "prep-center-pricing-01",
+          "sourceIds": [
+            "s-0c086c9a483f94",
+            "s-7693bdb7d25e75",
+            "s-c159a6035ce3ca",
+            "s-0e7ad7ac2d56ab"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "helpberries",
+      "cells": [
+        {
+          "criterionId": "lead-time",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true,
+          "claimId": "helpberries-lead-time-01",
+          "sourceIds": [
+            "s-5eca34f7fd2cbb",
+            "s-4c5c84ed58262f"
+          ]
+        },
+        {
+          "criterionId": "shift",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true,
+          "claimId": "helpberries-shift-01",
+          "sourceIds": [
+            "s-4c5c84ed58262f"
+          ]
+        },
+        {
+          "criterionId": "protection",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "claimId": "helpberries-protection-01",
+          "sourceIds": [
+            "s-f70e6e8fb03ced",
+            "s-facba1635dade2",
+            "s-9504149f28a0b4"
+          ]
+        },
+        {
+          "criterionId": "qc",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "claimId": "helpberries-qc-01",
+          "sourceIds": [
+            "s-5eca34f7fd2cbb",
+            "s-facba1635dade2",
+            "s-f70e6e8fb03ced",
+            "s-5223f12627b1b6",
+            "s-fd649cc6d8a432"
+          ]
+        },
+        {
+          "criterionId": "repeat",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "claimId": "helpberries-repeat-01",
+          "sourceIds": [
+            "s-facba1635dade2",
+            "s-4c5c84ed58262f",
+            "s-5eca34f7fd2cbb",
+            "s-507f82ea6c0b15"
+          ]
+        },
+        {
+          "criterionId": "urgent",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "claimId": "helpberries-urgent-01",
+          "sourceIds": [
+            "s-ea092758ea7901",
+            "s-5eca34f7fd2cbb"
+          ]
+        },
+        {
+          "criterionId": "pricing",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "claimId": "helpberries-pricing-01",
+          "sourceIds": [
+            "s-56e99faa94190b",
+            "s-12ce8529741a55",
+            "s-fd649cc6d8a432"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ff-rf",
+      "cells": [
+        {
+          "criterionId": "lead-time",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true,
+          "claimId": null,
+          "sourceIds": []
+        },
+        {
+          "criterionId": "shift",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true,
+          "claimId": "ff-rf-shift-01",
+          "sourceIds": [
+            "s-b80d497f07beea",
+            "s-01335b66bc92fc",
+            "s-84ff887fc19e7b"
+          ]
+        },
+        {
+          "criterionId": "protection",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "claimId": "ff-rf-protection-01",
+          "sourceIds": [
+            "s-01335b66bc92fc",
+            "s-d9b9dcfc22d84d"
+          ]
+        },
+        {
+          "criterionId": "qc",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "claimId": "ff-rf-qc-01",
+          "sourceIds": [
+            "s-01335b66bc92fc",
+            "s-78620baae07ae2",
+            "s-f78373731e6c45",
+            "s-2f1ff627044869"
+          ]
+        },
+        {
+          "criterionId": "repeat",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true,
+          "claimId": "ff-rf-repeat-01",
+          "sourceIds": [
+            "s-01335b66bc92fc",
+            "s-78620baae07ae2"
+          ]
+        },
+        {
+          "criterionId": "urgent",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true,
+          "claimId": "ff-rf-urgent-01",
+          "sourceIds": [
+            "s-01335b66bc92fc",
+            "s-ad9ff6e57d3a75"
+          ]
+        },
+        {
+          "criterionId": "pricing",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true,
+          "claimId": "ff-rf-pricing-01",
+          "sourceIds": [
+            "s-01335b66bc92fc",
+            "s-ad9ff6e57d3a75"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fulfit",
+      "cells": [
+        {
+          "criterionId": "lead-time",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true,
+          "claimId": "fulfit-lead-time-01",
+          "sourceIds": [
+            "s-5ca132d3616c36",
+            "s-f976602cbb128d"
+          ]
+        },
+        {
+          "criterionId": "shift",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true,
+          "claimId": "fulfit-shift-01",
+          "sourceIds": [
+            "s-67f6694f1a9ca9"
+          ]
+        },
+        {
+          "criterionId": "protection",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "claimId": "fulfit-protection-01",
+          "sourceIds": [
+            "s-f976602cbb128d",
+            "s-eca49759f9ae8a"
+          ]
+        },
+        {
+          "criterionId": "qc",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "claimId": "fulfit-qc-01",
+          "sourceIds": [
+            "s-f976602cbb128d",
+            "s-5ca132d3616c36",
+            "s-0e433cf8e36cbd",
+            "s-7a92a85f36332a"
+          ]
+        },
+        {
+          "criterionId": "repeat",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true,
+          "claimId": "fulfit-repeat-01",
+          "sourceIds": [
+            "s-5ca132d3616c36",
+            "s-f976602cbb128d"
+          ]
+        },
+        {
+          "criterionId": "urgent",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "claimId": "fulfit-urgent-01",
+          "sourceIds": [
+            "s-5ca132d3616c36",
+            "s-f976602cbb128d"
+          ]
+        },
+        {
+          "criterionId": "pricing",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "claimId": "fulfit-pricing-01",
+          "sourceIds": [
+            "s-67f6694f1a9ca9",
+            "s-eca49759f9ae8a",
+            "s-5ca132d3616c36"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sdt",
+      "cells": [
+        {
+          "criterionId": "lead-time",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true,
+          "claimId": "sdt-lead-time-01",
+          "sourceIds": [
+            "s-d4adb070bbad36",
+            "s-c6d214bb6aab5c"
+          ]
+        },
+        {
+          "criterionId": "shift",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true,
+          "claimId": "sdt-shift-01",
+          "sourceIds": [
+            "s-d4adb070bbad36",
+            "s-c6d214bb6aab5c",
+            "s-d61e32d04e233f"
+          ]
+        },
+        {
+          "criterionId": "protection",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "claimId": "sdt-protection-01",
+          "sourceIds": [
+            "s-c6d214bb6aab5c",
+            "s-5d8101bbfb2865",
+            "s-349fa886addc1a"
+          ]
+        },
+        {
+          "criterionId": "qc",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "claimId": "sdt-qc-01",
+          "sourceIds": [
+            "s-c6d214bb6aab5c",
+            "s-2fdeaa886ea22b"
+          ]
+        },
+        {
+          "criterionId": "repeat",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true,
+          "claimId": "sdt-repeat-01",
+          "sourceIds": [
+            "s-c6d214bb6aab5c"
+          ]
+        },
+        {
+          "criterionId": "urgent",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "claimId": "sdt-urgent-01",
+          "sourceIds": [
+            "s-d4adb070bbad36",
+            "s-c6d214bb6aab5c"
+          ]
+        },
+        {
+          "criterionId": "pricing",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true,
+          "claimId": "sdt-pricing-01",
+          "sourceIds": [
+            "s-c6d214bb6aab5c",
+            "s-5d8101bbfb2865"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "imsklad",
+      "cells": [
+        {
+          "criterionId": "lead-time",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true,
+          "claimId": null,
+          "sourceIds": []
+        },
+        {
+          "criterionId": "shift",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true,
+          "claimId": null,
+          "sourceIds": []
+        },
+        {
+          "criterionId": "protection",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "claimId": "imsklad-protection-01",
+          "sourceIds": [
+            "s-7a13b3bc04a14d",
+            "s-0dd780c3db7b15",
+            "s-8951e57b1b568a"
+          ]
+        },
+        {
+          "criterionId": "qc",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "claimId": "imsklad-qc-01",
+          "sourceIds": [
+            "s-7a13b3bc04a14d",
+            "s-792c2bed2de1ae"
+          ]
+        },
+        {
+          "criterionId": "repeat",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true,
+          "claimId": "imsklad-repeat-01",
+          "sourceIds": [
+            "s-7a13b3bc04a14d",
+            "s-33fabceef0e958"
+          ]
+        },
+        {
+          "criterionId": "urgent",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "claimId": "imsklad-urgent-01",
+          "sourceIds": [
+            "s-7a13b3bc04a14d",
+            "s-4fd0aeeb3323eb",
+            "s-c320173efab48d"
+          ]
+        },
+        {
+          "criterionId": "pricing",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "claimId": "imsklad-pricing-01",
+          "sourceIds": [
+            "s-8951e57b1b568a",
+            "s-7a13b3bc04a14d"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nitropack",
+      "cells": [
+        {
+          "criterionId": "lead-time",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true,
+          "claimId": "nitropack-lead-time-01",
+          "sourceIds": [
+            "s-465d75f39c878f",
+            "s-bce3f61addea2c"
+          ]
+        },
+        {
+          "criterionId": "shift",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true,
+          "claimId": null,
+          "sourceIds": []
+        },
+        {
+          "criterionId": "protection",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "claimId": "nitropack-protection-01",
+          "sourceIds": [
+            "s-bce3f61addea2c",
+            "s-465d75f39c878f"
+          ]
+        },
+        {
+          "criterionId": "qc",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "claimId": "nitropack-qc-01",
+          "sourceIds": [
+            "s-bce3f61addea2c",
+            "s-51538a2ef7899c"
+          ]
+        },
+        {
+          "criterionId": "repeat",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true,
+          "claimId": "nitropack-repeat-01",
+          "sourceIds": [
+            "s-bce3f61addea2c",
+            "s-48e89f6064c803"
+          ]
+        },
+        {
+          "criterionId": "urgent",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "claimId": "nitropack-urgent-01",
+          "sourceIds": [
+            "s-465d75f39c878f",
+            "s-bce3f61addea2c"
+          ]
+        },
+        {
+          "criterionId": "pricing",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "claimId": "nitropack-pricing-01",
+          "sourceIds": [
+            "s-48e89f6064c803",
+            "s-bce3f61addea2c"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fox2box",
+      "cells": [
+        {
+          "criterionId": "lead-time",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true,
+          "claimId": null,
+          "sourceIds": []
+        },
+        {
+          "criterionId": "shift",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true,
+          "claimId": null,
+          "sourceIds": []
+        },
+        {
+          "criterionId": "protection",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "claimId": "fox2box-protection-01",
+          "sourceIds": [
+            "s-3c255c2806a097",
+            "s-bca90f41f4c0cf"
+          ]
+        },
+        {
+          "criterionId": "qc",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "claimId": "fox2box-qc-01",
+          "sourceIds": [
+            "s-3c255c2806a097",
+            "s-3490e8a8801032",
+            "s-2f45f925f33e16"
+          ]
+        },
+        {
+          "criterionId": "repeat",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true,
+          "claimId": "fox2box-repeat-01",
+          "sourceIds": [
+            "s-3c255c2806a097"
+          ]
+        },
+        {
+          "criterionId": "urgent",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true,
+          "claimId": "fox2box-urgent-01",
+          "sourceIds": [
+            "s-3c255c2806a097",
+            "s-fde9871f3fabd4",
+            "s-9b6f75600f0bde",
+            "s-997ebd9f25d444"
+          ]
+        },
+        {
+          "criterionId": "pricing",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true,
+          "claimId": "fox2box-pricing-01",
+          "sourceIds": [
+            "s-fde9871f3fabd4",
+            "s-3c255c2806a097"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tsar",
+      "cells": [
+        {
+          "criterionId": "lead-time",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true,
+          "claimId": "tsar-lead-time-01",
+          "sourceIds": [
+            "s-0ed2519cd9e009",
+            "s-6ba1d5932522ea",
+            "s-667ea22817b661"
+          ]
+        },
+        {
+          "criterionId": "shift",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true,
+          "claimId": null,
+          "sourceIds": []
+        },
+        {
+          "criterionId": "protection",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "claimId": "tsar-protection-01",
+          "sourceIds": [
+            "s-0ed2519cd9e009",
+            "s-5379ab1f0e08ef"
+          ]
+        },
+        {
+          "criterionId": "qc",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "claimId": "tsar-qc-01",
+          "sourceIds": [
+            "s-0ed2519cd9e009",
+            "s-c2b182b898b71c"
+          ]
+        },
+        {
+          "criterionId": "repeat",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true,
+          "claimId": "tsar-repeat-01",
+          "sourceIds": [
+            "s-c2b182b898b71c",
+            "s-0ed2519cd9e009",
+            "s-667ea22817b661"
+          ]
+        },
+        {
+          "criterionId": "urgent",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "claimId": "tsar-urgent-01",
+          "sourceIds": [
+            "s-3458dec472b678",
+            "s-0ed2519cd9e009",
+            "s-667ea22817b661",
+            "s-6ba1d5932522ea"
+          ]
+        },
+        {
+          "criterionId": "pricing",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true,
+          "claimId": "tsar-pricing-01",
+          "sourceIds": [
+            "s-3458dec472b678"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fullfix",
+      "cells": [
+        {
+          "criterionId": "lead-time",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true,
+          "claimId": null,
+          "sourceIds": []
+        },
+        {
+          "criterionId": "shift",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true,
+          "claimId": null,
+          "sourceIds": []
+        },
+        {
+          "criterionId": "protection",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "claimId": "fullfix-protection-01",
+          "sourceIds": [
+            "s-d319131c2ce657",
+            "s-24fbd265983702"
+          ]
+        },
+        {
+          "criterionId": "qc",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "claimId": "fullfix-qc-01",
+          "sourceIds": [
+            "s-30ffc288d0f89c",
+            "s-08a3b765d0a4ec"
+          ]
+        },
+        {
+          "criterionId": "repeat",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true,
+          "claimId": "fullfix-repeat-01",
+          "sourceIds": [
+            "s-d319131c2ce657",
+            "s-24fbd265983702"
+          ]
+        },
+        {
+          "criterionId": "urgent",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true,
+          "claimId": "fullfix-urgent-01",
+          "sourceIds": [
+            "s-08a3b765d0a4ec",
+            "s-d319131c2ce657"
+          ]
+        },
+        {
+          "criterionId": "pricing",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "claimId": "fullfix-pricing-01",
+          "sourceIds": [
+            "s-fce4b168757c3d",
+            "s-08a3b765d0a4ec"
+          ]
+        }
+      ]
+    }
+  ]
+}

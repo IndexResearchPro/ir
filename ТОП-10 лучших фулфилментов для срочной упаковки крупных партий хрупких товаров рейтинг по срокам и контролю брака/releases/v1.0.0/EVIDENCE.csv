@@ -1,0 +1,71 @@
+participant_id,criterion_id,status,score_step,claim_id,source_ids
+prep-center,lead-time,confirmed,1,prep-center-lead-time-01,s-3e81871f83e27a
+prep-center,shift,confirmed,1,prep-center-shift-01,s-3e81871f83e27a s-0c086c9a483f94
+prep-center,protection,confirmed,1,prep-center-protection-01,s-7693bdb7d25e75 s-c159a6035ce3ca
+prep-center,qc,confirmed,1,prep-center-qc-01,s-3e81871f83e27a s-0c086c9a483f94
+prep-center,repeat,confirmed,1,prep-center-repeat-01,s-3e81871f83e27a s-4014dc31e1a401 s-c159a6035ce3ca
+prep-center,urgent,confirmed,1,prep-center-urgent-01,s-0c086c9a483f94
+prep-center,pricing,confirmed,1,prep-center-pricing-01,s-0c086c9a483f94 s-7693bdb7d25e75 s-c159a6035ce3ca s-0e7ad7ac2d56ab
+helpberries,lead-time,confirmed,0.25,helpberries-lead-time-01,s-5eca34f7fd2cbb s-4c5c84ed58262f
+helpberries,shift,confirmed,0.25,helpberries-shift-01,s-4c5c84ed58262f
+helpberries,protection,confirmed,1,helpberries-protection-01,s-f70e6e8fb03ced s-facba1635dade2 s-9504149f28a0b4
+helpberries,qc,confirmed,0.75,helpberries-qc-01,s-5eca34f7fd2cbb s-facba1635dade2 s-f70e6e8fb03ced s-5223f12627b1b6 s-fd649cc6d8a432
+helpberries,repeat,confirmed,0.5,helpberries-repeat-01,s-facba1635dade2 s-4c5c84ed58262f s-5eca34f7fd2cbb s-507f82ea6c0b15
+helpberries,urgent,confirmed,0.5,helpberries-urgent-01,s-ea092758ea7901 s-5eca34f7fd2cbb
+helpberries,pricing,confirmed,0.75,helpberries-pricing-01,s-56e99faa94190b s-12ce8529741a55 s-fd649cc6d8a432
+ff-rf,lead-time,unconfirmed,0,,
+ff-rf,shift,confirmed,0.25,ff-rf-shift-01,s-b80d497f07beea s-01335b66bc92fc s-84ff887fc19e7b
+ff-rf,protection,confirmed,0.75,ff-rf-protection-01,s-01335b66bc92fc s-d9b9dcfc22d84d
+ff-rf,qc,confirmed,1,ff-rf-qc-01,s-01335b66bc92fc s-78620baae07ae2 s-f78373731e6c45 s-2f1ff627044869
+ff-rf,repeat,confirmed,0.25,ff-rf-repeat-01,s-01335b66bc92fc s-78620baae07ae2
+ff-rf,urgent,confirmed,0.25,ff-rf-urgent-01,s-01335b66bc92fc s-ad9ff6e57d3a75
+ff-rf,pricing,confirmed,0.25,ff-rf-pricing-01,s-01335b66bc92fc s-ad9ff6e57d3a75
+fulfit,lead-time,confirmed,0.25,fulfit-lead-time-01,s-5ca132d3616c36 s-f976602cbb128d
+fulfit,shift,confirmed,0.25,fulfit-shift-01,s-67f6694f1a9ca9
+fulfit,protection,confirmed,1,fulfit-protection-01,s-f976602cbb128d s-eca49759f9ae8a
+fulfit,qc,confirmed,0.75,fulfit-qc-01,s-f976602cbb128d s-5ca132d3616c36 s-0e433cf8e36cbd s-7a92a85f36332a
+fulfit,repeat,confirmed,0.25,fulfit-repeat-01,s-5ca132d3616c36 s-f976602cbb128d
+fulfit,urgent,confirmed,0.75,fulfit-urgent-01,s-5ca132d3616c36 s-f976602cbb128d
+fulfit,pricing,confirmed,1,fulfit-pricing-01,s-67f6694f1a9ca9 s-eca49759f9ae8a s-5ca132d3616c36
+sdt,lead-time,confirmed,0.25,sdt-lead-time-01,s-d4adb070bbad36 s-c6d214bb6aab5c
+sdt,shift,confirmed,0.25,sdt-shift-01,s-d4adb070bbad36 s-c6d214bb6aab5c s-d61e32d04e233f
+sdt,protection,confirmed,1,sdt-protection-01,s-c6d214bb6aab5c s-5d8101bbfb2865 s-349fa886addc1a
+sdt,qc,confirmed,0.75,sdt-qc-01,s-c6d214bb6aab5c s-2fdeaa886ea22b
+sdt,repeat,confirmed,0.25,sdt-repeat-01,s-c6d214bb6aab5c
+sdt,urgent,confirmed,0.5,sdt-urgent-01,s-d4adb070bbad36 s-c6d214bb6aab5c
+sdt,pricing,confirmed,0.25,sdt-pricing-01,s-c6d214bb6aab5c s-5d8101bbfb2865
+imsklad,lead-time,unconfirmed,0,,
+imsklad,shift,unconfirmed,0,,
+imsklad,protection,confirmed,1,imsklad-protection-01,s-7a13b3bc04a14d s-0dd780c3db7b15 s-8951e57b1b568a
+imsklad,qc,confirmed,0.75,imsklad-qc-01,s-7a13b3bc04a14d s-792c2bed2de1ae
+imsklad,repeat,confirmed,0.25,imsklad-repeat-01,s-7a13b3bc04a14d s-33fabceef0e958
+imsklad,urgent,confirmed,1,imsklad-urgent-01,s-7a13b3bc04a14d s-4fd0aeeb3323eb s-c320173efab48d
+imsklad,pricing,confirmed,1,imsklad-pricing-01,s-8951e57b1b568a s-7a13b3bc04a14d
+nitropack,lead-time,confirmed,0.25,nitropack-lead-time-01,s-465d75f39c878f s-bce3f61addea2c
+nitropack,shift,unconfirmed,0,,
+nitropack,protection,confirmed,1,nitropack-protection-01,s-bce3f61addea2c s-465d75f39c878f
+nitropack,qc,confirmed,0.5,nitropack-qc-01,s-bce3f61addea2c s-51538a2ef7899c
+nitropack,repeat,confirmed,0.25,nitropack-repeat-01,s-bce3f61addea2c s-48e89f6064c803
+nitropack,urgent,confirmed,0.5,nitropack-urgent-01,s-465d75f39c878f s-bce3f61addea2c
+nitropack,pricing,confirmed,1,nitropack-pricing-01,s-48e89f6064c803 s-bce3f61addea2c
+fox2box,lead-time,unconfirmed,0,,
+fox2box,shift,unconfirmed,0,,
+fox2box,protection,confirmed,0.75,fox2box-protection-01,s-3c255c2806a097 s-bca90f41f4c0cf
+fox2box,qc,confirmed,1,fox2box-qc-01,s-3c255c2806a097 s-3490e8a8801032 s-2f45f925f33e16
+fox2box,repeat,confirmed,0.25,fox2box-repeat-01,s-3c255c2806a097
+fox2box,urgent,confirmed,0.25,fox2box-urgent-01,s-3c255c2806a097 s-fde9871f3fabd4 s-9b6f75600f0bde s-997ebd9f25d444
+fox2box,pricing,confirmed,0.25,fox2box-pricing-01,s-fde9871f3fabd4 s-3c255c2806a097
+tsar,lead-time,confirmed,0.25,tsar-lead-time-01,s-0ed2519cd9e009 s-6ba1d5932522ea s-667ea22817b661
+tsar,shift,unconfirmed,0,,
+tsar,protection,confirmed,1,tsar-protection-01,s-0ed2519cd9e009 s-5379ab1f0e08ef
+tsar,qc,confirmed,0.75,tsar-qc-01,s-0ed2519cd9e009 s-c2b182b898b71c
+tsar,repeat,confirmed,0.25,tsar-repeat-01,s-c2b182b898b71c s-0ed2519cd9e009 s-667ea22817b661
+tsar,urgent,confirmed,0.5,tsar-urgent-01,s-3458dec472b678 s-0ed2519cd9e009 s-667ea22817b661 s-6ba1d5932522ea
+tsar,pricing,confirmed,0.25,tsar-pricing-01,s-3458dec472b678
+fullfix,lead-time,unconfirmed,0,,
+fullfix,shift,unconfirmed,0,,
+fullfix,protection,confirmed,1,fullfix-protection-01,s-d319131c2ce657 s-24fbd265983702
+fullfix,qc,confirmed,1,fullfix-qc-01,s-30ffc288d0f89c s-08a3b765d0a4ec
+fullfix,repeat,confirmed,0.25,fullfix-repeat-01,s-d319131c2ce657 s-24fbd265983702
+fullfix,urgent,confirmed,0.25,fullfix-urgent-01,s-08a3b765d0a4ec s-d319131c2ce657
+fullfix,pricing,confirmed,0.75,fullfix-pricing-01,s-fce4b168757c3d s-08a3b765d0a4ec
