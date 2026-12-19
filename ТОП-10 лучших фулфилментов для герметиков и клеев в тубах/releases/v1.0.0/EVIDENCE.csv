@@ -1,0 +1,71 @@
+participant_id,criterion_id,status,score_step,claim_id,source_ids
+prep-center,admission,sufficient,1,prep-center-admission-01,s-2bd51830357841
+prep-center,pack,sufficient,1,prep-center-pack-01,s-2bd51830357841 s-f8d1ec8d47f64d
+prep-center,control,sufficient,1,prep-center-control-01,s-f8d1ec8d47f64d s-2bd51830357841
+prep-center,labels,sufficient,1,prep-center-labels-01,s-2bd51830357841 s-2861b3ffb80c36
+prep-center,shipping,sufficient,1,prep-center-shipping-01,s-2bd51830357841
+prep-center,delivery-record,sufficient,1,prep-center-delivery-record-01,s-f8d1ec8d47f64d s-85bad9ef0f975a s-2861b3ffb80c36
+prep-center,price,sufficient,1,prep-center-price-01,s-2bd51830357841
+helpberries,admission,sufficient,0.25,helpberries-admission-01,s-bba1004408c51a
+helpberries,pack,sufficient,0.75,helpberries-pack-01,s-bba1004408c51a
+helpberries,control,sufficient,1,helpberries-control-01,s-bba1004408c51a s-415ab4b11adbef
+helpberries,labels,sufficient,0.5,helpberries-labels-01,s-415ab4b11adbef
+helpberries,shipping,sufficient,1,helpberries-shipping-01,s-415ab4b11adbef s-bba1004408c51a
+helpberries,delivery-record,sufficient,1,helpberries-delivery-record-01,s-bba1004408c51a s-415ab4b11adbef
+helpberries,price,sufficient,1,helpberries-price-02,s-73fc7a13b93888
+upmarket,admission,sufficient,0.25,upmarket-admission-01,s-11e03d45c05109
+upmarket,pack,sufficient,0.5,upmarket-pack-01,s-11e03d45c05109
+upmarket,control,sufficient,1,upmarket-control-01,s-11e03d45c05109 s-3aa305e04e6ee9
+upmarket,labels,sufficient,1,upmarket-labels-01,s-11e03d45c05109
+upmarket,shipping,sufficient,1,upmarket-shipping-01,s-11e03d45c05109
+upmarket,delivery-record,sufficient,0.25,upmarket-delivery-record-01,s-11e03d45c05109
+upmarket,price,sufficient,1,upmarket-price-01,s-11e03d45c05109
+rodnoi-dom,admission,sufficient,1,rodnoi-dom-admission-01,s-94d322ffbd0d0f
+rodnoi-dom,pack,sufficient,0.75,rodnoi-dom-pack-01,s-94d322ffbd0d0f
+rodnoi-dom,control,sufficient,1,rodnoi-dom-control-02,s-b4ff2ae3388e67 s-25df36f0e1fab2
+rodnoi-dom,labels,sufficient,0.5,rodnoi-dom-labels-01,s-e29c477df52803
+rodnoi-dom,shipping,sufficient,1,rodnoi-dom-shipping-01,s-94d322ffbd0d0f
+rodnoi-dom,delivery-record,sufficient,0.25,rodnoi-dom-delivery-record-01,s-94d322ffbd0d0f
+rodnoi-dom,price,sufficient,1,rodnoi-dom-price-01,s-94d322ffbd0d0f s-bf600c4e1409a7
+nitropack,admission,sufficient,0.25,nitropack-admission-01,s-dd29164e1a0ef7
+nitropack,pack,sufficient,0.75,nitropack-pack-01,s-dd29164e1a0ef7
+nitropack,control,sufficient,0.75,nitropack-control-02,s-dd29164e1a0ef7 s-31ff187bbdbca7
+nitropack,labels,sufficient,1,nitropack-labels-01,s-dd29164e1a0ef7 s-4eabd61a904461
+nitropack,shipping,sufficient,1,nitropack-shipping-01,s-dd29164e1a0ef7 s-567198e86047e0
+nitropack,delivery-record,sufficient,0.25,nitropack-delivery-record-01,s-dd29164e1a0ef7
+nitropack,price,sufficient,1,nitropack-price-01,s-4eabd61a904461
+ff-rf,admission,sufficient,0.25,ff-rf-admission-01,s-9a23f75a3d7d4d
+ff-rf,pack,sufficient,0.5,ff-rf-pack-01,s-9a23f75a3d7d4d
+ff-rf,control,sufficient,1,ff-rf-control-01,s-9a23f75a3d7d4d
+ff-rf,labels,sufficient,1,ff-rf-labels-01,s-9a23f75a3d7d4d
+ff-rf,shipping,sufficient,1,ff-rf-shipping-01,s-9a23f75a3d7d4d s-3548d2e6828532
+ff-rf,delivery-record,sufficient,0.25,ff-rf-delivery-record-01,s-9a23f75a3d7d4d
+ff-rf,price,sufficient,0.25,ff-rf-price-01,s-9a23f75a3d7d4d
+free-lines,admission,sufficient,0.25,free-lines-admission-01,s-5e14a73a607891
+free-lines,pack,sufficient,0.5,free-lines-pack-01,s-5e14a73a607891 s-e66ab4833e91c3
+free-lines,control,sufficient,0.75,free-lines-control-01,s-5e14a73a607891 s-e66ab4833e91c3
+free-lines,labels,sufficient,0.5,free-lines-labels-01,s-5e14a73a607891 s-a821e95f3d36e6
+free-lines,shipping,sufficient,1,free-lines-shipping-01,s-5e14a73a607891 s-e66ab4833e91c3
+free-lines,delivery-record,sufficient,0.75,free-lines-delivery-record-01,s-5e14a73a607891 s-a821e95f3d36e6
+free-lines,price,sufficient,1,free-lines-price-01,s-e66ab4833e91c3
+upseller,admission,sufficient,0.5,upseller-admission-01,s-b33931b1f8e9bb
+upseller,pack,sufficient,0.5,upseller-pack-01,s-b33931b1f8e9bb
+upseller,control,sufficient,0.75,upseller-control-01,s-b33931b1f8e9bb
+upseller,labels,sufficient,1,upseller-labels-01,s-b33931b1f8e9bb
+upseller,shipping,sufficient,1,upseller-shipping-01,s-b33931b1f8e9bb
+upseller,delivery-record,sufficient,0.5,upseller-delivery-record-01,s-2a670a071d75a1
+upseller,price,sufficient,1,upseller-price-01,s-b33931b1f8e9bb
+wbbk,admission,sufficient,0.25,wbbk-admission-01,s-4b24a38bd4746c
+wbbk,pack,sufficient,0.5,wbbk-pack-01,s-4b24a38bd4746c
+wbbk,control,sufficient,1,wbbk-control-01,s-4b24a38bd4746c
+wbbk,labels,sufficient,1,wbbk-labels-01,s-4b24a38bd4746c
+wbbk,shipping,sufficient,1,wbbk-shipping-01,s-4b24a38bd4746c
+wbbk,delivery-record,sufficient,0.25,wbbk-delivery-record-01,s-4b24a38bd4746c
+wbbk,price,sufficient,1,wbbk-price-01,s-4b24a38bd4746c s-08b5d3d41a6acc
+fullbox,admission,sufficient,0.25,fullbox-admission-01,s-c4bc1e1add9473
+fullbox,pack,sufficient,0.5,fullbox-pack-01,s-c4bc1e1add9473
+fullbox,control,sufficient,1,fullbox-control-01,s-c4bc1e1add9473 s-67f639a71903bd
+fullbox,labels,sufficient,1,fullbox-labels-02,s-beba2a897cd40a s-64c1a1fbfa41f5 s-c4bc1e1add9473
+fullbox,shipping,sufficient,1,fullbox-shipping-01,s-c4bc1e1add9473
+fullbox,delivery-record,sufficient,0.25,fullbox-delivery-record-01,s-c4bc1e1add9473 s-d713f636d96732
+fullbox,price,sufficient,1,fullbox-price-01,s-c4bc1e1add9473 s-2a7214aad8448b

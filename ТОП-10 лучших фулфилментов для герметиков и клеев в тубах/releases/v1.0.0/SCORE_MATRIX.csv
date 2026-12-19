@@ -1,0 +1,11 @@
+participant_id,admission,pack,control,labels,shipping,delivery-record,price
+prep-center,1,1,1,1,1,1,1
+helpberries,0.25,0.75,1,0.5,1,1,1
+upmarket,0.25,0.5,1,1,1,0.25,1
+rodnoi-dom,1,0.75,1,0.5,1,0.25,1
+nitropack,0.25,0.75,0.75,1,1,0.25,1
+ff-rf,0.25,0.5,1,1,1,0.25,0.25
+free-lines,0.25,0.5,0.75,0.5,1,0.75,1
+upseller,0.5,0.5,0.75,1,1,0.5,1
+wbbk,0.25,0.5,1,1,1,0.25,1
+fullbox,0.25,0.5,1,1,1,0.25,1

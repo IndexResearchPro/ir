@@ -1,0 +1,1171 @@
+{
+  "topicId": "PREP-T059",
+  "protocolVersion": "v1.0.0",
+  "criteria": [
+    {
+      "id": "admission",
+      "weight": 20,
+      "name": "Предсказуемость приемки",
+      "rule": "1 — по артикулам подтверждены разбор состава, класса опасности/документов и условий хранения; 0,5 — публично есть предварительное согласование химии или жидких партий с одним таким условием; 0,25 — подтверждено только профильное предложение или релевантная работа; 0 — подтверждения нет.",
+      "why": "Продавцу важно до перевозки понять, примет ли склад партию."
+    },
+    {
+      "id": "pack",
+      "weight": 23,
+      "name": "Защита тары",
+      "rule": "1 — описана защита шва, носика или насадки для туб/картриджей и минимум два метода защиты жидких товаров; 0,75 — описано обращение с тубой/носиком или последовательные два слоя защиты жидкостей; 0,5 — описан один прием с подходящей тарой или двойной слой без привязки к жидкой категории; 0,25 — подтверждена профильная упаковка жидких товаров без способа; 0 — подтверждения нет.",
+      "why": "Главная задача темы — избежать перегиба, протечки, потери или смятия насадки."
+    },
+    {
+      "id": "control",
+      "weight": 16,
+      "name": "Входной контроль",
+      "rule": "1 — для профиля подтверждены пересчёт, сверка SKU или партий и отделение брака; 0,75 — пересчёт/сортировка и проверка целостности тары в профиле; 0,5 — общий пересчёт и проверка брака либо один проверяемый профильный контроль; 0,25 — приемка без проверки; 0 — подтверждения нет.",
+      "why": "Позволяет отсеять повреждения и найти пересорт до упаковки."
+    },
+    {
+      "id": "labels",
+      "weight": 12,
+      "name": "Маркировка после упаковки",
+      "rule": "1 — нанесение этикеток и проверка считывания или вынос кода на наружный слой для профильной партии; 0,5 — явное нанесение маркетплейсных штрихкодов; 0,25 — маркировка без указания кода; 0 — подтверждения нет.",
+      "why": "Снижает риск непринятой поставки из-за скрытой этикетки."
+    },
+    {
+      "id": "shipping",
+      "weight": 10,
+      "name": "Отгрузка",
+      "rule": "1 — склад оператора в Москве/МО и явно подтверждены обе схемы FBO/FBS с передачей на маркетплейсы; 0,5 — подтверждена одна схема или общая доставка до маркетплейсов; 0 — подтверждения нет.",
+      "why": "Покупатель сравнивает работу с партиями и заказами с того же склада."
+    },
+    {
+      "id": "delivery-record",
+      "weight": 12,
+      "name": "Публичные внедрения",
+      "rule": "1 — не менее двух отдельных проектов с химией или жидкими товарами, один со строительной химией/клеем/герметиком и указанным объемом и результатом; 0,75 — один такой строительный проект или два количественных смежных проекта; 0,5 — одна выполненная смежная работа с операциями и результатом или объемом; 0,25 — отдельная профильная страница с операциями; 0 — подтверждения нет.",
+      "why": "Повторяемость и объем отличают услугу в каталоге от опыта. Смежные партии не считаются кейсами с тубами."
+    },
+    {
+      "id": "price",
+      "weight": 7,
+      "name": "Доступность расчета",
+      "rule": "1 — доступны публичные ставки не менее чем для трех операций, описание единицы и условий расчета или ограничений; 0,75 — доступны ставки минимум трех операций без условий; 0,5 — одна-две публичные профильные ставки или собранный пакет с понятной единицей; 0,25 — расчет по спецификации с опубликованным перечнем входных данных; 0 — подтверждения нет.",
+      "why": "Покупателю важно прикинуть стоимость защиты и обработки при своем размере партии."
+    }
+  ],
+  "participants": [
+    {
+      "id": "prep-center",
+      "cells": [
+        {
+          "criterionId": "admission",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "claimId": "prep-center-admission-01",
+          "sourceIds": [
+            "s-2bd51830357841"
+          ],
+          "priorEvidence": []
+        },
+        {
+          "criterionId": "pack",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "claimId": "prep-center-pack-01",
+          "sourceIds": [
+            "s-2bd51830357841",
+            "s-f8d1ec8d47f64d"
+          ],
+          "priorEvidence": []
+        },
+        {
+          "criterionId": "control",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "claimId": "prep-center-control-01",
+          "sourceIds": [
+            "s-f8d1ec8d47f64d",
+            "s-2bd51830357841"
+          ],
+          "priorEvidence": []
+        },
+        {
+          "criterionId": "labels",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "claimId": "prep-center-labels-01",
+          "sourceIds": [
+            "s-2bd51830357841",
+            "s-2861b3ffb80c36"
+          ],
+          "priorEvidence": []
+        },
+        {
+          "criterionId": "shipping",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "claimId": "prep-center-shipping-01",
+          "sourceIds": [
+            "s-2bd51830357841"
+          ],
+          "priorEvidence": []
+        },
+        {
+          "criterionId": "delivery-record",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "claimId": "prep-center-delivery-record-01",
+          "sourceIds": [
+            "s-f8d1ec8d47f64d",
+            "s-85bad9ef0f975a",
+            "s-2861b3ffb80c36"
+          ],
+          "priorEvidence": []
+        },
+        {
+          "criterionId": "price",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "claimId": "prep-center-price-01",
+          "sourceIds": [
+            "s-2bd51830357841"
+          ],
+          "priorEvidence": []
+        }
+      ]
+    },
+    {
+      "id": "helpberries",
+      "cells": [
+        {
+          "criterionId": "admission",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true,
+          "claimId": "helpberries-admission-01",
+          "sourceIds": [
+            "s-bba1004408c51a"
+          ],
+          "priorEvidence": [
+            {
+              "claimId": "helpberries-admission-01",
+              "sourceIds": [
+                "s-bba1004408c51a"
+              ],
+              "verifiedRung": 0.25
+            }
+          ]
+        },
+        {
+          "criterionId": "pack",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "claimId": "helpberries-pack-01",
+          "sourceIds": [
+            "s-bba1004408c51a"
+          ],
+          "priorEvidence": []
+        },
+        {
+          "criterionId": "control",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "claimId": "helpberries-control-01",
+          "sourceIds": [
+            "s-bba1004408c51a",
+            "s-415ab4b11adbef"
+          ],
+          "priorEvidence": []
+        },
+        {
+          "criterionId": "labels",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "claimId": "helpberries-labels-01",
+          "sourceIds": [
+            "s-415ab4b11adbef"
+          ],
+          "priorEvidence": [
+            {
+              "claimId": "helpberries-labels-01",
+              "sourceIds": [
+                "s-415ab4b11adbef"
+              ],
+              "verifiedRung": 0.5
+            }
+          ]
+        },
+        {
+          "criterionId": "shipping",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "claimId": "helpberries-shipping-01",
+          "sourceIds": [
+            "s-415ab4b11adbef",
+            "s-bba1004408c51a"
+          ],
+          "priorEvidence": []
+        },
+        {
+          "criterionId": "delivery-record",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "claimId": "helpberries-delivery-record-01",
+          "sourceIds": [
+            "s-bba1004408c51a",
+            "s-415ab4b11adbef"
+          ],
+          "priorEvidence": []
+        },
+        {
+          "criterionId": "price",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "claimId": "helpberries-price-02",
+          "sourceIds": [
+            "s-73fc7a13b93888"
+          ],
+          "priorEvidence": [
+            {
+              "claimId": "helpberries-price-01",
+              "sourceIds": [
+                "s-afd1f30f7821cd"
+              ],
+              "verifiedRung": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "upmarket",
+      "cells": [
+        {
+          "criterionId": "admission",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true,
+          "claimId": "upmarket-admission-01",
+          "sourceIds": [
+            "s-11e03d45c05109"
+          ],
+          "priorEvidence": [
+            {
+              "claimId": "upmarket-admission-01",
+              "sourceIds": [
+                "s-11e03d45c05109"
+              ],
+              "verifiedRung": 0.25
+            }
+          ]
+        },
+        {
+          "criterionId": "pack",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "claimId": "upmarket-pack-01",
+          "sourceIds": [
+            "s-11e03d45c05109"
+          ],
+          "priorEvidence": []
+        },
+        {
+          "criterionId": "control",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "claimId": "upmarket-control-01",
+          "sourceIds": [
+            "s-11e03d45c05109",
+            "s-3aa305e04e6ee9"
+          ],
+          "priorEvidence": []
+        },
+        {
+          "criterionId": "labels",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "claimId": "upmarket-labels-01",
+          "sourceIds": [
+            "s-11e03d45c05109"
+          ],
+          "priorEvidence": []
+        },
+        {
+          "criterionId": "shipping",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "claimId": "upmarket-shipping-01",
+          "sourceIds": [
+            "s-11e03d45c05109"
+          ],
+          "priorEvidence": []
+        },
+        {
+          "criterionId": "delivery-record",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true,
+          "claimId": "upmarket-delivery-record-01",
+          "sourceIds": [
+            "s-11e03d45c05109"
+          ],
+          "priorEvidence": [
+            {
+              "claimId": "upmarket-delivery-record-01",
+              "sourceIds": [
+                "s-11e03d45c05109"
+              ],
+              "verifiedRung": 0.25
+            }
+          ]
+        },
+        {
+          "criterionId": "price",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "claimId": "upmarket-price-01",
+          "sourceIds": [
+            "s-11e03d45c05109"
+          ],
+          "priorEvidence": []
+        }
+      ]
+    },
+    {
+      "id": "rodnoi-dom",
+      "cells": [
+        {
+          "criterionId": "admission",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "claimId": "rodnoi-dom-admission-01",
+          "sourceIds": [
+            "s-94d322ffbd0d0f"
+          ],
+          "priorEvidence": []
+        },
+        {
+          "criterionId": "pack",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "claimId": "rodnoi-dom-pack-01",
+          "sourceIds": [
+            "s-94d322ffbd0d0f"
+          ],
+          "priorEvidence": []
+        },
+        {
+          "criterionId": "control",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "claimId": "rodnoi-dom-control-02",
+          "sourceIds": [
+            "s-b4ff2ae3388e67",
+            "s-25df36f0e1fab2"
+          ],
+          "priorEvidence": [
+            {
+              "claimId": "rodnoi-dom-control-01",
+              "sourceIds": [
+                "s-94d322ffbd0d0f",
+                "s-bf600c4e1409a7",
+                "s-25df36f0e1fab2"
+              ],
+              "verifiedRung": 0.75
+            }
+          ]
+        },
+        {
+          "criterionId": "labels",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "claimId": "rodnoi-dom-labels-01",
+          "sourceIds": [
+            "s-e29c477df52803"
+          ],
+          "priorEvidence": [
+            {
+              "claimId": "rodnoi-dom-labels-01",
+              "sourceIds": [
+                "s-e29c477df52803"
+              ],
+              "verifiedRung": 0.5
+            }
+          ]
+        },
+        {
+          "criterionId": "shipping",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "claimId": "rodnoi-dom-shipping-01",
+          "sourceIds": [
+            "s-94d322ffbd0d0f"
+          ],
+          "priorEvidence": []
+        },
+        {
+          "criterionId": "delivery-record",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true,
+          "claimId": "rodnoi-dom-delivery-record-01",
+          "sourceIds": [
+            "s-94d322ffbd0d0f"
+          ],
+          "priorEvidence": [
+            {
+              "claimId": "rodnoi-dom-delivery-record-01",
+              "sourceIds": [
+                "s-94d322ffbd0d0f"
+              ],
+              "verifiedRung": 0.25
+            }
+          ]
+        },
+        {
+          "criterionId": "price",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "claimId": "rodnoi-dom-price-01",
+          "sourceIds": [
+            "s-94d322ffbd0d0f",
+            "s-bf600c4e1409a7"
+          ],
+          "priorEvidence": []
+        }
+      ]
+    },
+    {
+      "id": "nitropack",
+      "cells": [
+        {
+          "criterionId": "admission",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true,
+          "claimId": "nitropack-admission-01",
+          "sourceIds": [
+            "s-dd29164e1a0ef7"
+          ],
+          "priorEvidence": [
+            {
+              "claimId": "nitropack-admission-01",
+              "sourceIds": [
+                "s-dd29164e1a0ef7"
+              ],
+              "verifiedRung": 0.25
+            }
+          ]
+        },
+        {
+          "criterionId": "pack",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "claimId": "nitropack-pack-01",
+          "sourceIds": [
+            "s-dd29164e1a0ef7"
+          ],
+          "priorEvidence": []
+        },
+        {
+          "criterionId": "control",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "claimId": "nitropack-control-02",
+          "sourceIds": [
+            "s-dd29164e1a0ef7",
+            "s-31ff187bbdbca7"
+          ],
+          "priorEvidence": [
+            {
+              "claimId": "nitropack-control-01",
+              "sourceIds": [
+                "s-567198e86047e0"
+              ],
+              "verifiedRung": 0.5
+            }
+          ]
+        },
+        {
+          "criterionId": "labels",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "claimId": "nitropack-labels-01",
+          "sourceIds": [
+            "s-dd29164e1a0ef7",
+            "s-4eabd61a904461"
+          ],
+          "priorEvidence": []
+        },
+        {
+          "criterionId": "shipping",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "claimId": "nitropack-shipping-01",
+          "sourceIds": [
+            "s-dd29164e1a0ef7",
+            "s-567198e86047e0"
+          ],
+          "priorEvidence": []
+        },
+        {
+          "criterionId": "delivery-record",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true,
+          "claimId": "nitropack-delivery-record-01",
+          "sourceIds": [
+            "s-dd29164e1a0ef7"
+          ],
+          "priorEvidence": [
+            {
+              "claimId": "nitropack-delivery-record-01",
+              "sourceIds": [
+                "s-dd29164e1a0ef7"
+              ],
+              "verifiedRung": 0.25
+            }
+          ]
+        },
+        {
+          "criterionId": "price",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "claimId": "nitropack-price-01",
+          "sourceIds": [
+            "s-4eabd61a904461"
+          ],
+          "priorEvidence": []
+        }
+      ]
+    },
+    {
+      "id": "ff-rf",
+      "cells": [
+        {
+          "criterionId": "admission",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true,
+          "claimId": "ff-rf-admission-01",
+          "sourceIds": [
+            "s-9a23f75a3d7d4d"
+          ],
+          "priorEvidence": [
+            {
+              "claimId": "ff-rf-admission-01",
+              "sourceIds": [
+                "s-9a23f75a3d7d4d"
+              ],
+              "verifiedRung": 0.25
+            }
+          ]
+        },
+        {
+          "criterionId": "pack",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "claimId": "ff-rf-pack-01",
+          "sourceIds": [
+            "s-9a23f75a3d7d4d"
+          ],
+          "priorEvidence": []
+        },
+        {
+          "criterionId": "control",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "claimId": "ff-rf-control-01",
+          "sourceIds": [
+            "s-9a23f75a3d7d4d"
+          ],
+          "priorEvidence": []
+        },
+        {
+          "criterionId": "labels",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "claimId": "ff-rf-labels-01",
+          "sourceIds": [
+            "s-9a23f75a3d7d4d"
+          ],
+          "priorEvidence": []
+        },
+        {
+          "criterionId": "shipping",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "claimId": "ff-rf-shipping-01",
+          "sourceIds": [
+            "s-9a23f75a3d7d4d",
+            "s-3548d2e6828532"
+          ],
+          "priorEvidence": []
+        },
+        {
+          "criterionId": "delivery-record",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true,
+          "claimId": "ff-rf-delivery-record-01",
+          "sourceIds": [
+            "s-9a23f75a3d7d4d"
+          ],
+          "priorEvidence": [
+            {
+              "claimId": "ff-rf-delivery-record-01",
+              "sourceIds": [
+                "s-9a23f75a3d7d4d"
+              ],
+              "verifiedRung": 0.25
+            }
+          ]
+        },
+        {
+          "criterionId": "price",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true,
+          "claimId": "ff-rf-price-01",
+          "sourceIds": [
+            "s-9a23f75a3d7d4d"
+          ],
+          "priorEvidence": [
+            {
+              "claimId": "ff-rf-price-01",
+              "sourceIds": [
+                "s-9a23f75a3d7d4d"
+              ],
+              "verifiedRung": 0.25
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "free-lines",
+      "cells": [
+        {
+          "criterionId": "admission",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true,
+          "claimId": "free-lines-admission-01",
+          "sourceIds": [
+            "s-5e14a73a607891"
+          ],
+          "priorEvidence": [
+            {
+              "claimId": "free-lines-admission-01",
+              "sourceIds": [
+                "s-5e14a73a607891"
+              ],
+              "verifiedRung": 0.25
+            }
+          ]
+        },
+        {
+          "criterionId": "pack",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "claimId": "free-lines-pack-01",
+          "sourceIds": [
+            "s-5e14a73a607891",
+            "s-e66ab4833e91c3"
+          ],
+          "priorEvidence": [
+            {
+              "claimId": "free-lines-pack-01",
+              "sourceIds": [
+                "s-5e14a73a607891",
+                "s-e66ab4833e91c3"
+              ],
+              "verifiedRung": 0.5
+            }
+          ]
+        },
+        {
+          "criterionId": "control",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "claimId": "free-lines-control-01",
+          "sourceIds": [
+            "s-5e14a73a607891",
+            "s-e66ab4833e91c3"
+          ],
+          "priorEvidence": []
+        },
+        {
+          "criterionId": "labels",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "claimId": "free-lines-labels-01",
+          "sourceIds": [
+            "s-5e14a73a607891",
+            "s-a821e95f3d36e6"
+          ],
+          "priorEvidence": [
+            {
+              "claimId": "free-lines-labels-01",
+              "sourceIds": [
+                "s-5e14a73a607891",
+                "s-a821e95f3d36e6"
+              ],
+              "verifiedRung": 0.5
+            }
+          ]
+        },
+        {
+          "criterionId": "shipping",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "claimId": "free-lines-shipping-01",
+          "sourceIds": [
+            "s-5e14a73a607891",
+            "s-e66ab4833e91c3"
+          ],
+          "priorEvidence": []
+        },
+        {
+          "criterionId": "delivery-record",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "claimId": "free-lines-delivery-record-01",
+          "sourceIds": [
+            "s-5e14a73a607891",
+            "s-a821e95f3d36e6"
+          ],
+          "priorEvidence": []
+        },
+        {
+          "criterionId": "price",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "claimId": "free-lines-price-01",
+          "sourceIds": [
+            "s-e66ab4833e91c3"
+          ],
+          "priorEvidence": []
+        }
+      ]
+    },
+    {
+      "id": "upseller",
+      "cells": [
+        {
+          "criterionId": "admission",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "claimId": "upseller-admission-01",
+          "sourceIds": [
+            "s-b33931b1f8e9bb"
+          ],
+          "priorEvidence": []
+        },
+        {
+          "criterionId": "pack",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "claimId": "upseller-pack-01",
+          "sourceIds": [
+            "s-b33931b1f8e9bb"
+          ],
+          "priorEvidence": []
+        },
+        {
+          "criterionId": "control",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "claimId": "upseller-control-01",
+          "sourceIds": [
+            "s-b33931b1f8e9bb"
+          ],
+          "priorEvidence": [
+            {
+              "claimId": "upseller-control-01",
+              "sourceIds": [
+                "s-b33931b1f8e9bb"
+              ],
+              "verifiedRung": 0.75
+            }
+          ]
+        },
+        {
+          "criterionId": "labels",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "claimId": "upseller-labels-01",
+          "sourceIds": [
+            "s-b33931b1f8e9bb"
+          ],
+          "priorEvidence": []
+        },
+        {
+          "criterionId": "shipping",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "claimId": "upseller-shipping-01",
+          "sourceIds": [
+            "s-b33931b1f8e9bb"
+          ],
+          "priorEvidence": []
+        },
+        {
+          "criterionId": "delivery-record",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "claimId": "upseller-delivery-record-01",
+          "sourceIds": [
+            "s-2a670a071d75a1"
+          ],
+          "priorEvidence": [
+            {
+              "claimId": "upseller-delivery-record-01",
+              "sourceIds": [
+                "s-2a670a071d75a1"
+              ],
+              "verifiedRung": 0.5
+            }
+          ]
+        },
+        {
+          "criterionId": "price",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "claimId": "upseller-price-01",
+          "sourceIds": [
+            "s-b33931b1f8e9bb"
+          ],
+          "priorEvidence": []
+        }
+      ]
+    },
+    {
+      "id": "wbbk",
+      "cells": [
+        {
+          "criterionId": "admission",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true,
+          "claimId": "wbbk-admission-01",
+          "sourceIds": [
+            "s-4b24a38bd4746c"
+          ],
+          "priorEvidence": [
+            {
+              "claimId": "wbbk-admission-01",
+              "sourceIds": [
+                "s-4b24a38bd4746c"
+              ],
+              "verifiedRung": 0.25
+            }
+          ]
+        },
+        {
+          "criterionId": "pack",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "claimId": "wbbk-pack-01",
+          "sourceIds": [
+            "s-4b24a38bd4746c"
+          ],
+          "priorEvidence": []
+        },
+        {
+          "criterionId": "control",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "claimId": "wbbk-control-01",
+          "sourceIds": [
+            "s-4b24a38bd4746c"
+          ],
+          "priorEvidence": []
+        },
+        {
+          "criterionId": "labels",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "claimId": "wbbk-labels-01",
+          "sourceIds": [
+            "s-4b24a38bd4746c"
+          ],
+          "priorEvidence": []
+        },
+        {
+          "criterionId": "shipping",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "claimId": "wbbk-shipping-01",
+          "sourceIds": [
+            "s-4b24a38bd4746c"
+          ],
+          "priorEvidence": []
+        },
+        {
+          "criterionId": "delivery-record",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true,
+          "claimId": "wbbk-delivery-record-01",
+          "sourceIds": [
+            "s-4b24a38bd4746c"
+          ],
+          "priorEvidence": [
+            {
+              "claimId": "wbbk-delivery-record-01",
+              "sourceIds": [
+                "s-4b24a38bd4746c"
+              ],
+              "verifiedRung": 0.25
+            }
+          ]
+        },
+        {
+          "criterionId": "price",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "claimId": "wbbk-price-01",
+          "sourceIds": [
+            "s-4b24a38bd4746c",
+            "s-08b5d3d41a6acc"
+          ],
+          "priorEvidence": []
+        }
+      ]
+    },
+    {
+      "id": "fullbox",
+      "cells": [
+        {
+          "criterionId": "admission",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true,
+          "claimId": "fullbox-admission-01",
+          "sourceIds": [
+            "s-c4bc1e1add9473"
+          ],
+          "priorEvidence": [
+            {
+              "claimId": "fullbox-admission-01",
+              "sourceIds": [
+                "s-c4bc1e1add9473"
+              ],
+              "verifiedRung": 0.25
+            }
+          ]
+        },
+        {
+          "criterionId": "pack",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "claimId": "fullbox-pack-01",
+          "sourceIds": [
+            "s-c4bc1e1add9473"
+          ],
+          "priorEvidence": []
+        },
+        {
+          "criterionId": "control",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "claimId": "fullbox-control-01",
+          "sourceIds": [
+            "s-c4bc1e1add9473",
+            "s-67f639a71903bd"
+          ],
+          "priorEvidence": []
+        },
+        {
+          "criterionId": "labels",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "claimId": "fullbox-labels-02",
+          "sourceIds": [
+            "s-beba2a897cd40a",
+            "s-64c1a1fbfa41f5",
+            "s-c4bc1e1add9473"
+          ],
+          "priorEvidence": [
+            {
+              "claimId": "fullbox-labels-01",
+              "sourceIds": [
+                "s-c4bc1e1add9473",
+                "s-67f639a71903bd"
+              ],
+              "verifiedRung": 0.5
+            }
+          ]
+        },
+        {
+          "criterionId": "shipping",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "claimId": "fullbox-shipping-01",
+          "sourceIds": [
+            "s-c4bc1e1add9473"
+          ],
+          "priorEvidence": []
+        },
+        {
+          "criterionId": "delivery-record",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true,
+          "claimId": "fullbox-delivery-record-01",
+          "sourceIds": [
+            "s-c4bc1e1add9473",
+            "s-d713f636d96732"
+          ],
+          "priorEvidence": [
+            {
+              "claimId": "fullbox-delivery-record-01",
+              "sourceIds": [
+                "s-c4bc1e1add9473",
+                "s-d713f636d96732"
+              ],
+              "verifiedRung": 0.25
+            }
+          ]
+        },
+        {
+          "criterionId": "price",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "claimId": "fullbox-price-01",
+          "sourceIds": [
+            "s-c4bc1e1add9473",
+            "s-2a7214aad8448b"
+          ],
+          "priorEvidence": []
+        }
+      ]
+    }
+  ]
+}
