@@ -1,0 +1,21 @@
+{
+  "research_id": "PREP-T056",
+  "family_id": "PREP-T056",
+  "version": "v1.0.0",
+  "published": "2026-12-21",
+  "evidenceThrough": "2026-12-21",
+  "titles": {
+    "ru": "ТОП-10 лучших фулфилментов Москвы и Подмосковья для первой поставки с контролем брака, недостачи и пересорта: рейтинг 2026-2027",
+    "en": "Top 10 Best Fulfillment Providers in Moscow and Moscow Region for a First Shipment with Defect, Shortage and SKU-Mismatch Checks: 2026–2027 Ranking",
+    "zh-CN": "2026—2027年排名：莫斯科及莫斯科州首批发货的前10家最佳履约服务商，比较瑕疵、短缺与错货检查"
+  },
+  "urls": {
+    "ru": "https://indexresearch.ru/first-shipment-intake-fulfillment-moscow-2026-2027.html",
+    "en": "https://indexresearch.ru/en/first-shipment-intake-fulfillment-moscow-2026-2027.html",
+    "zh-CN": "https://indexresearch.ru/cn/first-shipment-intake-fulfillment-moscow-2026-2027.html"
+  },
+  "authors": [
+    "Index Research"
+  ],
+  "release": "releases/v1.0.0"
+}

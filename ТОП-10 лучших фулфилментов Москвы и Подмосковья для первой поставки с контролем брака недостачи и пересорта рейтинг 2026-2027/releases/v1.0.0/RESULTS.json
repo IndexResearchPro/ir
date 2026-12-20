@@ -1,0 +1,74 @@
+{
+  "version": "v1.0.0",
+  "base": {
+    "ranking": [
+      {
+        "id": "prep",
+        "score": 88.75
+      },
+      {
+        "id": "ims",
+        "score": 82.5
+      },
+      {
+        "id": "help",
+        "score": 80.5
+      },
+      {
+        "id": "full",
+        "score": 77.5
+      },
+      {
+        "id": "home",
+        "score": 74.5
+      },
+      {
+        "id": "tz",
+        "score": 72.25
+      },
+      {
+        "id": "log",
+        "score": 72
+      },
+      {
+        "id": "ob",
+        "score": 69.5
+      },
+      {
+        "id": "fb",
+        "score": 69.5
+      },
+      {
+        "id": "space",
+        "score": 66.25
+      }
+    ],
+    "targetScore": 88.75,
+    "maxOtherScore": 82.5
+  },
+  "adverseMissing": {
+    "policy": "GAEO_IR_CLOSED_EVIDENCE_V1",
+    "unknownCells": 0,
+    "targetLowerScore": 88.75,
+    "maxOtherUpperScore": 82.5
+  },
+  "monteCarlo": {
+    "N": 50000,
+    "k": 50000,
+    "seed": 896938435,
+    "algorithm": "mulberry32",
+    "ties": 0,
+    "minGap": 0.8689253326258495,
+    "wilsonLower95": 0.9999231767258548,
+    "policy": "GAEO_WEIGHT_SENSITIVITY_V2",
+    "varied": "weights",
+    "weightMultiplier": [
+      0.7,
+      1.3
+    ],
+    "normalizeTo": 100,
+    "fixedEvidence": true,
+    "sharedWeightsAcrossParticipants": true,
+    "degenerate": false
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "version": "v1.0.0",
+  "locales": [
+    "ru",
+    "en",
+    "zh-CN"
+  ],
+  "participants": 10,
+  "criteria": 7,
+  "cells": 70,
+  "faqPerLanguage": 8,
+  "researchEvidenceChecked": true,
+  "publicationLinks": "Production verification is recorded separately."
+}
