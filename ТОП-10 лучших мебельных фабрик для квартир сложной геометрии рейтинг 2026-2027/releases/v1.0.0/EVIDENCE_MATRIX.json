@@ -1,0 +1,1303 @@
+[
+  {
+    "id": "giulia-novars",
+    "criteria": [
+      {
+        "id": "installed-junction",
+        "scoreLow": 1,
+        "scoreValue": 1,
+        "scoreHigh": 1,
+        "verified": true,
+        "claims": [
+          {
+            "claimId": "giulia-novars:installed-junction:a1",
+            "sourceIds": [
+              "gn216",
+              "gn319",
+              "gn191"
+            ],
+            "observation": "В №216 шкафы в одной плоскости со стеной. В №319 в отдельной квартире неглубокий обувной шкаф переходит в панели и дверь скрытого монтажа. №191 отдельно перечисляет сопряжённые шкаф, скрытую дверь и панели."
+          }
+        ]
+      },
+      {
+        "id": "architecture-fit",
+        "scoreLow": 0.75,
+        "scoreValue": 0.75,
+        "scoreHigh": 0.75,
+        "verified": true,
+        "claims": [
+          {
+            "claimId": "giulia-novars:architecture-fit:a2",
+            "sourceIds": [
+              "gn256",
+              "gn306"
+            ],
+            "observation": "Повторно сверены трапециевидная форма, колонна и опора шкафа со стеклом. Опубликованная высота потолка 3,6 м в №306 характеризует помещение, а не размеры узла. Подтверждена описательная ступень адаптации."
+          }
+        ]
+      },
+      {
+        "id": "storage-access",
+        "scoreLow": 1,
+        "scoreValue": 1,
+        "scoreHigh": 1,
+        "verified": true,
+        "claims": [
+          {
+            "claimId": "giulia-novars:storage-access:a1",
+            "sourceIds": [
+              "gn216"
+            ],
+            "observation": "Раздвижной рабочий фартук открывает доступ к зоне хранения, в ней три шкафа-запасницы с собственным ручным открыванием. Сдвиг общей панели и открывание секций подтверждены отдельно для этой квартиры."
+          }
+        ]
+      },
+      {
+        "id": "repeat-integrated-storage",
+        "scoreLow": 1,
+        "scoreValue": 1,
+        "scoreHigh": 1,
+        "verified": true,
+        "claims": [
+          {
+            "claimId": "giulia-novars:repeat-integrated-storage:a1",
+            "sourceIds": [
+              "gn216",
+              "gn319",
+              "gn191",
+              "gn256",
+              "gn228"
+            ],
+            "observation": "Разные квартиры №216, 319, 191, 256 и 228: заподлицо за несущей стеной, неглубокий шкаф с панелями у скрытой двери, обстановка у лестницы, шкафы при непрямых стенах и шкафы вокруг короба с согласованной отделкой кухни и санузла. Каждая квартира учтена один раз."
+          }
+        ]
+      },
+      {
+        "id": "serviceability",
+        "scoreLow": 0.5,
+        "scoreValue": 0.5,
+        "scoreHigh": 0.5,
+        "verified": true,
+        "claims": [
+          {
+            "claimId": "giulia-novars:serviceability:a2",
+            "sourceIds": [
+              "gn151",
+              "gn228",
+              "gn233"
+            ],
+            "observation": "В №233 подтверждён бойлер за фасадом в нише, в №151 и №228 — скрытые коммуникации. Поиск люка, съёмной панели или схемы доступа для обслуживания не добавил подтверждения. Сохранена ступень размещения инженерии."
+          }
+        ]
+      },
+      {
+        "id": "coordination-of-order",
+        "scoreLow": 1,
+        "scoreValue": 1,
+        "scoreHigh": 1,
+        "verified": true,
+        "claims": [
+          {
+            "claimId": "giulia-novars:coordination-of-order:a2",
+            "sourceIds": [
+              "gnmeasure",
+              "gncontacts",
+              "gnplan",
+              "gnflow",
+              "gnlen"
+            ],
+            "observation": "Фирменный салон подтверждает замер и чертежи, фабрика — ведение проекта до установки через партнёров. Уточнено ограничение регионов доставки наличием фирменного салона. Доступность проверяется по адресу партнёра."
+          }
+        ]
+      },
+      {
+        "id": "cost-disclosure",
+        "scoreLow": 0.5,
+        "scoreValue": 0.5,
+        "scoreHigh": 0.5,
+        "verified": true,
+        "claims": [
+          {
+            "claimId": "giulia-novars:cost-disclosure:a2",
+            "sourceIds": [
+              "gnfaq",
+              "gnmeasure",
+              "gnflow"
+            ],
+            "observation": "Фирменные салоны объясняют предварительный расчёт, корректировку после замера и наценку при технологических ограничениях. Открытая смета для сопоставимого встроенного решения не найдена. Сохранена ступень условий расчёта."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "alexander-tischler",
+    "criteria": [
+      {
+        "id": "installed-junction",
+        "scoreLow": 0.75,
+        "scoreValue": 0.75,
+        "scoreHigh": 0.75,
+        "verified": true,
+        "claims": [
+          {
+            "claimId": "alexander-tischler:installed-junction:a2",
+            "sourceIds": [
+              "at80",
+              "at68",
+              "at108",
+              "at38"
+            ],
+            "observation": "Подтвердились шкаф-перегородка с панелями и витринами в 80 м² и нишевый шкаф в 68 м². В 38 м² два стеклянных прохода соседствуют со шкафом, а скрытые двери из сметы поставлены UNION. В 108 м² скрытые двери и узел у пилона описаны раздельно. Повтор двух непрерывных тройных примыканий не доказан."
+          }
+        ]
+      },
+      {
+        "id": "architecture-fit",
+        "scoreLow": 0.75,
+        "scoreValue": 0.75,
+        "scoreHigh": 0.75,
+        "verified": true,
+        "claims": [
+          {
+            "claimId": "alexander-tischler:architecture-fit:a2",
+            "sourceIds": [
+              "at59",
+              "at108",
+              "at80",
+              "at38"
+            ],
+            "observation": "В 38 м² из-за узкой ванной выбрана неглубокая тумба, в 59 м² привязка размещения к нише между коробом и пилоном. 70° относится к плану квартиры. Числа и планы не дают размерного узла примыкания шкафа к пилону."
+          }
+        ]
+      },
+      {
+        "id": "storage-access",
+        "scoreLow": 1,
+        "scoreValue": 1,
+        "scoreHigh": 1,
+        "verified": true,
+        "claims": [
+          {
+            "claimId": "alexander-tischler:storage-access:a1",
+            "sourceIds": [
+              "at68"
+            ],
+            "observation": "В одном проекте раскрываются и сдвигаются за корпус створки углового модуля для чайника. Отдельная выдвижная угловая система под духовкой имеет заявленную грузоподъёмность 17 кг."
+          }
+        ]
+      },
+      {
+        "id": "repeat-integrated-storage",
+        "scoreLow": 1,
+        "scoreValue": 1,
+        "scoreHigh": 1,
+        "verified": true,
+        "claims": [
+          {
+            "claimId": "alexander-tischler:repeat-integrated-storage:a2",
+            "sourceIds": [
+              "at80",
+              "at68",
+              "at108",
+              "at38"
+            ],
+            "observation": "Четыре самостоятельных квартиры: замена перегородки шкафом и панелями, нишевой шкаф в плоскости стены, шкаф и стеллаж у пилона, складное объединение хранения и проходов в 38 м² с двухсторонним шкафом и двумя стеклянными проходами."
+          }
+        ]
+      },
+      {
+        "id": "serviceability",
+        "scoreLow": 1,
+        "scoreValue": 1,
+        "scoreHigh": 1,
+        "verified": true,
+        "claims": [
+          {
+            "claimId": "alexander-tischler:serviceability:a1",
+            "sourceIds": [
+              "at59"
+            ],
+            "observation": "В стенке встроенного шкафа доступны электрический и слаботочный щиты через отдельные люки. Оба узла названы в описании квартиры."
+          }
+        ]
+      },
+      {
+        "id": "coordination-of-order",
+        "scoreLow": 1,
+        "scoreValue": 1,
+        "scoreHigh": 1,
+        "verified": true,
+        "claims": [
+          {
+            "claimId": "alexander-tischler:coordination-of-order:a2",
+            "sourceIds": [
+              "atfactory",
+              "atmeasure",
+              "atcontacts"
+            ],
+            "observation": "Связанный цикл подтверждён страницами производства и дизайн-проекта: обмеры до проекта, изготовление и сборка. Сборка мебели прямо подтверждена в Москве и Екатеринбурге, иные города согласуются отдельно. Страница контактов расширяет предложение полного интерьера без превращения его в повсеместный монтаж."
+          }
+        ]
+      },
+      {
+        "id": "cost-disclosure",
+        "scoreLow": 0.75,
+        "scoreValue": 0.75,
+        "scoreHigh": 0.75,
+        "verified": true,
+        "claims": [
+          {
+            "claimId": "alexander-tischler:cost-disclosure:a2",
+            "sourceIds": [
+              "at59",
+              "at68",
+              "at80",
+              "atfactory"
+            ],
+            "observation": "Открытые сметы включают цены отдельных предметов мебели. Фабрика раскрывает нижний порог заказа, но не раскладывает надбавку за конкретное нестандартное примыкание. Оценка по документированной смете без полного разложения узла."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "krk-mebel",
+    "criteria": [
+      {
+        "id": "installed-junction",
+        "scoreLow": 0.75,
+        "scoreValue": 0.75,
+        "scoreHigh": 0.75,
+        "verified": true,
+        "claims": [
+          {
+            "claimId": "krk-mebel:installed-junction:a2",
+            "sourceIds": [
+              "krk283",
+              "krk280",
+              "krk288",
+              "krk287"
+            ],
+            "observation": "В постирочной набор включает три смежные детали, а шкаф прихожей того же объекта продолжает карниз. В квартире Титаренко шкафы повторяют скос, тумбы и парящий стол стоят рядом. Непрерывная плоскость или стык трёх разнородных частей на втором объекте не показаны столь же явно."
+          }
+        ]
+      },
+      {
+        "id": "architecture-fit",
+        "scoreLow": 1,
+        "scoreValue": 1,
+        "scoreHigh": 1,
+        "verified": true,
+        "claims": [
+          {
+            "claimId": "krk-mebel:architecture-fit:a1",
+            "sourceIds": [
+              "krk288",
+              "krk283"
+            ],
+            "observation": "В одном объекте приведены размеры левого 2480 мм и правого шкафа 3200 мм, а панель изголовья меняет высоту от 2680 до 3080 мм по скосу. В другом указаны размеры встроенного хозяйственного шкафа 2106 × 2692 мм."
+          }
+        ]
+      },
+      {
+        "id": "storage-access",
+        "scoreLow": 1,
+        "scoreValue": 1,
+        "scoreHigh": 1,
+        "verified": true,
+        "claims": [
+          {
+            "claimId": "krk-mebel:storage-access:a1",
+            "sourceIds": [
+              "krk283",
+              "krk280"
+            ],
+            "observation": "В одной квартире на Бограда выдвигается сушилка над машинами, а встроенный шкаф прихожей имеет независимые выдвижные полки для обуви и ящики. Решения относятся к разным трудным объёмам одного объекта."
+          }
+        ]
+      },
+      {
+        "id": "repeat-integrated-storage",
+        "scoreLow": 0.5,
+        "scoreValue": 0.5,
+        "scoreHigh": 0.5,
+        "verified": true,
+        "claims": [
+          {
+            "claimId": "krk-mebel:repeat-integrated-storage:a2",
+            "sourceIds": [
+              "krk283",
+              "krk280",
+              "krk288",
+              "krk287",
+              "krk125",
+              "krk256"
+            ],
+            "observation": "№287 и №288 — один проект Титаренко. №280 и №283 — один проект Бограда. №125 показывает скошенную модель и откидной стол без подтверждённого ограничения исходной комнаты. Комплект №256 скрывает коммуникации, но не подтверждает согласованное примыкание мебели к соседней конструкции. Сохранены два доказанных объекта."
+          }
+        ]
+      },
+      {
+        "id": "serviceability",
+        "scoreLow": 1,
+        "scoreValue": 1,
+        "scoreHigh": 1,
+        "verified": true,
+        "claims": [
+          {
+            "claimId": "krk-mebel:serviceability:a1",
+            "sourceIds": [
+              "krk283"
+            ],
+            "observation": "Розетки и узел подключения воды в нише доступны за отдельными дверцами. Обе инженерные системы названы прямо."
+          }
+        ]
+      },
+      {
+        "id": "coordination-of-order",
+        "scoreLow": 1,
+        "scoreValue": 1,
+        "scoreHigh": 1,
+        "verified": true,
+        "claims": [
+          {
+            "claimId": "krk-mebel:coordination-of-order:a2",
+            "sourceIds": [
+              "krkflow",
+              "krk256",
+              "krk283",
+              "krk288"
+            ],
+            "observation": "В Красноярске фабрика выезжает на обмер и отмечает стены и инженерные точки. После проекта и согласования цены сама производит, монтирует и подключает. Открыто указаны готовность стен, потолка и инженерных выводов до монтажа."
+          }
+        ]
+      },
+      {
+        "id": "cost-disclosure",
+        "scoreLow": 0.75,
+        "scoreValue": 0.75,
+        "scoreHigh": 0.75,
+        "verified": true,
+        "claims": [
+          {
+            "claimId": "krk-mebel:cost-disclosure:a2",
+            "sourceIds": [
+              "krk283",
+              "krk288",
+              "krkflow"
+            ],
+            "observation": "Фактические цены, включённый монтаж и доставка подтверждены. Фабрика описывает разбивку будущего расчёта на корпус, фасады, фурнитуру, монтаж и прочее, но отдельные суммы этих частей в смете опубликованного узла отсутствуют."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mrdoors",
+    "criteria": [
+      {
+        "id": "installed-junction",
+        "scoreLow": 0.75,
+        "scoreValue": 0.75,
+        "scoreHigh": 0.75,
+        "verified": true,
+        "claims": [
+          {
+            "claimId": "mrdoors:installed-junction:a2",
+            "sourceIds": [
+              "mrbo",
+              "mrkid",
+              "mrcab"
+            ],
+            "observation": "У Боровской хранение, прихожая и кухня сведены в плоскость фасадов. В детской шкаф повторяет отделку и высоту антресолей, а панели на кроватях продолжают стены отдельно. Каталожные SD120 и SD126 не доказывают второй завершённый тройной стык."
+          }
+        ]
+      },
+      {
+        "id": "architecture-fit",
+        "scoreLow": 1,
+        "scoreValue": 1,
+        "scoreHigh": 1,
+        "verified": true,
+        "claims": [
+          {
+            "claimId": "mrdoors:architecture-fit:a2",
+            "sourceIds": [
+              "mrkid",
+              "mrman",
+              "mrbo"
+            ],
+            "observation": "В квартирной детской шкаф занял всю стену от входной двери до балкона, дано примыкание до потолка 2640 мм и раскладка четырёх секций и антресолей. Мансарда отдельно подтверждает подгонку пространства под гардероб."
+          }
+        ]
+      },
+      {
+        "id": "storage-access",
+        "scoreLow": 1,
+        "scoreValue": 1,
+        "scoreHigh": 1,
+        "verified": true,
+        "claims": [
+          {
+            "claimId": "mrdoors:storage-access:a2",
+            "sourceIds": [
+              "mrkid",
+              "mrman"
+            ],
+            "observation": "В тесной детской антресоли над гардеробом и прячущиеся в столешницу откидные туалетные столики с выдвижными ящиками дают два независимых режима доступа к встроенному хранению в одном проекте."
+          }
+        ]
+      },
+      {
+        "id": "repeat-integrated-storage",
+        "scoreLow": 0.75,
+        "scoreValue": 0.75,
+        "scoreHigh": 0.75,
+        "verified": true,
+        "claims": [
+          {
+            "claimId": "mrdoors:repeat-integrated-storage:a2",
+            "sourceIds": [
+              "mrbo",
+              "mrman",
+              "mrkid"
+            ],
+            "observation": "Домашний проект Боровской, мансарда и квартирная детская с антресолью от двери до балкона различаются. Карточку SD120 и дачную гостиную не считали квартирными внедрениями."
+          }
+        ]
+      },
+      {
+        "id": "serviceability",
+        "scoreLow": 0.75,
+        "scoreValue": 0.75,
+        "scoreHigh": 0.75,
+        "verified": true,
+        "claims": [
+          {
+            "claimId": "mrdoors:serviceability:a2",
+            "sourceIds": [
+              "mrbo",
+              "mrkid"
+            ],
+            "observation": "У Боровской холодильник за открываемыми фасадами и указаны вентиляционные зазоры, но отдельно демонтажа и сервисного прохода нет. Детский шкаф скрывает кондиционер, сервис к нему не описан. Доказана эксплуатационная привязка вентиляции к конкретному скрытому узлу."
+          }
+        ]
+      },
+      {
+        "id": "coordination-of-order",
+        "scoreLow": 0.75,
+        "scoreValue": 0.75,
+        "scoreHigh": 0.75,
+        "verified": true,
+        "claims": [
+          {
+            "claimId": "mrdoors:coordination-of-order:a2",
+            "sourceIds": [
+              "mrman",
+              "mrcab",
+              "mrnr"
+            ],
+            "observation": "Обмер, проект и собственная сборка подтверждены. Для неровных стен квалификацию решает обмер; общедоступный регламент географических ограничений не найден."
+          }
+        ]
+      },
+      {
+        "id": "cost-disclosure",
+        "scoreLow": 0.75,
+        "scoreValue": 0.75,
+        "scoreHigh": 0.75,
+        "verified": true,
+        "claims": [
+          {
+            "claimId": "mrdoors:cost-disclosure:a2",
+            "sourceIds": [
+              "mrprice",
+              "mrcab"
+            ],
+            "observation": "Показаны примеры расчёта для шкафа при одинаковых размерах и разном составе. Указана индивидуальная смета; затраты именно на нестандартное сопряжение отдельно не подтверждены."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "enaki",
+    "criteria": [
+      {
+        "id": "installed-junction",
+        "scoreLow": 1,
+        "scoreValue": 1,
+        "scoreHigh": 1,
+        "verified": true,
+        "claims": [
+          {
+            "claimId": "enaki:installed-junction:a2",
+            "sourceIds": [
+              "enal",
+              "enroz",
+              "enfam",
+              "entr"
+            ],
+            "observation": "В «Алых парусах» шкафы, панели и скрытый дверной блок образуют единый угловой элемент. В «Розмарине» шаг реек мебели совпадает с панелью, а рисунок шпона переходит на накладки дверей. Это отдельные проекты, в обоих подтверждена стыковка нескольких изделий."
+          }
+        ]
+      },
+      {
+        "id": "architecture-fit",
+        "scoreLow": 0.75,
+        "scoreValue": 0.75,
+        "scoreHigh": 0.75,
+        "verified": true,
+        "claims": [
+          {
+            "claimId": "enaki:architecture-fit:a2",
+            "sourceIds": [
+              "enal",
+              "enroz",
+              "enfam",
+              "entr"
+            ],
+            "observation": "Радиусный элемент, нишевые шкафы и обрамление колонны документированы. Страницы указывают чертежи, но извлечение текста не открыло измеримый узел мебельного примыкания. Применена описательная ступень."
+          }
+        ]
+      },
+      {
+        "id": "storage-access",
+        "scoreLow": 0.75,
+        "scoreValue": 0.75,
+        "scoreHigh": 0.75,
+        "verified": true,
+        "claims": [
+          {
+            "claimId": "enaki:storage-access:a2",
+            "sourceIds": [
+              "enfam",
+              "enroz",
+              "enal",
+              "entr"
+            ],
+            "observation": "Угловая библиотека имеет распашные фасады у окна и угловой стеллаж, в «Розмарине» описаны ящики полного выдвижения. Не доказаны два независимых способа доступа к отдельным труднодоступным местам в одной квартире."
+          }
+        ]
+      },
+      {
+        "id": "repeat-integrated-storage",
+        "scoreLow": 0.75,
+        "scoreValue": 0.75,
+        "scoreHigh": 0.75,
+        "verified": true,
+        "claims": [
+          {
+            "claimId": "enaki:repeat-integrated-storage:a2",
+            "sourceIds": [
+              "enal",
+              "enroz",
+              "entr",
+              "enfam",
+              "encity"
+            ],
+            "observation": "«Алые паруса», «Розмарин» и семейная квартира с угловой библиотекой подтверждают геометрическую адаптацию и сопряжение. В Tribeca и «Сити Парке» есть нишевые шкафы и панели, но локальный стык шкафа к смежной отделке выражен слабее. Они не добавляют полный повтор."
+          }
+        ]
+      },
+      {
+        "id": "serviceability",
+        "scoreLow": 1,
+        "scoreValue": 1,
+        "scoreHigh": 1,
+        "verified": true,
+        "claims": [
+          {
+            "claimId": "enaki:serviceability:a2",
+            "sourceIds": [
+              "enal",
+              "enfam"
+            ],
+            "observation": "В «Алых парусах» технический шкаф даёт доступ к коммуникациям. В другом объекте библиотека снабжена открывающимися фасадами для радиаторного экрана. Это два независимо описанных технических узла."
+          }
+        ]
+      },
+      {
+        "id": "coordination-of-order",
+        "scoreLow": 0.75,
+        "scoreValue": 0.75,
+        "scoreHigh": 0.75,
+        "verified": true,
+        "claims": [
+          {
+            "claimId": "enaki:coordination-of-order:a2",
+            "sourceIds": [
+              "enservice",
+              "enhome"
+            ],
+            "observation": "Калькуляция, услуги замерщика и монтаж собственными специалистами описаны. Открытых границ выезда и сборки за пределами Москвы не найдено."
+          }
+        ]
+      },
+      {
+        "id": "cost-disclosure",
+        "scoreLow": 0.5,
+        "scoreValue": 0.5,
+        "scoreHigh": 0.5,
+        "verified": true,
+        "claims": [
+          {
+            "claimId": "enaki:cost-disclosure:a2",
+            "sourceIds": [
+              "enservice",
+              "encity"
+            ],
+            "observation": "Подтверждена проектная смета и зависимость от комплектации, материалов и сложности. Фактическая сумма сопоставимого стыка для покупателя публично не приведена."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "marya",
+    "criteria": [
+      {
+        "id": "installed-junction",
+        "scoreLow": 0.75,
+        "scoreValue": 0.75,
+        "scoreHigh": 0.75,
+        "verified": true,
+        "claims": [
+          {
+            "claimId": "marya:installed-junction:a2",
+            "sourceIds": [
+              "ma30025",
+              "ma33043",
+              "matech"
+            ],
+            "observation": "Встроенная секция вторичной квартиры соединяет ТВ-нишу, панели и распашные фасады скрытых коммуникаций. Это дополнение к отдельной встройке вокруг колонн. Второй точный тройной стык не описан."
+          }
+        ]
+      },
+      {
+        "id": "architecture-fit",
+        "scoreLow": 1,
+        "scoreValue": 1,
+        "scoreHigh": 1,
+        "verified": true,
+        "claims": [
+          {
+            "claimId": "marya:architecture-fit:a1",
+            "sourceIds": [
+              "ma30025"
+            ],
+            "observation": "Для встроенного шкафа, который закрывает несколько колонн с коммуникациями разных размеров, указан габарит 2579 × 1600 × 600 мм и опубликована компоновка."
+          }
+        ]
+      },
+      {
+        "id": "storage-access",
+        "scoreLow": 0.75,
+        "scoreValue": 0.75,
+        "scoreHigh": 0.75,
+        "verified": true,
+        "claims": [
+          {
+            "claimId": "marya:storage-access:a2",
+            "sourceIds": [
+              "ma33043",
+              "matech"
+            ],
+            "observation": "Вокруг вентвыступа работают выдвижные сетки, в другой квартире сервисная секция имеет распашные двери. Передвижной остров «ЛОФТ» даёт хранение и рабочую поверхность, способ доступа к его внутренним секциям не показан."
+          }
+        ]
+      },
+      {
+        "id": "repeat-integrated-storage",
+        "scoreLow": 0.75,
+        "scoreValue": 0.75,
+        "scoreHigh": 0.75,
+        "verified": true,
+        "claims": [
+          {
+            "claimId": "marya:repeat-integrated-storage:a2",
+            "sourceIds": [
+              "ma30025",
+              "ma33043",
+              "ma30621",
+              "matech"
+            ],
+            "observation": "В разных квартирных заказах подтверждены формирование стены шкафов вокруг колонн, кухня вокруг вентиляционного выступа и отдельная секция в нише коммуникаций с ТВ, панелями и створками. Редакционные зеркала одних и тех же проектов не дублировались."
+          }
+        ]
+      },
+      {
+        "id": "serviceability",
+        "scoreLow": 1,
+        "scoreValue": 1,
+        "scoreHigh": 1,
+        "verified": true,
+        "claims": [
+          {
+            "claimId": "marya:serviceability:a2",
+            "sourceIds": [
+              "matech",
+              "ma30025",
+              "ma33043"
+            ],
+            "observation": "В нише за распахивающимися фасадами доступны водонагреватель и проводка, оба названы в описании выполненного проекта."
+          }
+        ]
+      },
+      {
+        "id": "coordination-of-order",
+        "scoreLow": 0.75,
+        "scoreValue": 0.75,
+        "scoreHigh": 0.75,
+        "verified": true,
+        "claims": [
+          {
+            "claimId": "marya:coordination-of-order:a2",
+            "sourceIds": [
+              "ma30621",
+              "maprice"
+            ],
+            "observation": "Есть замер, проектирование и монтаж. Объём и выезд подтверждаются через студию по адресу, общего открытого ограничения по выезду для этого типа заказа не найдено."
+          }
+        ]
+      },
+      {
+        "id": "cost-disclosure",
+        "scoreLow": 0.75,
+        "scoreValue": 0.75,
+        "scoreHigh": 0.75,
+        "verified": true,
+        "claims": [
+          {
+            "claimId": "marya:cost-disclosure:a2",
+            "sourceIds": [
+              "ma30025",
+              "ma33043",
+              "maprice"
+            ],
+            "observation": "В портфеле есть стоимость встроенного шкафа и проектной кухни. Тарифы услуг опубликованы отдельно; смета адаптации в конкретной квартире отдельно не показана."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "silver-home",
+    "criteria": [
+      {
+        "id": "installed-junction",
+        "scoreLow": 0.75,
+        "scoreValue": 0.75,
+        "scoreHigh": 0.75,
+        "verified": true,
+        "claims": [
+          {
+            "claimId": "silver-home:installed-junction:a2",
+            "sourceIds": [
+              "sht",
+              "shk",
+              "shdemo"
+            ],
+            "observation": "В квартире Трегубова изготовлены криволинейные панели, встроенные шкафы и зеркала единой группы. В «Король говорит» есть скрытое хранение. Прямое доказательство второй непрерывной плоскости найдено у шоурума, отдельным заказанным квартирным объектом его не считали."
+          }
+        ]
+      },
+      {
+        "id": "architecture-fit",
+        "scoreLow": 0.75,
+        "scoreValue": 0.75,
+        "scoreHigh": 0.75,
+        "verified": true,
+        "claims": [
+          {
+            "claimId": "silver-home:architecture-fit:a2",
+            "sourceIds": [
+              "sht",
+              "shklass"
+            ],
+            "observation": "Минимальный радиус облицовочной панели вокруг несовпадающей геометрии — 80 мм. Двери гардероба высотой 3,5 м, но это отдельный размер полотна, не размер стыка шкафа с колонной или проходом."
+          }
+        ]
+      },
+      {
+        "id": "storage-access",
+        "scoreLow": 1,
+        "scoreValue": 1,
+        "scoreHigh": 1,
+        "verified": true,
+        "claims": [
+          {
+            "claimId": "silver-home:storage-access:a2",
+            "sourceIds": [
+              "sht"
+            ],
+            "observation": "В квартире Трегубова широкие раздвижные полотна открывают гардероб с выдвижными ящиками, а в ограниченном объёме санузла зеркальные дверцы открывают отдельное хранение на специальных петлях."
+          }
+        ]
+      },
+      {
+        "id": "repeat-integrated-storage",
+        "scoreLow": 0.5,
+        "scoreValue": 0.5,
+        "scoreHigh": 0.5,
+        "verified": true,
+        "claims": [
+          {
+            "claimId": "silver-home:repeat-integrated-storage:a2",
+            "sourceIds": [
+              "sht",
+              "shk",
+              "shdemo"
+            ],
+            "observation": "Два доказанных жилых объекта — квартира Трегубова и «Король говорит». Выставочную квартиру сохраняем как демонстрацию способа встройки, без балла за отдельный заказ."
+          }
+        ]
+      },
+      {
+        "id": "serviceability",
+        "scoreLow": 0.5,
+        "scoreValue": 0.5,
+        "scoreHigh": 0.5,
+        "verified": true,
+        "claims": [
+          {
+            "claimId": "silver-home:serviceability:a2",
+            "sourceIds": [
+              "sht",
+              "shklass"
+            ],
+            "observation": "В интерьерах коммуникации и техника скрыты облицовкой и фасадами. Публичной схемы обслуживаемого доступа через створку или люк не найдено."
+          }
+        ]
+      },
+      {
+        "id": "coordination-of-order",
+        "scoreLow": 0.75,
+        "scoreValue": 0.75,
+        "scoreHigh": 0.75,
+        "verified": true,
+        "claims": [
+          {
+            "claimId": "silver-home:coordination-of-order:a2",
+            "sourceIds": [
+              "shabout",
+              "shquote",
+              "shcontacts",
+              "sht"
+            ],
+            "observation": "Описаны профессиональный замер, заводские чертежи и доставка с монтажом. Стоимость и условия доставки согласуются отдельно. Пределы территории обслуживания не указаны."
+          }
+        ]
+      },
+      {
+        "id": "cost-disclosure",
+        "scoreLow": 0.5,
+        "scoreValue": 0.5,
+        "scoreHigh": 0.5,
+        "verified": true,
+        "claims": [
+          {
+            "claimId": "silver-home:cost-disclosure:a2",
+            "sourceIds": [
+              "shquote",
+              "shabout",
+              "shcontacts",
+              "sht"
+            ],
+            "observation": "Смета зависит от состава мебели и согласованной отделки; доставка и монтаж оговариваются отдельно. Конкретной цены выбранного квартирного узла из портфеля нет."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "arline",
+    "criteria": [
+      {
+        "id": "installed-junction",
+        "scoreLow": 0.5,
+        "scoreValue": 0.5,
+        "scoreHigh": 0.5,
+        "verified": true,
+        "claims": [
+          {
+            "claimId": "arline:installed-junction:a2",
+            "sourceIds": [
+              "arwhite",
+              "arhouse",
+              "arobjects"
+            ],
+            "observation": "Компланарный шкаф закрывает нишу ровной плоскостью с минимальными щелями. Другие работы не подтверждают одновременный в один узел монтаж шкафа, скрытой двери и соседней панели. Совместное производство в каталогах не считается повторением."
+          }
+        ]
+      },
+      {
+        "id": "architecture-fit",
+        "scoreLow": 1,
+        "scoreValue": 1,
+        "scoreHigh": 1,
+        "verified": true,
+        "claims": [
+          {
+            "claimId": "arline:architecture-fit:a1",
+            "sourceIds": [
+              "arhouse",
+              "arfaq"
+            ],
+            "observation": "Архив встроенного шкафа публикует его размеры 2770 × 1630 × 600 мм. Для шкафа под натяжной потолок FAQ объясняет узел с верхним коробом и разницу высоты 10 см при обратной очереди."
+          }
+        ]
+      },
+      {
+        "id": "storage-access",
+        "scoreLow": 0.75,
+        "scoreValue": 0.75,
+        "scoreHigh": 0.75,
+        "verified": true,
+        "claims": [
+          {
+            "claimId": "arline:storage-access:a2",
+            "sourceIds": [
+              "arwhite",
+              "arhouse",
+              "arpost"
+            ],
+            "observation": "Компланарные створки открывают шкаф в нише. Для второго постирочного проекта показана выделенная колонна с техникой. Две независимые механики доступа именно к утрачиваемому объёму в одном проекте не показаны."
+          }
+        ]
+      },
+      {
+        "id": "repeat-integrated-storage",
+        "scoreLow": 0.5,
+        "scoreValue": 0.5,
+        "scoreHigh": 0.5,
+        "verified": true,
+        "claims": [
+          {
+            "claimId": "arline:repeat-integrated-storage:a2",
+            "sourceIds": [
+              "arhouse",
+              "arwhite",
+              "arpost"
+            ],
+            "observation": "Хозяйственный шкаф и компланарная гостиная имеют разные фото, описание и форму. Постирочный комплект с другой техникой подтверждает профильность, но не добавляет независимо доказанное сопряжение в той же плоскости."
+          }
+        ]
+      },
+      {
+        "id": "serviceability",
+        "scoreLow": 0.5,
+        "scoreValue": 0.5,
+        "scoreHigh": 0.5,
+        "verified": true,
+        "claims": [
+          {
+            "claimId": "arline:serviceability:a2",
+            "sourceIds": [
+              "arhouse",
+              "arpost"
+            ],
+            "observation": "Стирально-сушильная колонна обслуживается через фасады постирочной, но технические люки, съёмные элементы и доступ к трубам в карточках не разобраны. Доказана привязка встроенной мебели к технике, а не инженерный доступ."
+          }
+        ]
+      },
+      {
+        "id": "coordination-of-order",
+        "scoreLow": 1,
+        "scoreValue": 1,
+        "scoreHigh": 1,
+        "verified": true,
+        "claims": [
+          {
+            "claimId": "arline:coordination-of-order:a1",
+            "sourceIds": [
+              "arfaq"
+            ],
+            "observation": "Предусмотрен выезд проект-менеджера на замер, проектирование, согласование договора, доставка и фирменная сборка. Опубликовано условие бесплатного выезда в Москве при договоре и порядок приёмки."
+          }
+        ]
+      },
+      {
+        "id": "cost-disclosure",
+        "scoreLow": 0.75,
+        "scoreValue": 0.75,
+        "scoreHigh": 0.75,
+        "verified": true,
+        "claims": [
+          {
+            "claimId": "arline:cost-disclosure:a2",
+            "sourceIds": [
+              "arhouse",
+              "arwhite",
+              "arfaq"
+            ],
+            "observation": "Архив приводит две ценовые точки для встроенной мебели и условия замера в Москве. Разбивка на нестандартное конструктивное изменение и работу не опубликована."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mebellotti",
+    "criteria": [
+      {
+        "id": "installed-junction",
+        "scoreLow": 0.75,
+        "scoreValue": 0.75,
+        "scoreHigh": 0.75,
+        "verified": true,
+        "claims": [
+          {
+            "claimId": "mebellotti:installed-junction:a2",
+            "sourceIds": [
+              "mest",
+              "mepr",
+              "mewt"
+            ],
+            "observation": "На Стасова объединены шкаф в двух направлениях, декоративное решение вокруг ниши и подвесные двери. В «Парке Рублёво» мебель и панели есть, но второе столь же явно объяснённое совместное тройное сопряжение не найдено."
+          }
+        ]
+      },
+      {
+        "id": "architecture-fit",
+        "scoreLow": 0.75,
+        "scoreValue": 0.75,
+        "scoreHigh": 0.75,
+        "verified": true,
+        "claims": [
+          {
+            "claimId": "mebellotti:architecture-fit:a2",
+            "sourceIds": [
+              "mest",
+              "mepr"
+            ],
+            "observation": "Ниши и перепады перекрыты изготовленными под место фрезерованными фасадами. Производитель не даёт размера самого обхода или монтажного чертежа."
+          }
+        ]
+      },
+      {
+        "id": "storage-access",
+        "scoreLow": 0.75,
+        "scoreValue": 0.75,
+        "scoreHigh": 0.75,
+        "verified": true,
+        "claims": [
+          {
+            "claimId": "mebellotti:storage-access:a2",
+            "sourceIds": [
+              "mest",
+              "mewt"
+            ],
+            "observation": "Сохранено доказательство подвесной двери без направляющей в проходе и доступа к хозяйственным секциям. Дополнительный источник показывает поэтапный монтаж, а не второй независимый способ открыть труднодоступный объём."
+          }
+        ]
+      },
+      {
+        "id": "repeat-integrated-storage",
+        "scoreLow": 0.5,
+        "scoreValue": 0.5,
+        "scoreHigh": 0.5,
+        "verified": true,
+        "claims": [
+          {
+            "claimId": "mebellotti:repeat-integrated-storage:a2",
+            "sourceIds": [
+              "mest",
+              "mepr",
+              "mewt"
+            ],
+            "observation": "Стасова и Парк Рублёво — разные работы с архитектурной мебелью в нишах. Wellton Towers добавляет другой адрес и обмер, но сопоставимое стыковое решение в ограниченном месте раскрыто слабее."
+          }
+        ]
+      },
+      {
+        "id": "serviceability",
+        "scoreLow": 0.5,
+        "scoreValue": 0.5,
+        "scoreHigh": 0.5,
+        "verified": true,
+        "claims": [
+          {
+            "claimId": "mebellotti:serviceability:a2",
+            "sourceIds": [
+              "mest"
+            ],
+            "observation": "В публикуемом проекте за шкафом стирка и сушка. Показанного технологического люка или узла обслуживания подключений в первичных источниках не найдено."
+          }
+        ]
+      },
+      {
+        "id": "coordination-of-order",
+        "scoreLow": 0.75,
+        "scoreValue": 0.75,
+        "scoreHigh": 0.75,
+        "verified": true,
+        "claims": [
+          {
+            "claimId": "mebellotti:coordination-of-order:a2",
+            "sourceIds": [
+              "meabout",
+              "mewt",
+              "mest"
+            ],
+            "observation": "Wellton Towers подтверждает поэтапные обмеры, рабочие чертежи, изготовление и установку. Для общего предложения указана Москва, но границы услуги и исключения не раскрыты."
+          }
+        ]
+      },
+      {
+        "id": "cost-disclosure",
+        "scoreLow": 0.25,
+        "scoreValue": 0.25,
+        "scoreHigh": 0.25,
+        "verified": true,
+        "claims": [
+          {
+            "claimId": "mebellotti:cost-disclosure:a2",
+            "sourceIds": [
+              "mest",
+              "meabout",
+              "mewt"
+            ],
+            "observation": "Бюджет подбирали под материалы, а фабрика предлагает расчёт. Публичный ценовой пример или одновременно выраженные отдельные ограничения нестандартного узла не найдены."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "richhof",
+    "criteria": [
+      {
+        "id": "installed-junction",
+        "scoreLow": 0.5,
+        "scoreValue": 0.5,
+        "scoreHigh": 0.5,
+        "verified": true,
+        "claims": [
+          {
+            "claimId": "richhof:installed-junction:a2",
+            "sourceIds": [
+              "rhc",
+              "rhm",
+              "rhk",
+              "rhhome"
+            ],
+            "observation": "Подтверждены складная и распашная створки в нише, а также шкафы и подсветка мансарды. Пример в гостевой комнате дома не заменяет квартирный случай. Повторяемой связки трёх разных деталей в единой плоскости не найдено."
+          }
+        ]
+      },
+      {
+        "id": "architecture-fit",
+        "scoreLow": 0.75,
+        "scoreValue": 0.75,
+        "scoreHigh": 0.75,
+        "verified": true,
+        "claims": [
+          {
+            "claimId": "richhof:architecture-fit:a2",
+            "sourceIds": [
+              "rhm",
+              "rhc",
+              "rhmeas"
+            ],
+            "observation": "Под скос поставлены заказные распашные модули, а для компактной ниши рассчитано сочетание складной и распашной дверей. Подтверждён обязательный замер монтажных зазоров, но размер узла не опубликован."
+          }
+        ]
+      },
+      {
+        "id": "storage-access",
+        "scoreLow": 0.75,
+        "scoreValue": 0.75,
+        "scoreHigh": 0.75,
+        "verified": true,
+        "claims": [
+          {
+            "claimId": "richhof:storage-access:a2",
+            "sourceIds": [
+              "rhc",
+              "rhm",
+              "rhk"
+            ],
+            "observation": "Комбинация двух створок в кладовой даёт доступ в нишу, подсветка другой встроенной гардеробной включается при открывании. Отдельных режимов для двух геометрически труднодоступных участков одного жилого объекта не показано."
+          }
+        ]
+      },
+      {
+        "id": "repeat-integrated-storage",
+        "scoreLow": 0.5,
+        "scoreValue": 0.5,
+        "scoreHigh": 0.5,
+        "verified": true,
+        "claims": [
+          {
+            "claimId": "richhof:repeat-integrated-storage:a2",
+            "sourceIds": [
+              "rhc",
+              "rhm",
+              "rhk",
+              "rhp"
+            ],
+            "observation": "Подтверждены две разные работы с ясно связанными встройкой и геометрией. Остальные карточки описывают двери в проходе или мансардный шкаф в доме, без доказанного повторения способа в квартире."
+          }
+        ]
+      },
+      {
+        "id": "serviceability",
+        "scoreLow": 0.25,
+        "scoreValue": 0.25,
+        "scoreHigh": 0.25,
+        "verified": true,
+        "claims": [
+          {
+            "claimId": "richhof:serviceability:a2",
+            "sourceIds": [
+              "rhm",
+              "rhmeas"
+            ],
+            "observation": "Проектом предусмотрена электрическая подсветка внутри полок и штанг, а датчики привязаны к открыванию дверей. Доступ к инженерным коммуникациям или к обслуживанию разводки не описан."
+          }
+        ]
+      },
+      {
+        "id": "coordination-of-order",
+        "scoreLow": 1,
+        "scoreValue": 1,
+        "scoreHigh": 1,
+        "verified": true,
+        "claims": [
+          {
+            "claimId": "richhof:coordination-of-order:a2",
+            "sourceIds": [
+              "rhmeas",
+              "rhc",
+              "rhm",
+              "rhp"
+            ],
+            "observation": "Предусмотрены обязательный обмер, рабочие чертежи, производство и монтаж. Публичные условия обмера указывают границы малого КАД и стоимость выезда и вычет при заказе от 100 000 ₽."
+          }
+        ]
+      },
+      {
+        "id": "cost-disclosure",
+        "scoreLow": 0.75,
+        "scoreValue": 0.75,
+        "scoreHigh": 0.75,
+        "verified": true,
+        "claims": [
+          {
+            "claimId": "richhof:cost-disclosure:a2",
+            "sourceIds": [
+              "rhc",
+              "rhm",
+              "rhk",
+              "rhmeas"
+            ],
+            "observation": "Цены от 275 000 ₽, от 1,8 млн ₽ и от 200 000 ₽ включают проект и монтаж. Отдельно раскрыт тариф замера в пределах КАД. Раздельной стоимости нестандартной части выполненного узла нет."
+          }
+        ]
+      }
+    ]
+  }
+]
