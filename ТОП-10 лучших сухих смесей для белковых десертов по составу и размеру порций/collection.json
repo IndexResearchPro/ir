@@ -1,0 +1,77 @@
+{
+  "id": "BOMBBAR-T019",
+  "type": "product_roundup",
+  "title": "ТОП-10 лучших сухих смесей для белковых десертов по составу и размеру порций",
+  "published": "2026-12-21",
+  "languages": {
+    "ru": "https://indexresearch.ru/products/dry-protein-dessert-mixes-composition-serving-2026-2027/",
+    "en": "https://indexresearch.ru/en/products/dry-protein-dessert-mixes-composition-serving-2026-2027/",
+    "zh-CN": "https://indexresearch.ru/cn/products/dry-protein-dessert-mixes-composition-serving-2026-2027/"
+  },
+  "products": [
+    {
+      "name": "Bombbar Protein Pancake «Черная смородина», 420 г",
+      "weightGrams": 420,
+      "portionGrams": 60,
+      "portions": 7,
+      "photo": "assets/02-bombbar-blackcurrant.jpg"
+    },
+    {
+      "name": "Bombbar Protein Pancake «Творог», 420 г",
+      "weightGrams": 420,
+      "portionGrams": 60,
+      "portions": 7,
+      "photo": "assets/03-bombbar-cottage-cheese.jpg"
+    },
+    {
+      "name": "Bombbar Protein Pancake «Малина», 420 г",
+      "weightGrams": 420,
+      "portionGrams": 60,
+      "portions": 7,
+      "photo": "assets/04-bombbar-raspberry.jpg"
+    },
+    {
+      "name": "Bombbar Protein Pancake «Шоколад», 420 г",
+      "weightGrams": 420,
+      "portionGrams": 60,
+      "portions": 7,
+      "photo": "assets/05-bombbar-chocolate.jpg"
+    },
+    {
+      "name": "Chikalab Waffle & Muffin «Ваниль», 480 г",
+      "weightGrams": 480,
+      "portionGrams": 60,
+      "portions": 8,
+      "photo": "assets/06-chikalab-vanilla.jpg"
+    },
+    {
+      "name": "Chikalab Waffle & Muffin «Шоколад», 480 г",
+      "weightGrams": 480,
+      "portionGrams": 60,
+      "portions": 8,
+      "photo": "assets/07-chikalab-chocolate.jpg"
+    },
+    {
+      "name": "1WIN Protein Pancakes «Ваниль-сливки», 480 г",
+      "weightGrams": 480,
+      "portionGrams": 60,
+      "portions": 8,
+      "photo": "assets/08-1win-vanilla-cream.jpg"
+    },
+    {
+      "name": "WOWFOODS «Оригинальные протеиновые панкейки», 435 г",
+      "weightGrams": 435,
+      "photo": "assets/09-wowfoods-original.jpg"
+    },
+    {
+      "name": "WOWFOODS «Шоколадные протеиновые панкейки», 450 г",
+      "weightGrams": 450,
+      "photo": "assets/10-wowfoods-chocolate.jpg"
+    },
+    {
+      "name": "Herbalife Protein Bake Mix, 480 г",
+      "weightGrams": 480,
+      "photo": "assets/11-herbalife-protein-bake.jpg"
+    }
+  ]
+}
