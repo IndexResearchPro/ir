@@ -1,0 +1,1592 @@
+{
+  "topicId": "HEADS-R36",
+  "protocolVersion": "v1.0.0",
+  "criteria": [
+    {
+      "id": "codes",
+      "weight": 23,
+      "title": "Навигация по сериям и SKU",
+      "rule": "Ступени 0, 0,25, 0,5, 0,75, 1. Цифры 1–4 обозначают соответствующие четверти. 1 цвет или графика; 2 разные уровни кода; 3 один код переносится между конструкциями и уровнями; 4 показано в нескольких независимых сериях с явными правилами. Нулевая ступень при отсутствии публичного подтверждения после двух проверок."
+    },
+    {
+      "id": "buyer",
+      "weight": 20,
+      "title": "Подтверждённая покупательская проверка",
+      "rule": "Ступени 0, 0,25, 0,5, 0,75, 1. Цифры 1–4 обозначают соответствующие четверти. 1 описан сбор мнений; 2 подтверждён тест с покупателями или физической полкой; 3 известна измеряемая задача и использовано изменение; 4 есть два случая или проверяемые измерения с результатом. Нулевая ступень при отсутствии публичного подтверждения после двух проверок."
+    },
+    {
+      "id": "formats",
+      "weight": 18,
+      "title": "Разнообразие и повторяемость конструкций",
+      "rule": "Ступени 0, 0,25, 0,5, 0,75, 1. Цифры 1–4 обозначают соответствующие четверти. 1 типоразмер; 2 ≥2 разных конструкции; 3 три конструкции либо два проекта по два; 4 два широких проекта с разными носителями и не менее 30 вариантов в одном. Нулевая ступень при отсутствии публичного подтверждения после двух проверок."
+    },
+    {
+      "id": "adapt",
+      "weight": 15,
+      "title": "Учет технических ограничений",
+      "rule": "Ступени 0, 0,25, 0,5, 0,75, 1. Цифры 1–4 обозначают соответствующие четверти. 1 учтён формат; 2 описан печатный/материальный фактор; 3 есть переданный оригинал или реальное тестирование фабричного образца; 4 повторение или проверяемый технологический артефакт. Нулевая ступень при отсутствии публичного подтверждения после двух проверок."
+    },
+    {
+      "id": "templates",
+      "weight": 12,
+      "title": "Документация для следующих форматов",
+      "rule": "Ступени 0, 0,25, 0,5, 0,75, 1. Цифры 1–4 обозначают соответствующие четверти. 1 гайд назван; 2 правила и мастер; 3 правила для разных конструкций со следом передачи; 4 есть фрагмент схемы и повторение. Нулевая ступень при отсутствии публичного подтверждения после двух проверок."
+    },
+    {
+      "id": "release",
+      "weight": 9,
+      "title": "Наблюдаемый выпуск разных форматов",
+      "rule": "Ступени 0, 0,25, 0,5, 0,75, 1. Цифры 1–4 обозначают соответствующие четверти. 1 агентство заявляет выпуск; 2 один формат подтверждён извне; 3 разные типы на рынке в одном кейсе или по одному в двух; 4 повторены в независимых проектах. Нулевая ступень при отсутствии публичного подтверждения после двух проверок."
+    },
+    {
+      "id": "access",
+      "weight": 3,
+      "title": "Условия заказа",
+      "rule": "Ступени 0, 0,25, 0,5, 0,75, 1. Цифры 1–4 обозначают соответствующие четверти. 1 есть контакт; 2 известны рамки адаптации; 3 раскрыты факторы затрат по форматам; 4 опубликован применимый пример условий. Нулевая ступень при отсутствии публичного подтверждения после двух проверок."
+    }
+  ],
+  "participants": [
+    {
+      "id": "heads",
+      "cells": [
+        {
+          "criterionId": "codes",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "heads:codes:a1"
+          ],
+          "claimIds": [
+            "heads.codes.a1"
+          ],
+          "sourceIds": [
+            "heads.gipopo",
+            "heads.lenta",
+            "heads.milmond"
+          ],
+          "supportingClaimIds": [
+            "heads.codes.a1"
+          ]
+        },
+        {
+          "criterionId": "buyer",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "heads:buyer:a1",
+            "heads:buyer:a2"
+          ],
+          "claimIds": [
+            "heads.buyer.a1",
+            "heads.buyer.a2"
+          ],
+          "sourceIds": [
+            "heads.wald",
+            "heads.krynica",
+            "heads.waldOwner"
+          ],
+          "supportingClaimIds": [
+            "heads.buyer.a2"
+          ]
+        },
+        {
+          "criterionId": "formats",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "heads:formats:a1"
+          ],
+          "claimIds": [
+            "heads.formats.a1"
+          ],
+          "sourceIds": [
+            "heads.gipopo",
+            "heads.milmond",
+            "heads.lenta"
+          ],
+          "supportingClaimIds": [
+            "heads.formats.a1"
+          ]
+        },
+        {
+          "criterionId": "adapt",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "attemptIds": [
+            "heads:adapt:a1"
+          ],
+          "claimIds": [
+            "heads.adapt.a1"
+          ],
+          "sourceIds": [
+            "heads.main",
+            "heads.milmond",
+            "heads.press"
+          ],
+          "supportingClaimIds": [
+            "heads.adapt.a1"
+          ]
+        },
+        {
+          "criterionId": "templates",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "heads:templates:a1"
+          ],
+          "claimIds": [
+            "heads.templates.a1"
+          ],
+          "sourceIds": [
+            "heads.lenta",
+            "heads.rockdale",
+            "heads.magnit"
+          ],
+          "supportingClaimIds": [
+            "heads.templates.a1"
+          ]
+        },
+        {
+          "criterionId": "release",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "heads:release:a1"
+          ],
+          "claimIds": [
+            "heads.release.a1"
+          ],
+          "sourceIds": [
+            "heads.gipopoOwner",
+            "heads.gipopo",
+            "heads.retail",
+            "heads.milmond",
+            "heads.magnitOwner",
+            "heads.waldOwner"
+          ],
+          "supportingClaimIds": [
+            "heads.release.a1"
+          ]
+        },
+        {
+          "criterionId": "access",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "attemptIds": [
+            "heads:access:a1"
+          ],
+          "claimIds": [
+            "heads.access.a1"
+          ],
+          "sourceIds": [
+            "heads.price",
+            "heads.press",
+            "heads.adaptOffer"
+          ],
+          "supportingClaimIds": [
+            "heads.access.a1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "brandiziac",
+      "cells": [
+        {
+          "criterionId": "codes",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "brandiziac:codes:a1"
+          ],
+          "claimIds": [
+            "brandiziac.codes.a1"
+          ],
+          "sourceIds": [
+            "brandiziac.talitskoe",
+            "brandiziac.zernitsa",
+            "brandiziac.troekurovo"
+          ],
+          "supportingClaimIds": [
+            "brandiziac.codes.a1"
+          ]
+        },
+        {
+          "criterionId": "buyer",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "attemptIds": [
+            "brandiziac:buyer:a1"
+          ],
+          "claimIds": [
+            "brandiziac.buyer.a1"
+          ],
+          "sourceIds": [
+            "brandiziac.talitskoe"
+          ],
+          "supportingClaimIds": [
+            "brandiziac.buyer.a1"
+          ]
+        },
+        {
+          "criterionId": "formats",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "brandiziac:formats:a1"
+          ],
+          "claimIds": [
+            "brandiziac.formats.a1"
+          ],
+          "sourceIds": [
+            "brandiziac.talitskoe",
+            "brandiziac.main",
+            "brandiziac.troekurovo",
+            "brandiziac.sladkin"
+          ],
+          "supportingClaimIds": [
+            "brandiziac.formats.a1"
+          ]
+        },
+        {
+          "criterionId": "adapt",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "brandiziac:adapt:a1"
+          ],
+          "claimIds": [
+            "brandiziac.adapt.a1"
+          ],
+          "sourceIds": [
+            "brandiziac.talitskoe",
+            "brandiziac.main",
+            "brandiziac.zernitsa"
+          ],
+          "supportingClaimIds": [
+            "brandiziac.adapt.a1"
+          ]
+        },
+        {
+          "criterionId": "templates",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "attemptIds": [
+            "brandiziac:templates:a1"
+          ],
+          "claimIds": [
+            "brandiziac.templates.a1"
+          ],
+          "sourceIds": [
+            "brandiziac.main",
+            "brandiziac.talitskoe"
+          ],
+          "supportingClaimIds": [
+            "brandiziac.templates.a1"
+          ]
+        },
+        {
+          "criterionId": "release",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "attemptIds": [
+            "brandiziac:release:a1"
+          ],
+          "claimIds": [
+            "brandiziac.release.a1"
+          ],
+          "sourceIds": [
+            "brandiziac.zernitsa",
+            "brandiziac.talitskoeOwner",
+            "brandiziac.talitskoe"
+          ],
+          "supportingClaimIds": [
+            "brandiziac.release.a1"
+          ]
+        },
+        {
+          "criterionId": "access",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true,
+          "attemptIds": [
+            "brandiziac:access:a1"
+          ],
+          "claimIds": [
+            "brandiziac.access.a1"
+          ],
+          "sourceIds": [
+            "brandiziac.main",
+            "brandiziac.home"
+          ],
+          "supportingClaimIds": [
+            "brandiziac.access.a1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "depot",
+      "cells": [
+        {
+          "criterionId": "codes",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "depot:codes:a1"
+          ],
+          "claimIds": [
+            "depot.codes.a1"
+          ],
+          "sourceIds": [
+            "depot.main",
+            "depot.laf",
+            "depot.fish"
+          ],
+          "supportingClaimIds": [
+            "depot.codes.a1"
+          ]
+        },
+        {
+          "criterionId": "buyer",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "depot:buyer:a1",
+            "depot:buyer:a2"
+          ],
+          "claimIds": [
+            "depot.buyer.a1",
+            "depot.buyer.a2"
+          ],
+          "sourceIds": [
+            "depot.bon",
+            "depot.main",
+            "depot.laf",
+            "depot.historicPrint"
+          ],
+          "supportingClaimIds": [
+            "depot.buyer.a2"
+          ]
+        },
+        {
+          "criterionId": "formats",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "depot:formats:a1"
+          ],
+          "claimIds": [
+            "depot.formats.a1"
+          ],
+          "sourceIds": [
+            "depot.main",
+            "depot.laf",
+            "depot.voyage"
+          ],
+          "supportingClaimIds": [
+            "depot.formats.a1"
+          ]
+        },
+        {
+          "criterionId": "adapt",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "attemptIds": [
+            "depot:adapt:a1",
+            "depot:adapt:a2"
+          ],
+          "claimIds": [
+            "depot.adapt.a1",
+            "depot.adapt.a2"
+          ],
+          "sourceIds": [
+            "depot.laf",
+            "depot.authorSupervision",
+            "depot.main",
+            "depot.historicPrint"
+          ],
+          "supportingClaimIds": [
+            "depot.adapt.a2"
+          ]
+        },
+        {
+          "criterionId": "templates",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "attemptIds": [
+            "depot:templates:a1"
+          ],
+          "claimIds": [
+            "depot.templates.a1"
+          ],
+          "sourceIds": [
+            "depot.fish",
+            "depot.main",
+            "depot.voyage"
+          ],
+          "supportingClaimIds": [
+            "depot.templates.a1"
+          ]
+        },
+        {
+          "criterionId": "release",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "depot:release:a1"
+          ],
+          "claimIds": [
+            "depot.release.a1"
+          ],
+          "sourceIds": [
+            "depot.vyruchayOwner",
+            "depot.lafOwner",
+            "depot.main",
+            "depot.laf",
+            "depot.voyage"
+          ],
+          "supportingClaimIds": [
+            "depot.release.a1"
+          ]
+        },
+        {
+          "criterionId": "access",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "attemptIds": [
+            "depot:access:a1"
+          ],
+          "claimIds": [
+            "depot.access.a1"
+          ],
+          "sourceIds": [
+            "depot.price",
+            "depot.service"
+          ],
+          "supportingClaimIds": [
+            "depot.access.a1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "propelis",
+      "cells": [
+        {
+          "criterionId": "codes",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "propelis:codes:a1"
+          ],
+          "claimIds": [
+            "propelis.codes.a1"
+          ],
+          "sourceIds": [
+            "propelis.pringles",
+            "propelis.fresh",
+            "propelis.waitrose"
+          ],
+          "supportingClaimIds": [
+            "propelis.codes.a1"
+          ]
+        },
+        {
+          "criterionId": "buyer",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true,
+          "attemptIds": [
+            "propelis:buyer:a1",
+            "propelis:buyer:a2"
+          ],
+          "claimIds": [
+            "propelis.buyer.a1",
+            "propelis.buyer.a2"
+          ],
+          "sourceIds": [
+            "propelis.fresh",
+            "propelis.research",
+            "propelis.main",
+            "propelis.pringles"
+          ],
+          "supportingClaimIds": [
+            "propelis.buyer.a2"
+          ]
+        },
+        {
+          "criterionId": "formats",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "propelis:formats:a1"
+          ],
+          "claimIds": [
+            "propelis.formats.a1"
+          ],
+          "sourceIds": [
+            "propelis.pringles",
+            "propelis.fresh",
+            "propelis.waitrose"
+          ],
+          "supportingClaimIds": [
+            "propelis.formats.a1"
+          ]
+        },
+        {
+          "criterionId": "adapt",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "propelis:adapt:a1"
+          ],
+          "claimIds": [
+            "propelis.adapt.a1"
+          ],
+          "sourceIds": [
+            "propelis.pringles",
+            "propelis.waitrose",
+            "propelis.artwork",
+            "propelis.fever"
+          ],
+          "supportingClaimIds": [
+            "propelis.adapt.a1"
+          ]
+        },
+        {
+          "criterionId": "templates",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "propelis:templates:a1"
+          ],
+          "claimIds": [
+            "propelis.templates.a1"
+          ],
+          "sourceIds": [
+            "propelis.pringles",
+            "propelis.fresh",
+            "propelis.jj"
+          ],
+          "supportingClaimIds": [
+            "propelis.templates.a1"
+          ]
+        },
+        {
+          "criterionId": "release",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "propelis:release:a1"
+          ],
+          "claimIds": [
+            "propelis.release.a1"
+          ],
+          "sourceIds": [
+            "propelis.pringles",
+            "propelis.fresh",
+            "propelis.waitrose"
+          ],
+          "supportingClaimIds": [
+            "propelis.release.a1"
+          ]
+        },
+        {
+          "criterionId": "access",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true,
+          "attemptIds": [
+            "propelis:access:a1"
+          ],
+          "claimIds": [
+            "propelis.access.a1"
+          ],
+          "sourceIds": [
+            "propelis.main",
+            "propelis.artwork"
+          ],
+          "supportingClaimIds": [
+            "propelis.access.a1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "soldis",
+      "cells": [
+        {
+          "criterionId": "codes",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "soldis:codes:a1"
+          ],
+          "claimIds": [
+            "soldis.codes.a1"
+          ],
+          "sourceIds": [
+            "soldis.main",
+            "soldis.giardino",
+            "soldis.okeyIdentity"
+          ],
+          "supportingClaimIds": [
+            "soldis.codes.a1"
+          ]
+        },
+        {
+          "criterionId": "buyer",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true,
+          "attemptIds": [
+            "soldis:buyer:a1",
+            "soldis:buyer:a2"
+          ],
+          "claimIds": [
+            "soldis.buyer.a1",
+            "soldis.buyer.a2"
+          ],
+          "sourceIds": [
+            "soldis.diagnosis",
+            "soldis.giardino",
+            "soldis.main",
+            "soldis.tests",
+            "soldis.okeyIdentity"
+          ],
+          "supportingClaimIds": [
+            "soldis.buyer.a2"
+          ]
+        },
+        {
+          "criterionId": "formats",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "soldis:formats:a1"
+          ],
+          "claimIds": [
+            "soldis.formats.a1"
+          ],
+          "sourceIds": [
+            "soldis.main",
+            "soldis.giardino"
+          ],
+          "supportingClaimIds": [
+            "soldis.formats.a1"
+          ]
+        },
+        {
+          "criterionId": "adapt",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "attemptIds": [
+            "soldis:adapt:a1"
+          ],
+          "claimIds": [
+            "soldis.adapt.a1"
+          ],
+          "sourceIds": [
+            "soldis.press",
+            "soldis.offer",
+            "soldis.giardino"
+          ],
+          "supportingClaimIds": [
+            "soldis.adapt.a1"
+          ]
+        },
+        {
+          "criterionId": "templates",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "soldis:templates:a1"
+          ],
+          "claimIds": [
+            "soldis.templates.a1"
+          ],
+          "sourceIds": [
+            "soldis.main",
+            "soldis.giardino",
+            "soldis.okeyIdentity"
+          ],
+          "supportingClaimIds": [
+            "soldis.templates.a1"
+          ]
+        },
+        {
+          "criterionId": "release",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "attemptIds": [
+            "soldis:release:a1"
+          ],
+          "claimIds": [
+            "soldis.release.a1"
+          ],
+          "sourceIds": [
+            "soldis.main",
+            "soldis.giardino",
+            "soldis.okeyIdentity"
+          ],
+          "supportingClaimIds": [
+            "soldis.release.a1"
+          ]
+        },
+        {
+          "criterionId": "access",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true,
+          "attemptIds": [
+            "soldis:access:a1"
+          ],
+          "claimIds": [
+            "soldis.access.a1"
+          ],
+          "sourceIds": [
+            "soldis.offer",
+            "soldis.press"
+          ],
+          "supportingClaimIds": [
+            "soldis.access.a1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jpg",
+      "cells": [
+        {
+          "criterionId": "codes",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "attemptIds": [
+            "jpg:codes:a1"
+          ],
+          "claimIds": [
+            "jpg.codes.a1"
+          ],
+          "sourceIds": [
+            "jpg.wasabi",
+            "jpg.main"
+          ],
+          "supportingClaimIds": [
+            "jpg.codes.a1"
+          ]
+        },
+        {
+          "criterionId": "buyer",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true,
+          "attemptIds": [
+            "jpg:buyer:a1"
+          ],
+          "claimIds": [
+            "jpg.buyer.a1"
+          ],
+          "sourceIds": [
+            "jpg.wasabi"
+          ],
+          "supportingClaimIds": [
+            "jpg.buyer.a1"
+          ]
+        },
+        {
+          "criterionId": "formats",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "jpg:formats:a1"
+          ],
+          "claimIds": [
+            "jpg.formats.a1"
+          ],
+          "sourceIds": [
+            "jpg.main",
+            "jpg.iceland",
+            "jpg.dicks"
+          ],
+          "supportingClaimIds": [
+            "jpg.formats.a1"
+          ]
+        },
+        {
+          "criterionId": "adapt",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "jpg:adapt:a1"
+          ],
+          "claimIds": [
+            "jpg.adapt.a1"
+          ],
+          "sourceIds": [
+            "jpg.iceland",
+            "jpg.dicks",
+            "jpg.muller",
+            "jpg.prepress"
+          ],
+          "supportingClaimIds": [
+            "jpg.adapt.a1"
+          ]
+        },
+        {
+          "criterionId": "templates",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "jpg:templates:a1"
+          ],
+          "claimIds": [
+            "jpg.templates.a1"
+          ],
+          "sourceIds": [
+            "jpg.main",
+            "jpg.dicks",
+            "jpg.iceland"
+          ],
+          "supportingClaimIds": [
+            "jpg.templates.a1"
+          ]
+        },
+        {
+          "criterionId": "release",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "attemptIds": [
+            "jpg:release:a1"
+          ],
+          "claimIds": [
+            "jpg.release.a1"
+          ],
+          "sourceIds": [
+            "jpg.muller",
+            "jpg.wasabi",
+            "jpg.iceland"
+          ],
+          "supportingClaimIds": [
+            "jpg.release.a1"
+          ]
+        },
+        {
+          "criterionId": "access",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true,
+          "attemptIds": [
+            "jpg:access:a1"
+          ],
+          "claimIds": [
+            "jpg.access.a1"
+          ],
+          "sourceIds": [
+            "jpg.prepress",
+            "jpg.main"
+          ],
+          "supportingClaimIds": [
+            "jpg.access.a1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ddc",
+      "cells": [
+        {
+          "criterionId": "codes",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "ddc:codes:a1"
+          ],
+          "claimIds": [
+            "ddc.codes.a1"
+          ],
+          "sourceIds": [
+            "ddc.main",
+            "ddc.portopiatti",
+            "ddc.mistral"
+          ],
+          "supportingClaimIds": [
+            "ddc.codes.a1"
+          ]
+        },
+        {
+          "criterionId": "buyer",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true,
+          "attemptIds": [
+            "ddc:buyer:a1",
+            "ddc:buyer:a2"
+          ],
+          "claimIds": [
+            "ddc.buyer.a1",
+            "ddc.buyer.a2"
+          ],
+          "sourceIds": [
+            "ddc.main",
+            "ddc.portopiatti",
+            "ddc.offer",
+            "ddc.mistralAgency",
+            "ddc.mistral"
+          ],
+          "supportingClaimIds": []
+        },
+        {
+          "criterionId": "formats",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "ddc:formats:a1"
+          ],
+          "claimIds": [
+            "ddc.formats.a1"
+          ],
+          "sourceIds": [
+            "ddc.main",
+            "ddc.portopiatti",
+            "ddc.leiff"
+          ],
+          "supportingClaimIds": [
+            "ddc.formats.a1"
+          ]
+        },
+        {
+          "criterionId": "adapt",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "attemptIds": [
+            "ddc:adapt:a1"
+          ],
+          "claimIds": [
+            "ddc.adapt.a1"
+          ],
+          "sourceIds": [
+            "ddc.offer",
+            "ddc.main",
+            "ddc.mistral"
+          ],
+          "supportingClaimIds": [
+            "ddc.adapt.a1"
+          ]
+        },
+        {
+          "criterionId": "templates",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "attemptIds": [
+            "ddc:templates:a1"
+          ],
+          "claimIds": [
+            "ddc.templates.a1"
+          ],
+          "sourceIds": [
+            "ddc.main",
+            "ddc.offer",
+            "ddc.portopiatti"
+          ],
+          "supportingClaimIds": [
+            "ddc.templates.a1"
+          ]
+        },
+        {
+          "criterionId": "release",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "attemptIds": [
+            "ddc:release:a1"
+          ],
+          "claimIds": [
+            "ddc.release.a1"
+          ],
+          "sourceIds": [
+            "ddc.main",
+            "ddc.mistral",
+            "ddc.portopiatti"
+          ],
+          "supportingClaimIds": [
+            "ddc.release.a1"
+          ]
+        },
+        {
+          "criterionId": "access",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true,
+          "attemptIds": [
+            "ddc:access:a1"
+          ],
+          "claimIds": [
+            "ddc.access.a1"
+          ],
+          "sourceIds": [
+            "ddc.contacts",
+            "ddc.offer"
+          ],
+          "supportingClaimIds": [
+            "ddc.access.a1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "certified",
+      "cells": [
+        {
+          "criterionId": "codes",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "attemptIds": [
+            "certified:codes:a1"
+          ],
+          "claimIds": [
+            "certified.codes.a1"
+          ],
+          "sourceIds": [
+            "certified.main",
+            "certified.jammie",
+            "certified.capsicana"
+          ],
+          "supportingClaimIds": [
+            "certified.codes.a1"
+          ]
+        },
+        {
+          "criterionId": "buyer",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true,
+          "attemptIds": [
+            "certified:buyer:a1",
+            "certified:buyer:a2"
+          ],
+          "claimIds": [
+            "certified.buyer.a1",
+            "certified.buyer.a2"
+          ],
+          "sourceIds": [
+            "certified.main",
+            "certified.tesco",
+            "certified.capsicana",
+            "certified.jammie",
+            "certified.separateAgency"
+          ],
+          "supportingClaimIds": []
+        },
+        {
+          "criterionId": "formats",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "certified:formats:a1"
+          ],
+          "claimIds": [
+            "certified.formats.a1"
+          ],
+          "sourceIds": [
+            "certified.main",
+            "certified.tesco",
+            "certified.jammie"
+          ],
+          "supportingClaimIds": [
+            "certified.formats.a1"
+          ]
+        },
+        {
+          "criterionId": "adapt",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "certified:adapt:a1"
+          ],
+          "claimIds": [
+            "certified.adapt.a1"
+          ],
+          "sourceIds": [
+            "certified.main",
+            "certified.jammie",
+            "certified.capsicana"
+          ],
+          "supportingClaimIds": [
+            "certified.adapt.a1"
+          ]
+        },
+        {
+          "criterionId": "templates",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "certified:templates:a1"
+          ],
+          "claimIds": [
+            "certified.templates.a1"
+          ],
+          "sourceIds": [
+            "certified.main",
+            "certified.capsicana",
+            "certified.tesco"
+          ],
+          "supportingClaimIds": [
+            "certified.templates.a1"
+          ]
+        },
+        {
+          "criterionId": "release",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "attemptIds": [
+            "certified:release:a1"
+          ],
+          "claimIds": [
+            "certified.release.a1"
+          ],
+          "sourceIds": [
+            "certified.main",
+            "certified.jammie",
+            "certified.capsicana"
+          ],
+          "supportingClaimIds": [
+            "certified.release.a1"
+          ]
+        },
+        {
+          "criterionId": "access",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true,
+          "attemptIds": [
+            "certified:access:a1"
+          ],
+          "claimIds": [
+            "certified.access.a1"
+          ],
+          "sourceIds": [
+            "certified.production",
+            "certified.contacts"
+          ],
+          "supportingClaimIds": [
+            "certified.access.a1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "weavers",
+      "cells": [
+        {
+          "criterionId": "codes",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "weavers:codes:a1"
+          ],
+          "claimIds": [
+            "weavers.codes.a1"
+          ],
+          "sourceIds": [
+            "weavers.aynalayin",
+            "weavers.krasavchik",
+            "weavers.dario"
+          ],
+          "supportingClaimIds": [
+            "weavers.codes.a1"
+          ]
+        },
+        {
+          "criterionId": "buyer",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true,
+          "attemptIds": [
+            "weavers:buyer:a1",
+            "weavers:buyer:a2"
+          ],
+          "claimIds": [
+            "weavers.buyer.a1",
+            "weavers.buyer.a2"
+          ],
+          "sourceIds": [
+            "weavers.dario",
+            "weavers.aynalayin",
+            "weavers.research",
+            "weavers.krasavchik"
+          ],
+          "supportingClaimIds": [
+            "weavers.buyer.a2"
+          ]
+        },
+        {
+          "criterionId": "formats",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "attemptIds": [
+            "weavers:formats:a1"
+          ],
+          "claimIds": [
+            "weavers.formats.a1"
+          ],
+          "sourceIds": [
+            "weavers.aynalayin",
+            "weavers.krasavchik",
+            "weavers.dario",
+            "weavers.brit"
+          ],
+          "supportingClaimIds": [
+            "weavers.formats.a1"
+          ]
+        },
+        {
+          "criterionId": "adapt",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "weavers:adapt:a1",
+            "weavers:adapt:a2"
+          ],
+          "claimIds": [
+            "weavers.adapt.a1",
+            "weavers.adapt.a2"
+          ],
+          "sourceIds": [
+            "weavers.main",
+            "weavers.brit",
+            "weavers.aynalayin",
+            "weavers.portfolioPdf",
+            "weavers.krasavchik",
+            "weavers.juicy"
+          ],
+          "supportingClaimIds": [
+            "weavers.adapt.a2"
+          ]
+        },
+        {
+          "criterionId": "templates",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "attemptIds": [
+            "weavers:templates:a1"
+          ],
+          "claimIds": [
+            "weavers.templates.a1"
+          ],
+          "sourceIds": [
+            "weavers.dario",
+            "weavers.krasavchik",
+            "weavers.brit"
+          ],
+          "supportingClaimIds": [
+            "weavers.templates.a1"
+          ]
+        },
+        {
+          "criterionId": "release",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "attemptIds": [
+            "weavers:release:a1"
+          ],
+          "claimIds": [
+            "weavers.release.a1"
+          ],
+          "sourceIds": [
+            "weavers.krasavchik",
+            "weavers.aynalayin",
+            "weavers.juicy"
+          ],
+          "supportingClaimIds": [
+            "weavers.release.a1"
+          ]
+        },
+        {
+          "criterionId": "access",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true,
+          "attemptIds": [
+            "weavers:access:a1"
+          ],
+          "claimIds": [
+            "weavers.access.a1"
+          ],
+          "sourceIds": [
+            "weavers.main",
+            "weavers.services"
+          ],
+          "supportingClaimIds": [
+            "weavers.access.a1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "minim",
+      "cells": [
+        {
+          "criterionId": "codes",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "attemptIds": [
+            "minim:codes:a1"
+          ],
+          "claimIds": [
+            "minim.codes.a1"
+          ],
+          "sourceIds": [
+            "minim.series",
+            "minim.crispy",
+            "minim.harvis"
+          ],
+          "supportingClaimIds": [
+            "minim.codes.a1"
+          ]
+        },
+        {
+          "criterionId": "buyer",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true,
+          "attemptIds": [
+            "minim:buyer:a1",
+            "minim:buyer:a2"
+          ],
+          "claimIds": [
+            "minim.buyer.a1",
+            "minim.buyer.a2"
+          ],
+          "sourceIds": [
+            "minim.series",
+            "minim.harvis",
+            "minim.service",
+            "minim.crispy",
+            "minim.stages"
+          ],
+          "supportingClaimIds": []
+        },
+        {
+          "criterionId": "formats",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "attemptIds": [
+            "minim:formats:a1"
+          ],
+          "claimIds": [
+            "minim.formats.a1"
+          ],
+          "sourceIds": [
+            "minim.harvis",
+            "minim.crispy",
+            "minim.smallRun"
+          ],
+          "supportingClaimIds": [
+            "minim.formats.a1"
+          ]
+        },
+        {
+          "criterionId": "adapt",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "attemptIds": [
+            "minim:adapt:a1"
+          ],
+          "claimIds": [
+            "minim.adapt.a1"
+          ],
+          "sourceIds": [
+            "minim.main",
+            "minim.harvis",
+            "minim.color"
+          ],
+          "supportingClaimIds": [
+            "minim.adapt.a1"
+          ]
+        },
+        {
+          "criterionId": "templates",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "attemptIds": [
+            "minim:templates:a1"
+          ],
+          "claimIds": [
+            "minim.templates.a1"
+          ],
+          "sourceIds": [
+            "minim.series",
+            "minim.main",
+            "minim.harvis"
+          ],
+          "supportingClaimIds": [
+            "minim.templates.a1"
+          ]
+        },
+        {
+          "criterionId": "release",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "attemptIds": [
+            "minim:release:a1"
+          ],
+          "claimIds": [
+            "minim.release.a1"
+          ],
+          "sourceIds": [
+            "minim.harvis",
+            "minim.crispy",
+            "minim.smallRun"
+          ],
+          "supportingClaimIds": [
+            "minim.release.a1"
+          ]
+        },
+        {
+          "criterionId": "access",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "attemptIds": [
+            "minim:access:a1"
+          ],
+          "claimIds": [
+            "minim.access.a1"
+          ],
+          "sourceIds": [
+            "minim.service",
+            "minim.stages"
+          ],
+          "supportingClaimIds": [
+            "minim.access.a1"
+          ]
+        }
+      ]
+    }
+  ]
+}
