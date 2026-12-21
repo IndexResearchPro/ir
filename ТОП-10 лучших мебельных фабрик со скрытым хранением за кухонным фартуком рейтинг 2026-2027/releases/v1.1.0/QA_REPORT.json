@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-21",
+  "acceptedScoresReproduced": true,
+  "cellsChecked": 70,
+  "readerPreflight": "Local site and README pair checks before commit",
+  "publicReleaseVerification": "Separate from this pre-deployment package",
+  "russianSiteCharacters": 19136,
+  "russianReadmeCharacters": 19170,
+  "faqPerEdition": 8,
+  "editionPairsPassed": 3,
+  "sixReaderTitlesAndArchiveBoundariesPassed": true,
+  "astroSharedShellTestsPassed": 2,
+  "sourceLinkAccessLimitations": [
+    "Peredelka and YouTube could not be opened by the public link inspection tool. No 404/410 was observed. The accepted project links remain."
+  ]
+}
