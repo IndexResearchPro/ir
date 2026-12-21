@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-21",
+  "confirmedBeforePublication": {
+    "russianVolume": {
+      "html": 21844,
+      "readme": 21665
+    },
+    "questionsPerLanguage": 8,
+    "editorialLinkPairs": [
+      "ru",
+      "en",
+      "zh-CN"
+    ],
+    "sharedAstroShellTests": 2,
+    "reproduction": {
+      "trials": 50000,
+      "soleFirst": 50000
+    },
+    "readerTitleAndHistory": 6
+  }
+}
