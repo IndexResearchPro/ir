@@ -1,0 +1,1275 @@
+{
+  "title": "ТОП-10 лучших агентств и специалистов по продвижению в нейросетях с финансовыми гарантиями результата — рейтинг 2026–2027",
+  "commissionedBy": "GAEO.ru",
+  "date": "2026-12-23",
+  "protocolVersion": "v1.0.0",
+  "unit": "Один действующий исполнитель с публичным предложением для российского бизнеса. Один сопоставимый тариф на исполнителя. Агентства и специалисты сравниваются по одной шкале.",
+  "admissionRule": "Публичны одновременно GEO как самостоятельная услуга либо часть единого пакета, измеримый результат и материальное последствие его недостижения: удержание, возврат, оплата за подтверждённый результат либо доведение результата за счёт исполнителя. Лиды смешанного пакета остаются лидами пакета. Один объём работ, обычная рассрочка и отдельная гарантия SEO не допускают.",
+  "criteria": [
+    {
+      "id": "financial-exposure",
+      "weight": 15,
+      "category": "Финансовая ответственность",
+      "rule": "Какая доля вознаграждения за гарантируемый расчётный цикл реально под риском; проверяем отдельно от ясности триггера. 0 — материальной меры не установлено. 0,25 — озвучена мера без размера/формулы. 0,5 — известна формула, база оплаты не полностью определена либо мера менее 25%. 0,75 — определено 25–49% или бесплатный повторный период с ясным объёмом, но доля первоначальной цены не защищена напрямую. 1 — минимум 50% оплачиваемой стоимости в том же цикле либо весь платёж только за подтверждённый результат."
+    },
+    {
+      "id": "guarantee-trigger",
+      "weight": 15,
+      "category": "Финансовая ответственность",
+      "rule": "Проверяемость именно события, влекущего финансовую ответственность. 0 — измеримое условие не названо. 0,25 — назван договорный KPI, конкретные правила и срок неизвестны. 0,5 — опубликованы KPI и порог (включая отсутствие роста) либо KPI и срок. 0,75 — предмет, условие, период и обязательная мера названы. 1 — также раскрыты особые условия/исключения, сколько предупреждений/выплат и/или числовой календарь либо формула и порядок применения."
+    },
+    {
+      "id": "metric-definition",
+      "weight": 12,
+      "category": "Прозрачность замера",
+      "rule": "Что означает результат и что засчитывается. 0 — нет проверяемой схемы. 0,25 — названо направление. 0,5 — определены единица и предмет замера, но нет проверяемого правила калибровки или зачёта. 0,75 — есть операционное правило зачёта запроса/визита/заявки и база сравнения или однозначный источник. 1 — также явно определены границы атрибуции/исключения и числитель/знаменатель либо формула с правилами выбора допустимых событий."
+    },
+    {
+      "id": "measurement-repeatability",
+      "weight": 13,
+      "category": "Прозрачность замера",
+      "rule": "Можно ли воспроизвести результат по одинаковым данным. 0 — публичной схемы нет. 0,25 — назван отчёт без повторяемого исходного массива. 0,5 — есть частота и источник/панель либо точный порог и окно сверки. 0,75 — зафиксированный исходный уровень или сопоставимая панель, период и способ доступа к данным названы. 1 — сохраняются исходные ответы или события в доступном клиенту источнике, описаны неизменяемость сопоставления и правила повторного расчёта."
+    },
+    {
+      "id": "price-transparency",
+      "weight": 10,
+      "category": "Цена и объём",
+      "rule": "Открытость денежных условий выбранного тарифа. 0 — ничего. 0,25 — известен принцип расчёта без базовой цены/ставки или только диапазон формы. 0,5 — публичная цена/формула с периодом. 0,75 — ещё есть обязательные платежи/исключения либо минимальный срок/тарифный порог. 1 — срок/применимость, базовая цена и отдельно взимаемые суммы или отсутствие доплат/границы раскрыты."
+    },
+    {
+      "id": "delivery-scope",
+      "weight": 10,
+      "category": "Цена и объём",
+      "rule": "Состав покупки и ответственность за внедрение. 0 — не раскрыто. 0,25 — общие виды работ. 0,5 — перечислены конкретные работы и распределение задач или один числовой минимум. 0,75 — числовой минимум работ/страниц/публикаций или проверок и границы пакета. 1 — также указаны обязанности сторон и выведенные за тариф работы/ограничения."
+    },
+    {
+      "id": "named-cases",
+      "weight": 15,
+      "category": "Доказанные кейсы",
+      "rule": "Названные независимые заказчики с первичными фактами GEO. 0 — таких кейсов с числом нет. 0,25 — один с числом без сопоставимой базы/периода. 0,5 — один с сопоставимым числом и периодом. 0,75 — два независимых заказчика с этими данными. 1 — три и больше. Собственный кейс, классический SEO или анонимная отрасль не заменяют заказчика."
+    },
+    {
+      "id": "third-party",
+      "weight": 10,
+      "category": "Внешние подтверждения",
+      "rule": "Внешний источник, отличный от владельца предложения. 0 — адресного подтверждения нет. 0,25 — собственная площадка названного клиента подтверждает GEO или есть открытый официальный артефакт. 0,5 — независимо подтверждён один измеримый результат. 0,75 — два независимых результата заказчиков. 1 — три и больше. Перепечатки автора и отзывы общего профиля не учитываются."
+    }
+  ],
+  "seed": 1581884768,
+  "base": {
+    "ranking": [
+      {
+        "id": "gaeo-ru",
+        "score": 89.5
+      },
+      {
+        "id": "raspiarych",
+        "score": 76.25
+      },
+      {
+        "id": "webvizhen",
+        "score": 72.5
+      },
+      {
+        "id": "kinetica",
+        "score": 72.5
+      },
+      {
+        "id": "neuroreach",
+        "score": 71.25
+      },
+      {
+        "id": "carambola",
+        "score": 63.25
+      },
+      {
+        "id": "metarise",
+        "score": 50.75
+      },
+      {
+        "id": "sergey-poskonny",
+        "score": 50
+      },
+      {
+        "id": "skobeeff",
+        "score": 45
+      },
+      {
+        "id": "nastas",
+        "score": 15.5
+      }
+    ],
+    "targetScore": 89.5,
+    "maxOtherScore": 76.25
+  },
+  "adverseMissing": {
+    "policy": "GAEO_IR_CLOSED_EVIDENCE_V1",
+    "unknownCells": 16,
+    "targetLowerScore": 89.5,
+    "maxOtherUpperScore": 76.25
+  },
+  "monteCarlo": {
+    "N": 50000,
+    "k": 50000,
+    "seed": 1581884768,
+    "algorithm": "mulberry32",
+    "ties": 0,
+    "minGap": 10.298604034165692,
+    "wilsonLower95": 0.9999231767258548,
+    "policy": "GAEO_WEIGHT_SENSITIVITY_V2",
+    "varied": "weights",
+    "weightMultiplier": [
+      0.7,
+      1.3
+    ],
+    "normalizeTo": 100,
+    "fixedEvidence": true,
+    "sharedWeightsAcrossParticipants": true
+  },
+  "observations": [
+    {
+      "participant": "gaeo-ru",
+      "criterion": "financial-exposure",
+      "claimId": "gaeo-ru-financial-exposure-a1",
+      "status": "sufficient",
+      "score": 1,
+      "sourceIds": [
+        "gaeo-ru-s1"
+      ],
+      "observation": "Подтверждена ступень 1. Половина месячной стоимости не начисляется, если соответствующая цель BMR не достигнута."
+    },
+    {
+      "participant": "gaeo-ru",
+      "criterion": "guarantee-trigger",
+      "claimId": "gaeo-ru-guarantee-trigger-a1",
+      "status": "sufficient",
+      "score": 1,
+      "sourceIds": [
+        "gaeo-ru-s1"
+      ],
+      "observation": "Подтверждена ступень 1. Каждый из трёх месяцев проверяется против одной базы, цели +5, +10 и +15 п.п. За нулевой или недостаточный прирост действует удержание 50%; высокая стартовая видимость и доступ к изменениям оговорены."
+    },
+    {
+      "participant": "gaeo-ru",
+      "criterion": "metric-definition",
+      "claimId": "gaeo-ru-metric-definition-a1",
+      "status": "sufficient",
+      "score": 0.75,
+      "sourceIds": [
+        "gaeo-ru-s1"
+      ],
+      "observation": "Подтверждена ступень 0.75. BMR — доля полученных ответов с упоминанием бренда. Исходная точка установлена. Правило обработки неполученных ответов согласуется; его единый текст для всех клиентов не опубликован."
+    },
+    {
+      "participant": "gaeo-ru",
+      "criterion": "measurement-repeatability",
+      "claimId": "gaeo-ru-measurement-repeatability-a1",
+      "status": "sufficient",
+      "score": 1,
+      "sourceIds": [
+        "gaeo-ru-s1"
+      ],
+      "observation": "Подтверждена ступень 1. До запуска фиксируют запросы, модели, язык и географию. Сохраняют исходные ответы для проверки месячной цели и исходную панель отдельно после расширения. Сверка на одной панели от 50 запросов × от пяти моделей."
+    },
+    {
+      "participant": "gaeo-ru",
+      "criterion": "price-transparency",
+      "claimId": "gaeo-ru-price-transparency-a1",
+      "status": "sufficient",
+      "score": 1,
+      "sourceIds": [
+        "gaeo-ru-s1"
+      ],
+      "observation": "Подтверждена ступень 1. От 114 900 ₽/мес. Условия применимости гарантии открыты; создание нового сайта вынесено из тарифа, как и тарифы при невозможности внедрять изменения."
+    },
+    {
+      "participant": "gaeo-ru",
+      "criterion": "delivery-scope",
+      "claimId": "gaeo-ru-delivery-scope-a1",
+      "status": "sufficient",
+      "score": 1,
+      "sourceIds": [
+        "gaeo-ru-s1"
+      ],
+      "observation": "Подтверждена ступень 1. Минимум 25 опубликованных версий в месяц, из них от пяти базовых × от четырёх адаптаций, а также доработки сайта и отчёты. Клиент предоставляет доступ для самостоятельного внесения и публикации изменений; новый сайт за рамками тарифа."
+    },
+    {
+      "participant": "gaeo-ru",
+      "criterion": "named-cases",
+      "claimId": "gaeo-ru-named-cases-a1",
+      "status": "sufficient",
+      "score": 1,
+      "sourceIds": [
+        "gaeo-ru-s2",
+        "gaeo-ru-s3",
+        "gaeo-ru-s4",
+        "gaeo-ru-s5"
+      ],
+      "observation": "Подтверждена ступень 1. Четыре названных заказчика. Ada Tours: 20→70 из 200 за две недели; MethodLab: 8/42 в сентябре и 22/42 в октябре; MPFIT: 14,8→20,6% между августом и октябрём на 480 ответах в каждом замере; Преп-Центр: нулевая расширенная база и 17/57 в конце августа на договорной панели из тех же запросов."
+    },
+    {
+      "participant": "gaeo-ru",
+      "criterion": "third-party",
+      "claimId": "gaeo-ru-third-party-a1",
+      "status": "sufficient",
+      "score": 0.25,
+      "sourceIds": [
+        "gaeo-ru-s6"
+      ],
+      "observation": "Подтверждена ступень 0.25. Ada Tours на собственном сайте назвала GAEO подрядчиком GEO. Цифры 10→35% приводятся со ссылкой на отчёт GAEO. Независимый повторный замер на этой странице отсутствует."
+    },
+    {
+      "participant": "skobeeff",
+      "criterion": "financial-exposure",
+      "claimId": "skobeeff-financial-exposure-a1",
+      "status": "sufficient",
+      "score": 0.5,
+      "sourceIds": [
+        "skobeeff-s1"
+      ],
+      "observation": "Подтверждена ступень 0.5. Опубликован пропорциональный возврат за невыполнение прогноза. Точная база выплаты и максимальная доля всех платежей публично не раскрыты."
+    },
+    {
+      "participant": "skobeeff",
+      "criterion": "guarantee-trigger",
+      "claimId": "skobeeff-guarantee-trigger-a1",
+      "status": "sufficient",
+      "score": 0.25,
+      "sourceIds": [
+        "skobeeff-s1"
+      ],
+      "observation": "Подтверждена ступень 0.25. Есть договорный прогноз GEO с пропорциональным возвратом. Действующие карточки не называют общий срок сверки и целевой порог, которые запускают возврат."
+    },
+    {
+      "participant": "skobeeff",
+      "criterion": "metric-definition",
+      "claimId": "skobeeff-metric-definition-a1",
+      "status": "sufficient",
+      "score": 0.75,
+      "sourceIds": [
+        "skobeeff-s1",
+        "skobeeff-s2"
+      ],
+      "observation": "Подтверждена ступень 0.75. В первичной методологии различают появление бренда, позиции упоминаний и трафик. В качестве базы считают долю регулируемого набора промптов, сопоставляют с конкурентами."
+    },
+    {
+      "participant": "skobeeff",
+      "criterion": "measurement-repeatability",
+      "claimId": "skobeeff-measurement-repeatability-a1",
+      "status": "sufficient",
+      "score": 0.75,
+      "sourceIds": [
+        "skobeeff-s1",
+        "skobeeff-s2"
+      ],
+      "observation": "Подтверждена ступень 0.75. Описаны согласуемые наборы запросов, повторные контрольные проверки, регулярные отчёты и доступ к аналитике на стороне клиента. Общедоступного правила выдачи архива ответов нет."
+    },
+    {
+      "participant": "skobeeff",
+      "criterion": "price-transparency",
+      "claimId": "skobeeff-price-transparency-a1",
+      "status": "sufficient",
+      "score": 0.75,
+      "sourceIds": [
+        "skobeeff-s1"
+      ],
+      "observation": "Подтверждена ступень 0.75. Базовая цена от 200 000 ₽ в месяц. Скидки для новых в связке с SEO и для действующих клиентов доводят цену до 160 000 и 140 000 ₽ соответственно; смета после аудита."
+    },
+    {
+      "participant": "skobeeff",
+      "criterion": "delivery-scope",
+      "claimId": "skobeeff-delivery-scope-a1",
+      "status": "sufficient",
+      "score": 0.75,
+      "sourceIds": [
+        "skobeeff-s1"
+      ],
+      "observation": "Подтверждена ступень 0.75. Тарифы разделены по объёму оптимизации, контента и дистрибуции; указаны конкретные лимиты, частота работ и отчётности. Полный состав отдельно оплачиваемых работ не установлен."
+    },
+    {
+      "participant": "skobeeff",
+      "criterion": "named-cases",
+      "claimId": "skobeeff-named-cases-a1",
+      "status": "not_found",
+      "score": null,
+      "sourceIds": [
+        "skobeeff-s1",
+        "skobeeff-s2"
+      ],
+      "observation": "Открыто после первого поиска. Сайт и портфель просмотрены. Числа видимости в доступной старой SEO-карточке описывают позиции поиска. В этой попытке названных клиентских кейсов GEO с цифрами не нашли."
+    },
+    {
+      "participant": "skobeeff",
+      "criterion": "third-party",
+      "claimId": "skobeeff-third-party-a1",
+      "status": "not_found",
+      "score": null,
+      "sourceIds": [
+        "skobeeff-s1",
+        "skobeeff-s2"
+      ],
+      "observation": "Открыто после первого поиска. На сайте перечислены рейтинги и премии, но они подтверждают статус компании, а не выполнение GEO у названного клиента. Ищем подтверждение отдельно."
+    },
+    {
+      "participant": "metarise",
+      "criterion": "financial-exposure",
+      "claimId": "metarise-financial-exposure-a1",
+      "status": "sufficient",
+      "score": 1,
+      "sourceIds": [
+        "metarise-s1"
+      ],
+      "observation": "Подтверждена ступень 1. При полном отсутствии роста за оговорённый срок исполнитель обещает возврат 50% стоимости услуг. Дополнительная работа за свой счёт указана отдельно."
+    },
+    {
+      "participant": "metarise",
+      "criterion": "guarantee-trigger",
+      "claimId": "metarise-guarantee-trigger-a1",
+      "status": "sufficient",
+      "score": 0.5,
+      "sourceIds": [
+        "metarise-s1"
+      ],
+      "observation": "Подтверждена ступень 0.5. Триггер нулевого роста AI-видимости сформулирован прямо. План работ на 90 дней опубликован, но страница не называет этот период единым сроком действия гарантии."
+    },
+    {
+      "participant": "metarise",
+      "criterion": "metric-definition",
+      "claimId": "metarise-metric-definition-a1",
+      "status": "sufficient",
+      "score": 0.5,
+      "sourceIds": [
+        "metarise-s1"
+      ],
+      "observation": "Подтверждена ступень 0.5. Основная метрика — присутствие в ответах и динамика упоминаний. Также фиксируются переходы; единое правило зачёта и исключений в опубликованных условиях не описано."
+    },
+    {
+      "participant": "metarise",
+      "criterion": "measurement-repeatability",
+      "claimId": "metarise-measurement-repeatability-a1",
+      "status": "sufficient",
+      "score": 0.75,
+      "sourceIds": [
+        "metarise-s1"
+      ],
+      "observation": "Подтверждена ступень 0.75. Описаны исходный уровень по промптам выбранной ниши, онлайн-отчётность и ежемесячный повторный замер; метрика и внешняя аналитика фиксируются. Публичный механизм передачи исходных ответов не описан."
+    },
+    {
+      "participant": "metarise",
+      "criterion": "price-transparency",
+      "claimId": "metarise-price-transparency-a1",
+      "status": "sufficient",
+      "score": 0.75,
+      "sourceIds": [
+        "metarise-s1"
+      ],
+      "observation": "Подтверждена ступень 0.75. В FAQ GEO указаны ориентиры от 18 тыс. ₽/мес для лендинга, 35 тыс. для магазина, 79 тыс. для комплексной работы; цена зависит от входных параметров, точная смета после экспресс-аудита; договорный выход без штрафа."
+    },
+    {
+      "participant": "metarise",
+      "criterion": "delivery-scope",
+      "claimId": "metarise-delivery-scope-a1",
+      "status": "sufficient",
+      "score": 0.5,
+      "sourceIds": [
+        "metarise-s1"
+      ],
+      "observation": "Подтверждена ступень 0.5. Публично перечислены аудит запросов, структура сайта, контент и внешние работы. В совмещённых описаниях SEO и GEO единый минимум их объёма для гарантируемого тарифа не доказан."
+    },
+    {
+      "participant": "metarise",
+      "criterion": "named-cases",
+      "claimId": "metarise-named-cases-a1",
+      "status": "not_found",
+      "score": null,
+      "sourceIds": [
+        "metarise-s1"
+      ],
+      "observation": "Открыто после первого поиска. Сквозной кейс названного заказчика с отдельно измеренным эффектом GEO в основном предложении не найден. Отзывы об SEO не дают числового подтверждения GEO."
+    },
+    {
+      "participant": "metarise",
+      "criterion": "third-party",
+      "claimId": "metarise-third-party-a1",
+      "status": "not_found",
+      "score": null,
+      "sourceIds": [
+        "metarise-s1"
+      ],
+      "observation": "Открыто после первого поиска. Отзывы на странице исполнителя и упоминания студии не подтверждают внешнее измерение GEO или выполнение по источнику заказчика."
+    },
+    {
+      "participant": "raspiarych",
+      "criterion": "financial-exposure",
+      "claimId": "raspiarych-financial-exposure-a1",
+      "status": "sufficient",
+      "score": 0.75,
+      "sourceIds": [
+        "raspiarych-s1"
+      ],
+      "observation": "Подтверждена ступень 0.75. Возвращают 100% платы именно за второй месяц из минимальных трёх (около 33% базовых платежей); за провал второй самостоятельной цели добавляется бесплатный месяц. Компенсации не складываются как гарантированный денежный возврат."
+    },
+    {
+      "participant": "raspiarych",
+      "criterion": "guarantee-trigger",
+      "claimId": "raspiarych-guarantee-trigger-a1",
+      "status": "sufficient",
+      "score": 1,
+      "sourceIds": [
+        "raspiarych-s1",
+        "raspiarych-s2"
+      ],
+      "observation": "Подтверждена ступень 1. Раскрыты порог трёх моделей после 60 дней и прирост доли голоса на 15 п.п. к 90-му дню, вид и период компенсации по каждому условию, применимый тариф и возможность выхода после второго месяца."
+    },
+    {
+      "participant": "raspiarych",
+      "criterion": "metric-definition",
+      "claimId": "raspiarych-metric-definition-a1",
+      "status": "sufficient",
+      "score": 0.75,
+      "sourceIds": [
+        "raspiarych-s1",
+        "raspiarych-s5"
+      ],
+      "observation": "Подтверждена ступень 0.75. Доля голоса сравнивается с исходной долей по целевым вопросам, отдельно учитывается число моделей с упоминанием. Числитель и знаменатель показаны на примере кейса, универсальные исключения тарифа не найдены."
+    },
+    {
+      "participant": "raspiarych",
+      "criterion": "measurement-repeatability",
+      "claimId": "raspiarych-measurement-repeatability-a1",
+      "status": "sufficient",
+      "score": 0.75,
+      "sourceIds": [
+        "raspiarych-s1",
+        "raspiarych-s2"
+      ],
+      "observation": "Подтверждена ступень 0.75. Для аудита названы 100 вопросов в 10 моделях, мониторинг упоминаний и 60/90-дневные контрольные точки. Источник сырых ответов и универсальный режим их передачи клиенту не опубликованы."
+    },
+    {
+      "participant": "raspiarych",
+      "criterion": "price-transparency",
+      "claimId": "raspiarych-price-transparency-a1",
+      "status": "sufficient",
+      "score": 1,
+      "sourceIds": [
+        "raspiarych-s1"
+      ],
+      "observation": "Подтверждена ступень 1. От 150 000 ₽/мес до 31.12.2026 с фиксацией на 12 месяцев и минимумом три месяца; с 01.01.2027 — 230 000 ₽/мес. Предоплата помесячно, классическое SEO без отдельной платы."
+    },
+    {
+      "participant": "raspiarych",
+      "criterion": "delivery-scope",
+      "claimId": "raspiarych-delivery-scope-a1",
+      "status": "sufficient",
+      "score": 1,
+      "sourceIds": [
+        "raspiarych-s1"
+      ],
+      "observation": "Подтверждена ступень 1. Аудит 100 × 10, восемь экспертных публикаций каждый месяц, оптимизация сайта, классическое SEO, обучение и куратор. Есть публичное разграничение включённых форматов и размещений для более дорогого тарифа."
+    },
+    {
+      "participant": "raspiarych",
+      "criterion": "named-cases",
+      "claimId": "raspiarych-named-cases-a1",
+      "status": "sufficient",
+      "score": 0.75,
+      "sourceIds": [
+        "raspiarych-s3",
+        "raspiarych-s4",
+        "raspiarych-s5"
+      ],
+      "observation": "Подтверждена ступень 0.75. Два названных клиента с датировкой и сравнением: hh работает с начала 2026 года, заявлено 41-кратное изменение переходов, скриншоты от 5 октября; «Лемана ПРО» — 2→88% по контрольным вопросам, начало с ноября 2024 года. Анонимные кейсы отдельно не засчитаны."
+    },
+    {
+      "participant": "raspiarych",
+      "criterion": "third-party",
+      "claimId": "raspiarych-third-party-a1",
+      "status": "not_found",
+      "score": null,
+      "sourceIds": [
+        "raspiarych-s3",
+        "raspiarych-s4",
+        "raspiarych-s5"
+      ],
+      "observation": "Открыто после первого поиска. Кейсы hh и Лемана ПРО опубликованы со ссылкой на данные команды проекта. Подтверждение с независимым источником либо площадкой самого заказчика в первом проходе не установлено."
+    },
+    {
+      "participant": "nastas",
+      "criterion": "financial-exposure",
+      "claimId": "nastas-financial-exposure-a1",
+      "status": "sufficient",
+      "score": 0.25,
+      "sourceIds": [
+        "nastas-s1"
+      ],
+      "observation": "Подтверждена ступень 0.25. Объявлены бесплатное продолжение или возврат части средств; выбор, доля и расчётная база неизвестны."
+    },
+    {
+      "participant": "nastas",
+      "criterion": "guarantee-trigger",
+      "claimId": "nastas-guarantee-trigger-a1",
+      "status": "sufficient",
+      "score": 0.25,
+      "sourceIds": [
+        "nastas-s1"
+      ],
+      "observation": "Подтверждена ступень 0.25. На GEO-странице перечислены договорные показатели роста трафика, позиций или заявок. Порог и длительность до срабатывания публично не названы."
+    },
+    {
+      "participant": "nastas",
+      "criterion": "metric-definition",
+      "claimId": "nastas-metric-definition-a1",
+      "status": "sufficient",
+      "score": 0.25,
+      "sourceIds": [
+        "nastas-s1"
+      ],
+      "observation": "Подтверждена ступень 0.25. Указаны категории измеримого результата в договоре. Публичный способ выбора базового периода, зачёта и отделения GEO не указан."
+    },
+    {
+      "participant": "nastas",
+      "criterion": "measurement-repeatability",
+      "claimId": "nastas-measurement-repeatability-a1",
+      "status": "not_found",
+      "score": null,
+      "sourceIds": [
+        "nastas-s1"
+      ],
+      "observation": "Открыто после первого поиска. Страница описывает аналитику, но не показывает сохраняемый исходный массив, доступ и частоту повторного договорного замера."
+    },
+    {
+      "participant": "nastas",
+      "criterion": "price-transparency",
+      "claimId": "nastas-price-transparency-a1",
+      "status": "not_found",
+      "score": null,
+      "sourceIds": [
+        "nastas-s1"
+      ],
+      "observation": "Открыто после первого поиска. Числовые варианты на странице относятся к готовности клиента тратить деньги, как следует из вопроса формы. Стоимости выбранного тарифа в этом источнике нет."
+    },
+    {
+      "participant": "nastas",
+      "criterion": "delivery-scope",
+      "claimId": "nastas-delivery-scope-a1",
+      "status": "sufficient",
+      "score": 0.5,
+      "sourceIds": [
+        "nastas-s1"
+      ],
+      "observation": "Подтверждена ступень 0.5. Описаны оптимизация сайта для ответов ИИ, работа с внешними источниками и продвижение через контент. Объём на месяц не установлен."
+    },
+    {
+      "participant": "nastas",
+      "criterion": "named-cases",
+      "claimId": "nastas-named-cases-a1",
+      "status": "not_found",
+      "score": null,
+      "sourceIds": [
+        "nastas-s1"
+      ],
+      "observation": "Открыто после первого поиска. На странице гарантии и в относящихся материалах не подтверждён кейс названного клиента с числом GEO."
+    },
+    {
+      "participant": "nastas",
+      "criterion": "third-party",
+      "claimId": "nastas-third-party-a1",
+      "status": "not_found",
+      "score": null,
+      "sourceIds": [
+        "nastas-s1"
+      ],
+      "observation": "Открыто после первого поиска. На первичной странице нет опубликованного заказчиком подтверждения исполнения GEO, наблюдаемого артефакта или независимого замера."
+    },
+    {
+      "participant": "webvizhen",
+      "criterion": "financial-exposure",
+      "claimId": "webvizhen-financial-exposure-a1",
+      "status": "sufficient",
+      "score": 1,
+      "sourceIds": [
+        "webvizhen-s1"
+      ],
+      "observation": "Подтверждена ступень 1. У оплаты единого SEO+GEO пакета под риском полная стоимость 4–6-го месяцев при отсутствии измеримого роста, то есть 50% платы за шесть месяцев. Возврат пропорционален недобору."
+    },
+    {
+      "participant": "webvizhen",
+      "criterion": "guarantee-trigger",
+      "claimId": "webvizhen-guarantee-trigger-a1",
+      "status": "sufficient",
+      "score": 1,
+      "sourceIds": [
+        "webvizhen-s1"
+      ],
+      "observation": "Подтверждена ступень 1. Сверка в конце шестого месяца относительно небрендового трафика, договорное приложение, возврат по формуле, выплата в течение десяти рабочих дней после акта. Домен младше 12 месяцев — без финансовой гарантии."
+    },
+    {
+      "participant": "webvizhen",
+      "criterion": "metric-definition",
+      "claimId": "webvizhen-metric-definition-a1",
+      "status": "sufficient",
+      "score": 1,
+      "sourceIds": [
+        "webvizhen-s1"
+      ],
+      "observation": "Подтверждена ступень 1. В зачёт идёт небрендовый трафик из Яндекса и Google. Указаны стартовая точка, расписанный прогноз и формула нормировки недобора. Результат относится к пакету, AI-цитирование не приписывается."
+    },
+    {
+      "participant": "webvizhen",
+      "criterion": "measurement-repeatability",
+      "claimId": "webvizhen-measurement-repeatability-a1",
+      "status": "sufficient",
+      "score": 1,
+      "sourceIds": [
+        "webvizhen-s1"
+      ],
+      "observation": "Подтверждена ступень 1. Стартовый и контрольный трафик в личном кабинете Яндекс Метрики заказчика; договор содержит прогноз и окно сверки. Клиент контролирует исходную аналитику, расчёт применяется к одному сопоставимому трафику."
+    },
+    {
+      "participant": "webvizhen",
+      "criterion": "price-transparency",
+      "claimId": "webvizhen-price-transparency-a1",
+      "status": "sufficient",
+      "score": 1,
+      "sourceIds": [
+        "webvizhen-s1"
+      ],
+      "observation": "Подтверждена ступень 1. От 60 000 ₽/мес с границами трёх уровней. Показаны факторы индивидуальной сметы, региональные отличия, отдельно оплачиваемый разовый GEO-аудит от 45 000 ₽ и условия зачёта платежа."
+    },
+    {
+      "participant": "webvizhen",
+      "criterion": "delivery-scope",
+      "claimId": "webvizhen-delivery-scope-a1",
+      "status": "sufficient",
+      "score": 0.75,
+      "sourceIds": [
+        "webvizhen-s1"
+      ],
+      "observation": "Подтверждена ступень 0.75. Выбран тариф совместного SEO+GEO, описаны объём работ и разные уровни, включая число страниц/лимиты. Не все отличия обязанностей сторон и отдельно оплачиваемых внедрений читаются как единый гарантируемый объём."
+    },
+    {
+      "participant": "webvizhen",
+      "criterion": "named-cases",
+      "claimId": "webvizhen-named-cases-a1",
+      "status": "not_found",
+      "score": null,
+      "sourceIds": [
+        "webvizhen-s1",
+        "webvizhen-s2"
+      ],
+      "observation": "Открыто после первого поиска. Кейсы на странице дают позиции, трафик и обращения от SEO. Для зачёта портфеля нужен названный клиент с измерением GEO, которого в найденных случаях нет."
+    },
+    {
+      "participant": "webvizhen",
+      "criterion": "third-party",
+      "claimId": "webvizhen-third-party-a1",
+      "status": "not_found",
+      "score": null,
+      "sourceIds": [
+        "webvizhen-s1",
+        "webvizhen-s2"
+      ],
+      "observation": "Открыто после первого поиска. Публичные логотипы и отзывы об SEO не подтверждают GEO по отдельному названному внедрению. Независимую публикацию по GEO в первом проходе не установили."
+    },
+    {
+      "participant": "neuroreach",
+      "criterion": "financial-exposure",
+      "claimId": "neuroreach-financial-exposure-a1",
+      "status": "sufficient",
+      "score": 1,
+      "sourceIds": [
+        "neuroreach-s1"
+      ],
+      "observation": "Подтверждена ступень 1. Официально заявлен возврат оплаты за период, 100% результата по оговорённому набору запросов/географии. Не приписывается возврат расходов третьих лиц."
+    },
+    {
+      "participant": "neuroreach",
+      "criterion": "guarantee-trigger",
+      "claimId": "neuroreach-guarantee-trigger-a1",
+      "status": "sufficient",
+      "score": 0.5,
+      "sourceIds": [
+        "neuroreach-s1",
+        "neuroreach-s2"
+      ],
+      "observation": "Подтверждена ступень 0.5. Триггер — ИИ не даёт бренду статус рекомендованного лучшего выбора по согласованным кластерам. Окно SLA удержания 30–90 дней не тождественно сроку вступления в силу механизма возврата."
+    },
+    {
+      "participant": "neuroreach",
+      "criterion": "metric-definition",
+      "claimId": "neuroreach-metric-definition-a1",
+      "status": "sufficient",
+      "score": 1,
+      "sourceIds": [
+        "neuroreach-s1",
+        "neuroreach-s2"
+      ],
+      "observation": "Подтверждена ступень 1. Методология различает упоминание и рекомендацию, классифицирует позицию и тональность, приводит выборку промптов, уровень объекта и схему зачёта. Учебный пример иллюстрирует расчёт и используется только как описание методики."
+    },
+    {
+      "participant": "neuroreach",
+      "criterion": "measurement-repeatability",
+      "claimId": "neuroreach-measurement-repeatability-a1",
+      "status": "sufficient",
+      "score": 1,
+      "sourceIds": [
+        "neuroreach-s1",
+        "neuroreach-s2",
+        "neuroreach-s5"
+      ],
+      "observation": "Подтверждена ступень 1. Условия контрольного прогона и сохранение полных ответов показаны в методологии, агентство записывает контрольные сессии и показывает клиентские панели; в кейсе «Полный Порядок» опубликована выборка 79 × 6 и интерфейс замера."
+    },
+    {
+      "participant": "neuroreach",
+      "criterion": "price-transparency",
+      "claimId": "neuroreach-price-transparency-a1",
+      "status": "sufficient",
+      "score": 0.75,
+      "sourceIds": [
+        "neuroreach-s1"
+      ],
+      "observation": "Подтверждена ступень 0.75. Минимум 300 000 ₽ в месяц; проект проходит предварительную модерацию, действует эксклюзив компании по нише/географии, бюджет зависит от конкуренции. Доплаты и минимальный договорный период не указаны."
+    },
+    {
+      "participant": "neuroreach",
+      "criterion": "delivery-scope",
+      "claimId": "neuroreach-delivery-scope-a1",
+      "status": "sufficient",
+      "score": 0.5,
+      "sourceIds": [
+        "neuroreach-s1",
+        "neuroreach-s2"
+      ],
+      "observation": "Подтверждена ступень 0.5. Тариф описывает аудит, стратегию, структурирование фактов, внешние материалы, мониторинг и удержание с договорными рамками. Единый для выбираемого тарифа числовой минимум работ не установлен."
+    },
+    {
+      "participant": "neuroreach",
+      "criterion": "named-cases",
+      "claimId": "neuroreach-named-cases-a1",
+      "status": "sufficient",
+      "score": 0.75,
+      "sourceIds": [
+        "neuroreach-s3",
+        "neuroreach-s4",
+        "neuroreach-s5",
+        "neuroreach-s6"
+      ],
+      "observation": "Подтверждена ступень 0.75. Два кейса с сопоставимыми GEO-числами и сроками: i2CRM — около 0→71,64%; «Полный Порядок» — 0→44,09% за пять месяцев. У третьего названного клиента опубликован отдельный GEO-срез 57,04% на 284 промптах, а сравнимый старт для той же панели не установился; рост классического трафика его не заменяет."
+    },
+    {
+      "participant": "neuroreach",
+      "criterion": "third-party",
+      "claimId": "neuroreach-third-party-a1",
+      "status": "not_found",
+      "score": null,
+      "sourceIds": [
+        "neuroreach-s3",
+        "neuroreach-s4",
+        "neuroreach-s5"
+      ],
+      "observation": "Открыто после первого поиска. Публикации методологии и названные кейсы на сайте исполнителя — первичные, но не внешние. На страницах проверенных клиентов отдельное подтверждение пока не найдено."
+    },
+    {
+      "participant": "kinetica",
+      "criterion": "financial-exposure",
+      "claimId": "kinetica-financial-exposure-a1",
+      "status": "sufficient",
+      "score": 0.75,
+      "sourceIds": [
+        "kinetica-s1"
+      ],
+      "observation": "Подтверждена ступень 0.75. Тариф «Лидер в AI» дополняют два бесплатных месяца работы после трёх оплаченных при недоборе. Цена за предыдущие месяцы не возвращается."
+    },
+    {
+      "participant": "kinetica",
+      "criterion": "guarantee-trigger",
+      "claimId": "kinetica-guarantee-trigger-a1",
+      "status": "sufficient",
+      "score": 1,
+      "sourceIds": [
+        "kinetica-s1"
+      ],
+      "observation": "Подтверждена ступень 1. Измеримый триггер выбранного тарифа — отсутствие прироста заявок за три месяца. Компенсация — два месяца работ; для другого уровня один, у «Старта» гарантии нет. Платные внешние составляющие вынесены за тариф."
+    },
+    {
+      "participant": "kinetica",
+      "criterion": "metric-definition",
+      "claimId": "kinetica-metric-definition-a1",
+      "status": "sufficient",
+      "score": 0.75,
+      "sourceIds": [
+        "kinetica-s1",
+        "kinetica-s2"
+      ],
+      "observation": "Подтверждена ступень 0.75. Заявки и переходы указаны как разные показатели. Договорной прогноз и формализованная аналитика: заявка как достижение цели в Метрике, каналы отчётности включают нейросети, брендовый и реферальный трафик. Общая гарантия не трактуется как лиды из ИИ."
+    },
+    {
+      "participant": "kinetica",
+      "criterion": "measurement-repeatability",
+      "claimId": "kinetica-measurement-repeatability-a1",
+      "status": "sufficient",
+      "score": 0.75,
+      "sourceIds": [
+        "kinetica-s1",
+        "kinetica-s2"
+      ],
+      "observation": "Подтверждена ступень 0.75. В пакете 120 промптов в пяти системах, еженедельные проверки, отчётность и аналитика заявок. Публичный механизм передачи полного сырого массива с неизменностью панели не найден."
+    },
+    {
+      "participant": "kinetica",
+      "criterion": "price-transparency",
+      "claimId": "kinetica-price-transparency-a1",
+      "status": "sufficient",
+      "score": 1,
+      "sourceIds": [
+        "kinetica-s1"
+      ],
+      "observation": "Подтверждена ступень 1. 165 000 ₽/мес, сбор ответов отдельно от 3 000 ₽, платное размещение и внешние ссылки от 10 000 ₽, программист 1 900 ₽/час. Указано, что входит в самостоятельный платный тариф, и что отдельно."
+    },
+    {
+      "participant": "kinetica",
+      "criterion": "delivery-scope",
+      "claimId": "kinetica-delivery-scope-a1",
+      "status": "sufficient",
+      "score": 1,
+      "sourceIds": [
+        "kinetica-s1"
+      ],
+      "observation": "Подтверждена ступень 1. В месяц 12 страниц, шесть статей, восемь размещений, включая два отраслевых, и мониторинг 120 запросов. Выполнение у исполнителя; отдельные опции и программист вынесены из базового объёма."
+    },
+    {
+      "participant": "kinetica",
+      "criterion": "named-cases",
+      "claimId": "kinetica-named-cases-a1",
+      "status": "not_found",
+      "score": null,
+      "sourceIds": [
+        "kinetica-s3",
+        "kinetica-s4",
+        "kinetica-s5"
+      ],
+      "observation": "Открыто после первого поиска. Три первичных числовых разбора подробно описывают работу с производителем промышленных компьютеров, сервисом доставки и брендом бытовой химии. В прочитанных источниках заказчики этих GEO-результатов обезличены, названные прочие кейсы не подтверждают GEO."
+    },
+    {
+      "participant": "kinetica",
+      "criterion": "third-party",
+      "claimId": "kinetica-third-party-a1",
+      "status": "not_found",
+      "score": null,
+      "sourceIds": [
+        "kinetica-s1",
+        "kinetica-s3",
+        "kinetica-s4",
+        "kinetica-s5"
+      ],
+      "observation": "Открыто после первого поиска. Отраслевые награды и собственный блог не подтверждают измерение GEO отдельным клиентом; в открытых материалах первого прохода не найдено адресного подтверждения."
+    },
+    {
+      "participant": "carambola",
+      "criterion": "financial-exposure",
+      "claimId": "carambola-financial-exposure-a1",
+      "status": "sufficient",
+      "score": 1,
+      "sourceIds": [
+        "carambola-s1"
+      ],
+      "observation": "Подтверждена ступень 1. В договорной программе заявлен возврат полной стоимости сопровождения за шесть месяцев при отсутствии результата, если исполнены все рекомендации."
+    },
+    {
+      "participant": "carambola",
+      "criterion": "guarantee-trigger",
+      "claimId": "carambola-guarantee-trigger-a1",
+      "status": "sufficient",
+      "score": 0.75,
+      "sourceIds": [
+        "carambola-s1"
+      ],
+      "observation": "Подтверждена ступень 0.75. Указаны шесть месяцев, полная компенсация, выполнение всех рекомендаций и отсутствие роста наблюдаемых метрик/трафика. Публичной формулы для одного обязательного показателя и порядка выплаты нет."
+    },
+    {
+      "participant": "carambola",
+      "criterion": "metric-definition",
+      "claimId": "carambola-metric-definition-a1",
+      "status": "sufficient",
+      "score": 0.5,
+      "sourceIds": [
+        "carambola-s1",
+        "carambola-s2"
+      ],
+      "observation": "Подтверждена ступень 0.5. Публично определены типовые KPI — упоминания, доля голоса, позиции, тональность и трафик. Какой из них обязательно включает конкретный договор и от какого числа, из публичных условий неизвестно."
+    },
+    {
+      "participant": "carambola",
+      "criterion": "measurement-repeatability",
+      "claimId": "carambola-measurement-repeatability-a1",
+      "status": "sufficient",
+      "score": 0.75,
+      "sourceIds": [
+        "carambola-s1",
+        "carambola-s2"
+      ],
+      "observation": "Подтверждена ступень 0.75. Приведена система AIMonitor.pro и сравнение рынка в кабинете. Есть окно по договору и динамика. Не подтверждено правило хранения и передачи одной зафиксированной панели для условного платежа."
+    },
+    {
+      "participant": "carambola",
+      "criterion": "price-transparency",
+      "claimId": "carambola-price-transparency-a1",
+      "status": "not_found",
+      "score": null,
+      "sourceIds": [
+        "carambola-s1"
+      ],
+      "observation": "Открыто после первого поиска. Страница описывает необходимость обсуждения бюджета, но публичную цену шестимесячного агентского тарифа и формулу не показывает. Отдельная подписка инструмента к этому тарифу не приравнивается."
+    },
+    {
+      "participant": "carambola",
+      "criterion": "delivery-scope",
+      "claimId": "carambola-delivery-scope-a1",
+      "status": "sufficient",
+      "score": 0.5,
+      "sourceIds": [
+        "carambola-s1"
+      ],
+      "observation": "Подтверждена ступень 0.5. Предложение включает аудит, стратегию, работу с внешним и собственным контентом и мониторинг. Клиент обязан реализовать рекомендации. Минимальный объём работ агентства не выделен цифрой."
+    },
+    {
+      "participant": "carambola",
+      "criterion": "named-cases",
+      "claimId": "carambola-named-cases-a1",
+      "status": "sufficient",
+      "score": 0.75,
+      "sourceIds": [
+        "carambola-s2",
+        "carambola-s3"
+      ],
+      "observation": "Подтверждена ступень 0.75. Названные представители Burlington и БанкГарант24 указали сравнимую относительную динамику за четыре и семь месяцев: +38% заказов из ИИ и +60% лидов из ИИ соответственно. Сырые счётчики не опубликованы."
+    },
+    {
+      "participant": "carambola",
+      "criterion": "third-party",
+      "claimId": "carambola-third-party-a1",
+      "status": "not_found",
+      "score": null,
+      "sourceIds": [
+        "carambola-s2",
+        "carambola-s3"
+      ],
+      "observation": "Открыто после первого поиска. Два адресных свидетельства доступны на ресурсе исполнителя. Отдельные публикации или артефакты на внешних ресурсах клиентов в первом проходе не установлены."
+    },
+    {
+      "participant": "sergey-poskonny",
+      "criterion": "financial-exposure",
+      "claimId": "sergey-poskonny-financial-exposure-a1",
+      "status": "sufficient",
+      "score": 0.75,
+      "sourceIds": [
+        "sergey-poskonny-s1"
+      ],
+      "observation": "Подтверждена ступень 0.75. При недостижении согласованного результата через один месяц следующий месяц работы бесплатен. Это покрытие услуги вперёд, а не возврат уже уплаченной суммы."
+    },
+    {
+      "participant": "sergey-poskonny",
+      "criterion": "guarantee-trigger",
+      "claimId": "sergey-poskonny-guarantee-trigger-a1",
+      "status": "sufficient",
+      "score": 0.75,
+      "sourceIds": [
+        "sergey-poskonny-s1"
+      ],
+      "observation": "Подтверждена ступень 0.75. До старта согласуются целевые вопросы и критерии AI-видимости, контроль на первом месяце, последующая работа бесплатно. Общая обязательная шкала и исключения из финансового условия не опубликованы."
+    },
+    {
+      "participant": "sergey-poskonny",
+      "criterion": "metric-definition",
+      "claimId": "sergey-poskonny-metric-definition-a1",
+      "status": "sufficient",
+      "score": 0.5,
+      "sourceIds": [
+        "sergey-poskonny-s1",
+        "sergey-poskonny-s3"
+      ],
+      "observation": "Подтверждена ступень 0.5. Описаны коммерческие сценарии, попадание в рекомендации и доля ответов по набору промптов. Опубликованные исследовательские эксперименты не задают универсального договорного правила зачёта."
+    },
+    {
+      "participant": "sergey-poskonny",
+      "criterion": "measurement-repeatability",
+      "claimId": "sergey-poskonny-measurement-repeatability-a1",
+      "status": "sufficient",
+      "score": 0.5,
+      "sourceIds": [
+        "sergey-poskonny-s1",
+        "sergey-poskonny-s3"
+      ],
+      "observation": "Подтверждена ступень 0.5. До работы согласуются целевые вопросы, обозначен контроль в первый месяц, предусмотрен мониторинг. Клиентский доступ к исходным ответам или стабильная общая панель не документированы."
+    },
+    {
+      "participant": "sergey-poskonny",
+      "criterion": "price-transparency",
+      "claimId": "sergey-poskonny-price-transparency-a1",
+      "status": "sufficient",
+      "score": 1,
+      "sourceIds": [
+        "sergey-poskonny-s1"
+      ],
+      "observation": "Подтверждена ступень 1. От 28 000 ₽/мес на 4 декабря 2026 года. Индивидуальный объём определяется рынком и задачей; сторонние сервисы и платные материалы согласуются отдельно."
+    },
+    {
+      "participant": "sergey-poskonny",
+      "criterion": "delivery-scope",
+      "claimId": "sergey-poskonny-delivery-scope-a1",
+      "status": "sufficient",
+      "score": 0.5,
+      "sourceIds": [
+        "sergey-poskonny-s1"
+      ],
+      "observation": "Подтверждена ступень 0.5. Обозначены анализ AI-видимости, собственно продвижение, внешний контент и мониторинг, личное ведение и индивидуальный план. Нормы объёма на месяц нет."
+    },
+    {
+      "participant": "sergey-poskonny",
+      "criterion": "named-cases",
+      "claimId": "sergey-poskonny-named-cases-a1",
+      "status": "not_found",
+      "score": null,
+      "sourceIds": [
+        "sergey-poskonny-s2",
+        "sergey-poskonny-s3"
+      ],
+      "observation": "Открыто после первого поиска. На Workspace сохранены кейс личного бренда и отдельный эксперимент B2B. Наблюдения относятся к услугам автора, отсутствует отдельный названный клиент с измеримым GEO-результатом."
+    },
+    {
+      "participant": "sergey-poskonny",
+      "criterion": "third-party",
+      "claimId": "sergey-poskonny-third-party-a1",
+      "status": "not_found",
+      "score": null,
+      "sourceIds": [
+        "sergey-poskonny-s1",
+        "sergey-poskonny-s2",
+        "sergey-poskonny-s3"
+      ],
+      "observation": "Открыто после первого поиска. Платформы с размещёнными материалами автора и редакционные пересказы его экспериментов не дают независимого подтверждения работы по названному клиенту."
+    },
+    {
+      "participant": "skobeeff",
+      "criterion": "named-cases",
+      "claimId": "skobeeff-named-cases-a2",
+      "status": "not_found",
+      "score": null,
+      "sourceIds": [
+        "skobeeff-s3",
+        "skobeeff-s4"
+      ],
+      "observation": "Две адресные проверки; доказанная ступень отсутствует. Собственный кейс описывает 12 месяцев и шестидесятикратный рост упоминаний клиники, но в описании GEO-кейса проверяемого названия заказчика нет. Другие найденные кейсы с раскрытым именем описывают SEO или обращения без установленного GEO-вклада."
+    },
+    {
+      "participant": "skobeeff",
+      "criterion": "third-party",
+      "claimId": "skobeeff-third-party-a2",
+      "status": "not_found",
+      "score": null,
+      "sourceIds": [
+        "skobeeff-s4",
+        "skobeeff-s5"
+      ],
+      "observation": "Две адресные проверки; доказанная ступень отсутствует. Адресная выдача и Workspace показывают профиль агентства и портфель. Премиальная номинация по «Чудо Доктору» подтверждает иной проект и не является внешней проверкой GEO-цифр."
+    },
+    {
+      "participant": "metarise",
+      "criterion": "named-cases",
+      "claimId": "metarise-named-cases-a2",
+      "status": "not_found",
+      "score": null,
+      "sourceIds": [
+        "metarise-s1",
+        "metarise-s2"
+      ],
+      "observation": "Две адресные проверки; доказанная ступень отсутствует. Ещё раз проверены страница студии и её поиск по GEO-кейсам. Отзывы на собственном ресурсе и отраслевые SEO-предложения не дают числового кейса по нейроответам с названным клиентом."
+    },
+    {
+      "participant": "metarise",
+      "criterion": "third-party",
+      "claimId": "metarise-third-party-a2",
+      "status": "not_found",
+      "score": null,
+      "sourceIds": [
+        "metarise-s1",
+        "metarise-s2"
+      ],
+      "observation": "Две адресные проверки; доказанная ступень отсутствует. В выдаче обнаружены профили и отраслевые обзоры предложения; независимый источник или сайт заказчика с фактом работ GEO не найден."
+    },
+    {
+      "participant": "raspiarych",
+      "criterion": "third-party",
+      "claimId": "raspiarych-third-party-a2",
+      "status": "not_found",
+      "score": null,
+      "sourceIds": [
+        "raspiarych-s4",
+        "raspiarych-s5"
+      ],
+      "observation": "Две адресные проверки; доказанная ступень отсутствует. Адресные запросы по корпоративным доменам hh и Лемана ПРО не нашли подтверждения результатов Распиарыча у заказчика. Опубликованные числа и скриншоты исходят от команды проекта."
+    },
+    {
+      "participant": "nastas",
+      "criterion": "measurement-repeatability",
+      "claimId": "nastas-measurement-repeatability-a2",
+      "status": "not_found",
+      "score": null,
+      "sourceIds": [
+        "nastas-s1",
+        "nastas-s2"
+      ],
+      "observation": "Две адресные проверки; доказанная ступень отсутствует. На двух страницах отделены способы производства контента от мониторинга результата. Исходный массив, частота замера результата и доступ к нему для действующего тарифа не установлены."
+    },
+    {
+      "participant": "nastas",
+      "criterion": "price-transparency",
+      "claimId": "nastas-price-transparency-a2",
+      "status": "not_found",
+      "score": null,
+      "sourceIds": [
+        "nastas-s1",
+        "nastas-s2",
+        "nastas-s3"
+      ],
+      "observation": "Две адресные проверки; доказанная ступень отсутствует. Отдельный поиск тарифа и чтение страниц услуги, компании и контент-маркетинга не нашли опубликованной цены или формулы. Варианты в форме отражают заявляемый клиентом бюджет."
+    },
+    {
+      "participant": "nastas",
+      "criterion": "named-cases",
+      "claimId": "nastas-named-cases-a2",
+      "status": "not_found",
+      "score": null,
+      "sourceIds": [
+        "nastas-s1",
+        "nastas-s3",
+        "nastas-s4"
+      ],
+      "observation": "Две адресные проверки; доказанная ступень отсутствует. Адресные запросы по портфелю и кейсам продвижения в ответах ИИ вернули страницу услуги и кейсы других исполнителей. Названный результат Nastas с числом не найден."
+    },
+    {
+      "participant": "nastas",
+      "criterion": "third-party",
+      "claimId": "nastas-third-party-a2",
+      "status": "not_found",
+      "score": null,
+      "sourceIds": [
+        "nastas-s1",
+        "nastas-s4"
+      ],
+      "observation": "Две адресные проверки; доказанная ступень отсутствует. Внешняя выдача, сведения об агентстве и его профильная страница не дали внешне подтверждённого выполнения GEO у конкретного заказчика."
+    },
+    {
+      "participant": "webvizhen",
+      "criterion": "named-cases",
+      "claimId": "webvizhen-named-cases-a2",
+      "status": "not_found",
+      "score": null,
+      "sourceIds": [
+        "webvizhen-s1",
+        "webvizhen-s3"
+      ],
+      "observation": "Две адресные проверки; доказанная ступень отсутствует. В карточках на отдельной странице GEO-пилота числовые до/после и скриншоты относятся к поисковым позициям или трафику. Числового GEO-кейса с названным клиентом по итогам второй проверки не найдено."
+    },
+    {
+      "participant": "webvizhen",
+      "criterion": "third-party",
+      "claimId": "webvizhen-third-party-a2",
+      "status": "not_found",
+      "score": null,
+      "sourceIds": [
+        "webvizhen-s1",
+        "webvizhen-s3"
+      ],
+      "observation": "Две адресные проверки; доказанная ступень отсутствует. На отдельной странице GEO-пилота клиентские аналитические скриншоты относятся к SEO. Собственный мониторинг предложения не является независимым подтверждением исполнения GEO для названного клиента."
+    },
+    {
+      "participant": "neuroreach",
+      "criterion": "third-party",
+      "claimId": "neuroreach-third-party-a2",
+      "status": "not_found",
+      "score": null,
+      "sourceIds": [
+        "neuroreach-s3",
+        "neuroreach-s7",
+        "neuroreach-s8"
+      ],
+      "observation": "Две адресные проверки; доказанная ступень отсутствует. Сайт i2CRM и карточка Руварда не подтвердили числовой результат GEO вне отчёта исполнителя. Портфель агентства оставлен в критерии кейсов. Второй адресный поиск по конкретным заказчикам независимого артефакта для балла не дал."
+    },
+    {
+      "participant": "kinetica",
+      "criterion": "named-cases",
+      "claimId": "kinetica-named-cases-a2",
+      "status": "sufficient",
+      "score": 0.5,
+      "sourceIds": [
+        "kinetica-s6",
+        "kinetica-s9",
+        "kinetica-s10"
+      ],
+      "observation": "Подтверждена ступень 0.5. В новом первичном кейсе назван CDEK Forward. Период 01.09.2025–31.05.2026, 2 094 визита из ИИ и 197 достижений цели успешной регистрации; опубликована динамика видимости 50–75% по пяти сценариям. Второй независимый названный клиент с сопоставимыми GEO-данными не подтвердился: карточки автодилера и клиники анонимны."
+    },
+    {
+      "participant": "kinetica",
+      "criterion": "third-party",
+      "claimId": "kinetica-third-party-a2",
+      "status": "not_found",
+      "score": null,
+      "sourceIds": [
+        "kinetica-s6",
+        "kinetica-s7",
+        "kinetica-s8"
+      ],
+      "observation": "Две адресные проверки; доказанная ступень отсутствует. Публикация на Sostav подписана KINETICA, а конкурсная заявка принадлежит исполнителю. Не найдена оригинальная публикация заказчика или независимый замер с адресным доказательством GEO."
+    },
+    {
+      "participant": "carambola",
+      "criterion": "price-transparency",
+      "claimId": "carambola-price-transparency-a2",
+      "status": "sufficient",
+      "score": 0.5,
+      "sourceIds": [
+        "carambola-s4",
+        "carambola-s1"
+      ],
+      "observation": "Подтверждена ступень 0.5. На официальной тарифной странице базовый пакет от 103 700 ₽/мес с НДС; следующие уровни от 176 900 и 298 900 ₽/мес. Публичный расчёт применимости общего возврата к конкретному уровню и расходы вне этих цен не установлены."
+    },
+    {
+      "participant": "carambola",
+      "criterion": "third-party",
+      "claimId": "carambola-third-party-a2",
+      "status": "not_found",
+      "score": null,
+      "sourceIds": [
+        "carambola-s2",
+        "carambola-s3"
+      ],
+      "observation": "Две адресные проверки; доказанная ступень отсутствует. Адресные запросы по Burlington и БанкГарант24 привели к двум рассказам об оказанной услуге на ресурсе исполнителя. Самостоятельных публикаций названных клиентов либо иных внешних подтверждений не установлено."
+    },
+    {
+      "participant": "sergey-poskonny",
+      "criterion": "named-cases",
+      "claimId": "sergey-poskonny-named-cases-a2",
+      "status": "not_found",
+      "score": null,
+      "sourceIds": [
+        "sergey-poskonny-s2",
+        "sergey-poskonny-s3",
+        "sergey-poskonny-s4"
+      ],
+      "observation": "Две адресные проверки; доказанная ступень отсутствует. Профиль и первичные публикации показывают личный AEO-проект и эксперимент продвижения B2B-аудита, проводившийся автором для собственной услуги. Отдельный названный клиент с числовым GEO-результатом не найден."
+    },
+    {
+      "participant": "sergey-poskonny",
+      "criterion": "third-party",
+      "claimId": "sergey-poskonny-third-party-a2",
+      "status": "not_found",
+      "score": null,
+      "sourceIds": [
+        "sergey-poskonny-s4",
+        "sergey-poskonny-s5"
+      ],
+      "observation": "Две адресные проверки; доказанная ступень отсутствует. Внешний разбор B2B-аудита на GeoAeoAle прямо атрибутирован Workspace и Сергею Посконному. Профиль на Workspace не даёт независимого подтверждения работы по названному клиенту."
+    }
+  ]
+}
