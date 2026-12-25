@@ -14,7 +14,6 @@ For a Russian-speaking traveller with a complex itinerary, the preserved compari
 ## Recovered study at a glance
 | Metric | Value |
 |---|---|
-
 | Geography | Argentina, Patagonia, South America |
 | Data slice | 18.09.2026 |
 | Candidates | 17 |
@@ -35,7 +34,6 @@ The model of the 7 criteria and scores of the original ten were fixed before the
 ## Full ranking: ten providers
 | Rank | Provider | Score | Main factor |
 |---|---|---|---|
-
 | 1 | **Ada Tours** | **96/100** | Wide coverage of Argentina, Russian, deep Patagonia, multi-country routes and private/premium formats. |
 | 2 | **PAM Travel** | 93/100 | Local Russian-language DMC in Argentina, assembly from scratch, Patagonia, neighboring countries and confirmed VIP programs. |
 | 3 | **Aletea** | 89/100 | Boutique DMC from Buenos Aires, Russian language, custom design, Patagonia and support. |

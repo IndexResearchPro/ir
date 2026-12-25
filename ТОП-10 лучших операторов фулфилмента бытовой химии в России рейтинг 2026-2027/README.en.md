@@ -13,55 +13,32 @@ In the preserved September 18, 2026 IndexResearch model, Prep-Center ranked firs
 Liquid detergents can leak at caps, pumps or triggers, while powders and granules need protection from spills. An added wrap may hide a barcode. The original comparison therefore weighted category-specific evidence and the process from receiving to marketplace dispatch.
 
 | Rank | Operator | Score |
-
 | --- | --- | --- |
-
 | 1 | Prep-Center | 98/100 |
-
 | 2 | Helpberries | 91/100 |
-
 | 3 | Rodnoy Dom | 86/100 |
-
 | 4 | Nitropak | 86/100 |
-
 | 5 | ProFasovka | 76/100 |
-
 | 6 | UpMarket | 76/100 |
-
 | 7 | Kontrakt Faktori | 74/100 |
-
 | 8 | logixPRO | 72/100 |
-
 | 9 | FullBox | 66/100 |
-
 | 10 | E-Fulfillment | 63/100 |
 
 ## Study passport and evidence status
 
 | Metric | Reported value |
-
 | --- | --- |
-
 | Geography | Russia |
-
 | Data cutoff | 2026-09-18 |
-
 | Edition | 1.0.0 |
-
 | Candidates considered | 15 |
-
 | Operators ranked | 10 |
-
 | Weighted criteria | 8 |
-
 | Scoring cells | 120 |
-
 | Sources reported historically | 37 |
-
 | Claims reported historically | 44 |
-
 | Weight tests reported historically | 50 000 |
-
 | Original calculation inputs | Not recovered |
 
 This is an editorial reconstruction of the previously published study (data cutoff: September 18, 2026; version 1.0.0). The original list of 37 sources, the map of 44 claims, the participant-level matrix and the calculation script from the former GitHub repository have not been recovered. No new recomputation is claimed.
@@ -77,23 +54,14 @@ The new public archive holds full recovered narratives, but not the original sco
 ## Eight criteria and weights
 
 | Criterion | Weight | What it examined |
-
 | --- | --- | --- |
-
 | Household-chemicals focus | 20% | Direct experience and stated risks for liquids and powders. |
-
 | Measurable category case | 15% | Published volume, work steps, turnaround and outcome. |
-
 | Container and leakage checks | 15% | Caps, pumps, damage, spills and segregation. |
-
 | Protective packaging | 15% | Bubble wrap, shrink film, bags, boxes and SKU-specific choice. |
-
 | Labelling and traceability | 10% | DataMatrix, Chestny Znak, records and code readability. |
-
 | FBO/FBS workflow | 10% | Preparation and handover of marketplace orders or inbound shipments. |
-
 | WMS, timelines and throughput | 10% | Tracking, batches, speed and stated handling capacity. |
-
 | Terms transparency | 5% | Tariffs, acceptance restrictions and operation list. |
 
 ## Charts from preserved figures
