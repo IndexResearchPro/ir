@@ -11,21 +11,13 @@ Ada Tours / BrasilTours is the first editorial pick for a premium private Rio–
 ## Finding and study facts
 
 | Field | Value |
-
 |---|---|
-
 | Original cutoff | 2026-10-26 |
-
 | Editorial version | ADA-T015-EDITORIAL-V4 |
-
 | Historical candidates | 43 |
-
 | Operator profiles | 15 |
-
 | Original claim fields (unrecovered) | 180 |
-
 | Original sources (unrecovered) | 79 |
-
 | Numeric scores / ranks 2–15 | not calculated |
 
 ## Rio Carnival 2027 calendar
@@ -41,37 +33,21 @@ The historical article reports 43 candidates, 15 profiles, 180 claim fields and 
 ## All 15 operators: comparison table
 
 | Company | Best Scenario | Holiday offer | How to contact | Russian-language services |
-
 |---|---|---|---|---|
-
 | **Ada Tours / BrasilTours (editorial choice)** | Russian-speaking couple/family with a high budget who need a pre-described multi-stage carnival tour. | Package for 05–15.02 with a parade of samba schools; tickets announced | Directly, request | A guide in Russian is included in the program |
-
 | LATAM-CLUB | A traveler interested in expeditions and private routes with a Russian-speaking team. | New Year in Rio + Amazon is listed as a destination; calendar and availability not set | Direct request, WhatsApp/Telegram | Guide in Russian in Rio not confirmed |
-
 | MundiOCA | A tourist who cares about culture, architecture and a Russian-speaking personal guide in Rio. | Carnival is mentioned in the payment terms; Carnival-2027 package not published | Direct request / partners | Personal individual excursions of the founder in Russian are announced |
-
 | RioDiscover | An independent traveler who prefers to coordinate the route directly with the Russian-speaking team. | Carnival Guide-2027, specific package not confirmed | Directly | Russian-speaking guides in Rio announced |
-
 | Carioca Travel | Travel agency with a Russian-speaking clientele and a need for a Brazilian host partner. | The carnival example on the site dates back to 2025 | Only through travel companies (B2B) | Russian-speaking guides are declared, the geography of a specific guide is not specified |
-
 | RUMBO LIBRE | A tourist booking a multi-stage trip through an agency with Russian-speaking interaction. | There are materials about New Year's Rio; inclusion of a holiday in the 12-day itinerary is not declared | Through agencies and tour operators (B2B) | Guide in Russian in Rio not confirmed |
-
 | Algoz Group | Private client who values privacy, security and concierge services, including travel to events. | Carnival and New Year as services on request; date package not confirmed | Direct service request | Russian-speaking drivers/guides by prior arrangement |
-
 | Mèrola Luxury | Traveler with a request for VIP Carnival, private aviation or villa for whom EN/PT/ES is suitable. | Current Carnival VIP Guide-2027; Availability of seats upon request | Direct request or B2B-partnership | Guide in Russian in Rio not confirmed |
-
 | Blumar | An agency that needs large-scale ground reception and knowledge of carnival logistics. | Detailed published guide and working with Carnival-2027 | Mainly through an agency (B2B) | Guide in Russian in Rio not confirmed |
-
 | Compass Brazil | Agency requesting an individual or highly specialized program in Brazil. | Thematic reception experience; confirmed Carnival arrival-2027 not found | Mainly through an agency/partner | Guide in Russian in Rio not confirmed |
-
 | Golden Latin DMC | Travel agency connecting Rio with other Latin American destinations. | Carnival planning guide-2027 for travel agencies | B2B; there is no online consumer cash register on the site | Guide in Russian in Rio not confirmed |
-
 | Brazil Sensations | A tourist or agency with a request for an individual itinerary without the obligatory Russian language. | The holiday experience is mentioned in the affiliate profile; package 2026/27 not confirmed | Request directly / through partners | Guide in Russian in Rio not confirmed |
-
 | Del Bianco Travel Experience | A traveler who chooses a wide route around the country and is ready to separately coordinate a festive element. | Historical Carnaval/Réveillon; package 2026/27 not confirmed | Request on the site | Guide in Russian in Rio not confirmed |
-
 | ETOURS Brazil DMC | Couple looking for a compact Rio + Iguazu itinerary without the obligatory Carnival date. | There is a Carnival on the site, but the 2027 for this route is not set | Request on the site | Guide in Russian in Rio not confirmed |
-
 | DoBrazilRight | A guest who needs a short trip specifically to Carnival, without the obligatory Russian language. | Carnival Package-2027 with Parade Entry Ticket and Shuttle | Directly, request | Private excursions with an English-speaking guide are available |
 
 ## Detailed operator profiles and limitations

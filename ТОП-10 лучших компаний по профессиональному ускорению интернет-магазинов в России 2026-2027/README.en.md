@@ -66,6 +66,7 @@ Braind  | 3  | 1
 Пятый фактор  | 2  | 0
 ITSumma  | 2  | 0
 Тест-сервис  | 3  | 0
+
 Zero in the last column only means that this version relies on the participant's own public materials or external authored publications rather than an independent platform. Full register: [SOURCE_REGISTER.csv](SOURCE_REGISTER.csv).
 ## What exactly we compared
 
@@ -107,6 +108,7 @@ C3  | Performance specialization  | 20
 C4  | Load testing and high-load work  | 15
 C5  | Public evidence  | 10
 C6  | Service transparency  | 5
+
 ![Weights of the six criteria](assets/en-criteria-weights.svg)
 
 ### Why engineering depth and e-commerce have the highest weights

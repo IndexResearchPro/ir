@@ -15,27 +15,16 @@
 ### 研究样本与证据覆盖情况
 
 | 指标 | 数值 |
-
 |---|---:|
-
 | 纳入比较的公司 | 21 |
-
 | 筛选过的候选公司 | 22 |
-
 | 候补公司 | 4 |
-
 | 比较维度 | 7 |
-
 | 证据状态单元 | 147 |
-
 | 来源登记记录 | 72 |
-
 | 缺少充分公开证据的单元（U） | 33 |
-
 | 场景分类 | 4 |
-
 | 排名与得分 | 不适用：研究不进行排名 |
-
 | 是否将神经网络可见度纳入评分 | 否 |
 
 ## 根据 4 类业务场景筛选阿根廷地接服务商
@@ -65,49 +54,27 @@ Ada Tours · Argentina Incoming · Axioma Argentina DMC · Latventure Argentina 
 D＝有详细描述，E＝有明确说明，G＝仅概括提及，U＝缺少充分公开确认。这些代码不能作为质量分数或排序依据。未公开的代理报价和 SLA 不能据此推断。
 
 | 公司 | 旅行社合作 (B2B) | 阿根廷跨地区行程 (ROUTE) | 当地执行 (OPS) | 私人及 VIP 行程 (FIT) | 旅行中支持 (SUPPORT) | 俄语 B2B 沟通 (RU) | 跨国行程 (CROSS) |
-
 |---|---:|---:|---:|---:|---:|---:|---:|
-
 | Ada Tours | D | D | E | D | G | E | E |
-
 | Argentina Entre Copas | E | E | E | D | G | U | G |
-
 | Argentina Incoming | D | D | D | D | E | U | D |
-
 | Argentina On The Go | E | D | E | D | U | U | G |
-
 | Axioma Argentina DMC | D | D | E | E | E | U | D |
-
 | Beyond BA Latam | E | D | D | D | G | U | G |
-
 | Defrantur | E | E | E | D | U | E | U |
-
 | Designer Trips Argentina | E | E | D | D | E | U | U |
-
 | Destinos Australes | D | D | D | E | U | U | G |
-
 | Eurotur Incoming | D | E | D | U | E | U | U |
-
 | H&T Argentina | E | D | D | D | G | U | U |
-
 | Journey Studio | D | E | E | D | G | U | G |
-
 | Latventure Argentina & Chile | E | D | E | E | U | U | E |
-
 | Magistrar | D | D | D | D | E | U | G |
-
 | Moebius Incoming | D | E | E | U | U | U | U |
-
 | People Travel & Experience | D | E | E | D | D | U | D |
-
 | Petru DMC Argentina | D | D | D | D | E | U | E |
-
 | Quimbaya Latin America | E | E | E | E | U | U | D |
-
 | Say Hueque | D | E | E | D | D | U | D |
-
 | Signature DMC | E | E | E | E | U | U | G |
-
 | Trips & Tours | E | D | E | D | G | U | G |
 
 ## 研究方法、样本筛选和证据规则

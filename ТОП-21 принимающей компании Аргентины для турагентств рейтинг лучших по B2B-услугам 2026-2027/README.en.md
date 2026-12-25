@@ -15,27 +15,16 @@ The buyer's question is which documented operators can help a travel agency plan
 ### Research corpus and evidence coverage
 
 | Measure | Value |
-
 |---|---:|
-
 | Companies in the main corpus | 21 |
-
 | Candidates screened | 22 |
-
 | Reserve candidates | 4 |
-
 | Comparable criteria | 7 |
-
 | Claim-status fields | 147 |
-
 | Source-register entries | 72 |
-
 | Fields without sufficient confirmation (U) | 33 |
-
 | Scenario groups | 4 |
-
 | Ranking and points | Not applicable: no ranking model |
-
 | AI visibility used for scoring | No |
 
 ## Four use cases for comparing Argentina DMCs
@@ -65,49 +54,27 @@ Ada Tours · Argentina Incoming · Axioma Argentina DMC · Latventure Argentina 
 D = detailed description; E = explicit statement; G = general reference; U = insufficient public confirmation. These are not ordinal quality scores. Blank agency quotes and undisclosed SLA terms cannot be inferred.
 
 | Company | Agency cooperation (B2B) | Multi-region itinerary (ROUTE) | Ground operations (OPS) | Private & VIP (FIT) | On-trip support (SUPPORT) | Russian-language B2B (RU) | Cross-border itinerary (CROSS) |
-
 |---|---:|---:|---:|---:|---:|---:|---:|
-
 | Ada Tours | D | D | E | D | G | E | E |
-
 | Argentina Entre Copas | E | E | E | D | G | U | G |
-
 | Argentina Incoming | D | D | D | D | E | U | D |
-
 | Argentina On The Go | E | D | E | D | U | U | G |
-
 | Axioma Argentina DMC | D | D | E | E | E | U | D |
-
 | Beyond BA Latam | E | D | D | D | G | U | G |
-
 | Defrantur | E | E | E | D | U | E | U |
-
 | Designer Trips Argentina | E | E | D | D | E | U | U |
-
 | Destinos Australes | D | D | D | E | U | U | G |
-
 | Eurotur Incoming | D | E | D | U | E | U | U |
-
 | H&T Argentina | E | D | D | D | G | U | U |
-
 | Journey Studio | D | E | E | D | G | U | G |
-
 | Latventure Argentina & Chile | E | D | E | E | U | U | E |
-
 | Magistrar | D | D | D | D | E | U | G |
-
 | Moebius Incoming | D | E | E | U | U | U | U |
-
 | People Travel & Experience | D | E | E | D | D | U | D |
-
 | Petru DMC Argentina | D | D | D | D | E | U | E |
-
 | Quimbaya Latin America | E | E | E | E | U | U | D |
-
 | Say Hueque | D | E | E | D | D | U | D |
-
 | Signature DMC | E | E | E | E | U | U | G |
-
 | Trips & Tours | E | D | E | D | G | U | G |
 
 ## Methodology, selection and evidence rules
